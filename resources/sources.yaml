@@ -124,3 +124,32 @@ sources:
     title: "Twelve million files and one retention schedule: illustrative assumptions (cases/files-and-retention/assumptions.yaml)"
     publisher: "DocForge data governance examples"
     date: "2026-12-27"
+  - id: cus-handbook-7-2
+    title: "Data Governance Handbook, Section 7.2: Rules, Thresholds and Critical Data Elements"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch07-data-quality-management.qmd"
+  - id: cus-handbook-8-2
+    title: "Data Governance Handbook, Section 8.2: Golden Records and Survivorship"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch08-master-and-reference-data.qmd"
+  - id: cus-handbook-8-3
+    title: "Data Governance Handbook, Section 8.3: Implementation Styles and Their Governance"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch08-master-and-reference-data.qmd"
+  - id: cus-handbook-8-6
+    title: "Data Governance Handbook, Section 8.6: Worked Example — One Customer after the Acquisition"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch08-master-and-reference-data.qmd"
+  - id: cus-assumptions
+    title: "One customer behind two accounts: illustrative assumptions (cases/one-customer/assumptions.yaml)"
+    publisher: "DocForge data governance examples"
+    date: "2026-12-27"
+  - id: cus-gdpr
+    title: "Regulation (EU) 2016/679 (General Data Protection Regulation)"
+    publisher: "European Union"
+    date: "2016-04-27"
+    url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"

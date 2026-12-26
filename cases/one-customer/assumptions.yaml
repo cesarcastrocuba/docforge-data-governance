@@ -1,0 +1,31 @@
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have.
+case: one-customer
+assumptions:
+  - id: integration-state
+    value: "the acquired chain's accounts moved onto the group's sign-in and checkout by the end of 2026 without matching persons; the two loyalty programmes still separate in September 2027; sources to stay unchanged in the first year to protect the peak season"
+    used_in: [case, adr, data-architecture]
+    why: "The enterprise architecture cases give one customer identity service at the end of the integration; the handbook gives the matching a year later. The case assumes that sign-in accounts were moved, not persons matched."
+    status: proposed
+  - id: calendar
+    value: "request for one programme in September 2027; definition approved by the forum on 6 September 2027; decision record on 20 September 2027; data architecture 1.0.0 on 11 October 2027 and 1.1.0 on 6 March 2028; test run on 25 October; first cross-estate run on 15 November 2027; rollback on 17 November; rerun on 24 November; privacy go-live moved from 22 to 29 November 2027; steward review from December 2027 to February 2028; postmortem on 3 December 2027; loyalty merge planned for September 2028; style for customers reviewed in 2029"
+    used_in: [case, adr, data-architecture, postmortem]
+    why: "The handbook gives months (month two, three months, within a year), not dates."
+    status: proposed
+  - id: systems-and-access
+    value: "the seven source systems named in the entity table; nightly loads and change events from the sign-in service; who may read the golden record; the reduced analytics record with birth year; retention of match decisions for two years; deletion of the golden record the night its last account goes; the style per domain confirmed at the same meeting"
+    used_in: [adr, data-architecture]
+    why: "The handbook gives seven systems, the styles per domain and the pseudonymous analytics key, not these details."
+    status: proposed
+  - id: thresholds
+    value: "match thresholds of 0.95 and 0.80; most of the 310,000 matches merged automatically"
+    used_in: [data-architecture]
+    why: "The handbook describes thresholds and a steward queue without values."
+    status: proposed
+  - id: incident-details
+    value: "the test sample of the first 50,000 accounts; publication to the staging area only; the 61 golden records with more than 20 accounts; up to 60 strangers in one record; about one acquired account in nine with the placeholder; three placeholder dates and two placeholder phone numbers; no record above eight accounts after the rerun; the steward's morning check; tickets and action items; two former data staff of the acquired chain in customer service"
+    used_in: [postmortem, data-architecture]
+    why: "The handbook gives the 2,300 merged customers, the rollback and the validity rule, not the course of the incident."
+    status: proposed
