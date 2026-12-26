@@ -202,3 +202,42 @@ sources:
     publisher: "European Data Protection Board"
     date: "2021-06-18"
     url: "https://www.edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer_en"
+  - id: rec-handbook-17-1
+    title: "Data Governance Handbook, Section 17.1: Recovery Objectives per Data Set"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch17-backup-recovery-and-continuity-policy.qmd"
+  - id: rec-handbook-17-2
+    title: "Data Governance Handbook, Section 17.2: Backup Policy and the 3-2-1-1-0 Rule"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch17-backup-recovery-and-continuity-policy.qmd"
+  - id: rec-handbook-17-4
+    title: "Data Governance Handbook, Section 17.4: Restore Testing Requirements"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch17-backup-recovery-and-continuity-policy.qmd"
+  - id: rec-handbook-17-6
+    title: "Data Governance Handbook, Section 17.6: Worked Example — Recovery Objectives for Forty Data Sets"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch17-backup-recovery-and-continuity-policy.qmd"
+  - id: rec-assumptions
+    title: "Which data can we recover, and with which keys?: illustrative assumptions (cases/recovery-and-keys/assumptions.yaml)"
+    publisher: "DocForge data governance examples"
+    date: "2026-12-27"
+  - id: rec-handbook-12-6
+    title: "Data Governance Handbook, Section 12.6: Worked Example — An Encryption Standard for All Stores"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch12-protection-and-encryption-policy.qmd"
+  - id: rec-handbook-12-2
+    title: "Data Governance Handbook, Section 12.2: Encryption Policy at Rest, in Transit and in Use"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch12-protection-and-encryption-policy.qmd"
+  - id: rec-handbook-12-3
+    title: "Data Governance Handbook, Section 12.3: Key Ownership and Custody"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch12-protection-and-encryption-policy.qmd"

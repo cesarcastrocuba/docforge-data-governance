@@ -1,0 +1,19 @@
+service,tier,mtpd,rto,rpo,strategy,depends_on,last_test,test_result
+Order database,1,4h,1h,5min,warm-standby,,2028-05-16,pass
+Available stock,1,4h,1h,5min,warm-standby,Product and price,2028-07-11,pass
+Payments reconciliation,1,24h,4h,1h,backup-restore,Order database,2028-05-17,pass
+Customer data product,1,24h,4h,1h,backup-restore,,2028-05-17,pass
+Product and price,1,4h,1h,15min,warm-standby,,2028-05-18,pass
+Payroll export,1,48h,24h,24h,backup-restore,,2028-07-12,pass
+Store sales events,2,24h,8h,1h,backup-restore,,2028-05-23,pass
+Purchase orders,2,24h,8h,1h,backup-restore,Product and price,2028-05-23,pass
+Warehouse stock,2,24h,8h,1h,backup-restore,,2028-07-13,pass
+Click-and-collect orders,2,24h,8h,1h,backup-restore,Order database,2028-05-24,pass
+Supplier master data,2,48h,8h,24h,backup-restore,,2028-05-24,pass
+Loyalty members (software as a service),2,48h,8h,24h,backup-restore,,2028-07-13,pass
+Finance ledger export,2,48h,8h,24h,backup-restore,,2028-05-25,pass
+Personnel master data,2,48h,8h,24h,backup-restore,,2028-05-25,pass
+Gift card balances,2,24h,8h,1h,backup-restore,Payments reconciliation,2028-05-26,pass
+Marketplace settlements,2,48h,8h,24h,backup-restore,,2028-05-26,pass
+Promotions calendar,2,48h,8h,24h,backup-restore,Product and price,2028-07-14,pass
+Carrier manifests,2,48h,8h,24h,backup-restore,,2028-05-29,pass

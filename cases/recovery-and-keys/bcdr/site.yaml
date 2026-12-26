@@ -1,0 +1,5 @@
+summary: "The recovery plan for the 40 data sets that important services, payroll and finance depend on: tiers chosen by their owners, the 3-2-1-1-0 backup policy, the vault scope and two rounds of restore tests."
+section: "17.6, 17.1, 17.4"
+shows:
+  - "A business impact analysis by data set with tiers, objectives and last tests, generated from a CSV file"
+  - "Recovery objectives as owners' decisions with a cost per tier"
