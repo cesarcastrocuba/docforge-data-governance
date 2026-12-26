@@ -20,11 +20,6 @@ sources:
     title: "Sixty owners and one policy set: illustrative assumptions (cases/governance-office/assumptions.yaml)"
     publisher: "DocForge data governance examples"
     date: "2026-12-27"
-  - id: gov-dcam
-    title: "Data Management Capability Assessment Model (DCAM)"
-    publisher: "EDM Council"
-    date: "2024-01-01"
-    url: "https://edmcouncil.org/frameworks/dcam/"
   - id: gov-handbook-1-4
     title: "Data Governance Handbook, Section 1.4: Principles of Data Governance"
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
@@ -153,3 +148,57 @@ sources:
     publisher: "European Union"
     date: "2016-04-27"
     url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  - id: shr-handbook-11-2
+    title: "Data Governance Handbook, Section 11.2: Choosing a Technique by Purpose"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch11-de-identification-and-obfuscation.qmd"
+  - id: shr-handbook-11-3
+    title: "Data Governance Handbook, Section 11.3: Re-identification Risk"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch11-de-identification-and-obfuscation.qmd"
+  - id: shr-handbook-11-4
+    title: "Data Governance Handbook, Section 11.4: Synthetic Data"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch11-de-identification-and-obfuscation.qmd"
+  - id: shr-handbook-11-5
+    title: "Data Governance Handbook, Section 11.5: Privacy-Enhancing Technologies"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch11-de-identification-and-obfuscation.qmd"
+  - id: shr-handbook-11-6
+    title: "Data Governance Handbook, Section 11.6: Worked Example — Sharing Basket Data with a Supplier"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch11-de-identification-and-obfuscation.qmd"
+  - id: shr-handbook-13-2
+    title: "Data Governance Handbook, Section 13.2: International Transfers"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch13-sovereignty-transfers-and-sharing.qmd"
+  - id: shr-handbook-13-6
+    title: "Data Governance Handbook, Section 13.6: Worked Example — Moving Loyalty Data to a New Region"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch13-sovereignty-transfers-and-sharing.qmd"
+  - id: shr-assumptions
+    title: "Patterns, not people: illustrative assumptions (cases/partner-sharing/assumptions.yaml)"
+    publisher: "DocForge data governance examples"
+    date: "2026-12-27"
+  - id: shr-gdpr
+    title: "Regulation (EU) 2016/679 (General Data Protection Regulation), Recital 26"
+    publisher: "European Union"
+    date: "2016-04-27"
+    url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  - id: shr-ico
+    title: "Anonymisation guidance (UK GDPR guidance and resources: data sharing)"
+    publisher: "Information Commissioner's Office"
+    date: "2025-03-28"
+    url: "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/anonymisation/about-this-guidance/"
+  - id: shr-edpb
+    title: "Recommendations 01/2020 on measures that supplement transfer tools to ensure compliance with the EU level of protection of personal data, version 2.0"
+    publisher: "European Data Protection Board"
+    date: "2021-06-18"
+    url: "https://www.edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer_en"

@@ -46,7 +46,7 @@ Each event is a decision that nobody had the right to take. This roadmap therefo
 
 # Baseline Architecture {#sec-baseline_architecture}
 
-A new chief data officer and two analysts interviewed 34 people in four weeks. They read incidents, audit findings and the privacy team's data inventory [@gov-handbook-1-6]. They scored us at level 1 to 2 on the components of the DCAM model [@gov-dcam].
+A new chief data officer and two analysts interviewed 34 people in four weeks. They read incidents, audit findings and the privacy team's data inventory [@gov-handbook-1-6]. They scored us at level 1 to 2 on the components of the DCAM model [@gov-handbook-1-5].
 
 | Area | What we found |
 | :--- | :--- |
@@ -148,4 +148,4 @@ The chief data officer owns this roadmap and reports progress to the executive c
 
 # References {#sec-references}
 
-The method follows Sections 1.5 and 1.6 of the *Data Governance Handbook* [@gov-handbook-1-5] [@gov-handbook-1-6]. The assessment used the components of the DCAM model [@gov-dcam].
+The method follows Sections 1.5 and 1.6 of the *Data Governance Handbook* [@gov-handbook-1-5] [@gov-handbook-1-6]. The assessment used the components of the DCAM model [@gov-handbook-1-5].
