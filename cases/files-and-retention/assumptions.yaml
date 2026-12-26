@@ -1,0 +1,36 @@
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have.
+case: files-and-retention
+assumptions:
+  - id: calendar
+    value: "authority's question in the first quarter of 2027; file scan in the winter of 2027-2028; retention programme started by the forum on 3 January 2028; draft schedule 0.9.0 on 7 April and schedule approved on 30 June 2028; migration plan 1.0.0 on 30 June and 1.1.0 on 4 September 2028; first notice on 10 July, pause on 24 July, restart with notice from 4 September to 30 October and deletion from 6 November 2028; raw zone expiry from 1 September 2028; first large lakehouse run on Saturday 7 October 2028, found on Monday 9 October; risk register 1.1.0 on 16 October 2028 and 1.2.0 on 22 January 2029; forum report on 23 April 2029"
+    used_in: [case, gap-analysis, migration-plan, risk-register, deck]
+    why: "The handbook gives months of the programme and seasons (summer holidays, year-end close), not dates. The budget year ends in September, as in the AI governance cases."
+    status: proposed
+  - id: schedule-details
+    value: "the split of about 180 series into about 90, 60 and 30 between the three documents; a first draft of 71 classes tested on ten data sets; the five example classes and their periods other than order data (accounting, payroll, sensor aggregates of two years, unsuccessful recruitment files of six months); the owner signing the first run, decided by the forum"
+    used_in: [gap-analysis]
+    why: "The handbook gives 180 series, 64 classes, the order rule and the accounting rule, not the other examples."
+    status: proposed
+  - id: holds-and-copies
+    value: "legal holds kept in a spreadsheet before the register; backups expiring by their 35-day retention and not edited; lakehouse snapshots kept seven days after a run; a 30-day recycle period for files; the second and third quarterly tests (19 and 7 of 50 sample accounts) and where the survivors sat"
+    used_in: [gap-analysis, migration-plan, risk-register, deck]
+    why: "The handbook gives the first test (43 of 50) and the fourth (2 of 50), the recycle period and the restores, not these values. The 35 days follow the central backups of the Security Architecture Handbook."
+    status: proposed
+  - id: waves-and-notice
+    value: "the three waves and their dates; four weeks of notice at first, then eight; no notices in July or August; two reminders through managers"
+    used_in: [migration-plan, deck]
+    why: "The handbook says the notice went out before the summer holidays and was extended to eight weeks, not the waves."
+    status: proposed
+  - id: risk-scores
+    value: "likelihood and impact of each item, the escalation thresholds (12 and 20), the review dates, the treatments and the three unmapped data sets serving two purposes each"
+    used_in: [risk-register, deck]
+    why: "The handbook describes the risks and incidents, not scores."
+    status: proposed
+  - id: decisions
+    value: "the two decisions asked of the forum in April 2029 and the hour per copy for registration"
+    used_in: [deck]
+    why: "Follow-up decisions are not in the handbook."
+    status: proposed

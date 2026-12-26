@@ -1,0 +1,5 @@
+summary: "The plan that ended keep-everything: defaults, waves of disposal for files and data sets, notice and restore, after a first notice went out the week before the holidays."
+section: "15.6, 15.4, 16.6"
+shows:
+  - "Workloads in waves with retire, retain and relocate strategies generated from a CSV file"
+  - "A disposal run with a hold check as a swimlane"

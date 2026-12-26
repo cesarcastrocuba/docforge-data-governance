@@ -1,0 +1,126 @@
+# Sources the example documents cite with [@id]. One registry for the repository,
+# with ids prefixed by case.
+sources:
+  - id: gov-handbook-1-5
+    title: "Data Governance Handbook, Section 1.5: Maturity and Starting Points"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch01-data-governance-foundations.qmd"
+  - id: gov-handbook-1-6
+    title: "Data Governance Handbook, Section 1.6: Worked Example — Scoping Governance for the Retailer"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch01-data-governance-foundations.qmd"
+  - id: gov-handbook-4-6
+    title: "Data Governance Handbook, Section 4.6: Worked Example — The First Data Policy Set"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch04-policies-standards-and-controls.qmd"
+  - id: gov-assumptions
+    title: "Sixty owners and one policy set: illustrative assumptions (cases/governance-office/assumptions.yaml)"
+    publisher: "DocForge data governance examples"
+    date: "2026-12-27"
+  - id: gov-dcam
+    title: "Data Management Capability Assessment Model (DCAM)"
+    publisher: "EDM Council"
+    date: "2024-01-01"
+    url: "https://edmcouncil.org/frameworks/dcam/"
+  - id: gov-handbook-1-4
+    title: "Data Governance Handbook, Section 1.4: Principles of Data Governance"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch01-data-governance-foundations.qmd"
+  - id: gov-handbook-3-1
+    title: "Data Governance Handbook, Section 3.1: Governance Bodies and Forums"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch03-operating-model-roles-and-stewardship.qmd"
+  - id: gov-handbook-3-2
+    title: "Data Governance Handbook, Section 3.2: Owners, Stewards and Custodians"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch03-operating-model-roles-and-stewardship.qmd"
+  - id: gov-handbook-3-3
+    title: "Data Governance Handbook, Section 3.3: Central, Federated and Computational Models"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch03-operating-model-roles-and-stewardship.qmd"
+  - id: gov-handbook-3-4
+    title: "Data Governance Handbook, Section 3.4: Decision Rights and Escalation"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch03-operating-model-roles-and-stewardship.qmd"
+  - id: gov-handbook-3-6
+    title: "Data Governance Handbook, Section 3.6: Worked Example — Naming Owners for Sixty Data Sets"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch03-operating-model-roles-and-stewardship.qmd"
+  - id: gov-handbook-4-2
+    title: "Data Governance Handbook, Section 4.2: Writing Enforceable Data Policies"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch04-policies-standards-and-controls.qmd"
+  - id: gov-handbook-4-3
+    title: "Data Governance Handbook, Section 4.3: Standards and Guidelines"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch04-policies-standards-and-controls.qmd"
+  - id: gov-handbook-4-4
+    title: "Data Governance Handbook, Section 4.4: Policy as Code"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch04-policies-standards-and-controls.qmd"
+  - id: gov-handbook-4-5
+    title: "Data Governance Handbook, Section 4.5: Exceptions and Waivers"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch04-policies-standards-and-controls.qmd"
+  - id: ret-handbook-1-6
+    title: "Data Governance Handbook, Section 1.6: Worked Example — Scoping Governance for the Retailer"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch01-data-governance-foundations.qmd"
+  - id: ret-handbook-6-6
+    title: "Data Governance Handbook, Section 6.6: Worked Example — Classifying Twelve Million Files"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch06-classification-and-sensitivity.qmd"
+  - id: ret-handbook-15-4
+    title: "Data Governance Handbook, Section 15.4: Disposal and Defensible Deletion"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch15-data-lifecycle-management.qmd"
+  - id: ret-handbook-15-6
+    title: "Data Governance Handbook, Section 15.6: Worked Example — Ending Keep-Everything"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch15-data-lifecycle-management.qmd"
+  - id: ret-handbook-16-2
+    title: "Data Governance Handbook, Section 16.2: Building a Retention Schedule"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch16-retention-schedules-and-legal-hold.qmd"
+  - id: ret-handbook-16-3
+    title: "Data Governance Handbook, Section 16.3: Legal Hold and eDiscovery"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch16-retention-schedules-and-legal-hold.qmd"
+  - id: ret-handbook-16-4
+    title: "Data Governance Handbook, Section 16.4: Retention in Backups, Logs and Indexes"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch16-retention-schedules-and-legal-hold.qmd"
+  - id: ret-handbook-16-6
+    title: "Data Governance Handbook, Section 16.6: Worked Example — The Retention Schedule in Practice"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch16-retention-schedules-and-legal-hold.qmd"
+  - id: ret-handbook-18-6
+    title: "Data Governance Handbook, Section 18.6: Worked Example — Cutting the Storage Bill by a Third"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch18-storage-strategy-and-cost-governance.qmd"
+  - id: ret-assumptions
+    title: "Twelve million files and one retention schedule: illustrative assumptions (cases/files-and-retention/assumptions.yaml)"
+    publisher: "DocForge data governance examples"
+    date: "2026-12-27"

@@ -1,0 +1,5 @@
+summary: "The risks of deleting and of keeping, after the first disposal runs: a hold that must never fail, a table emptied at year-end close, and copies that outlive the record."
+section: "16.6, 16.4, 15.6"
+shows:
+  - "A risk matrix and a RAID log generated from a CSV file"
+  - "Risks of deleting too much and of keeping too long in one register"

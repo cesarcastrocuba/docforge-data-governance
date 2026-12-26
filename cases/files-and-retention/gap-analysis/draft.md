@@ -1,0 +1,109 @@
+---
+title: "Gap Analysis: One Retention Schedule"
+doc_type: "gap-analysis"
+subtitle: "Three retention documents that no system applied, against one schedule that systems delete by"
+scope: "Retention of all data and records of Quillmere Retail Group and its acquired chain, in nine countries"
+baseline_date: "2028-01-03"
+target_date: "2028-12-29"
+version: "1.0.0"
+status: "Approved"
+owner: "Records manager"
+language: "en"
+date: "2028-06-30"
+data:
+  blocks: "data/blocks.csv"
+document_control:
+  version: "1.0.0"
+  status: "Approved"
+  owner: "Records manager"
+  reviewers:
+    - "Head of legal"
+    - "Data protection officer"
+    - "Chief financial officer"
+    - "Data platform team lead"
+  approvers:
+    - "Data governance forum (30 June 2028)"
+  history:
+    - version: "0.9.0"
+      date: "2028-04-07"
+      author: "Records manager"
+      changes: "214 requirements cited for nine countries; first draft of 71 classes"
+    - version: "1.0.0"
+      date: "2028-06-30"
+      author: "Records manager"
+      changes: "Classes cut to 64; erasure rule per class; hold register made a condition for every disposal job; approved"
+---
+
+# Purpose and Scope {#sec-purpose_scope}
+
+On 3 January 2028 the data governance forum asked the records manager, legal and the data protection officer for one retention schedule. It must cover nine countries and be usable by systems within a year [@ret-handbook-16-6] [@ret-assumptions]. This analysis compares what we had on that day with what the schedule approved today requires, block by block, and gives each gap to a work package.
+
+We had three retention documents. One came from the original company, one from the acquired chain, and the third was a records list from finance. None covered digital data well, and no system applied any of them [@ret-handbook-16-6]. Until now, every data set without a rule has kept the default of seven years from the data policy [@ret-handbook-1-6].
+
+<!-- standards -->
+
+# Baseline Architecture {#sec-baseline}
+
+| Element | January 2028 |
+| :--- | :--- |
+| Record series | About 180 in three documents, with different names for the same records [@ret-handbook-16-6] |
+| Countries | Rules for some countries, none for others; the acquired chain's document covered only its own two countries |
+| Personal data | No maximum periods; order histories of customers who left nine years earlier [@ret-handbook-16-6] |
+| Legal holds | A spreadsheet kept by legal; a dispute with a former franchisee active [@ret-handbook-16-6] |
+| Systems | No disposal anywhere; files back to the 1990s [@ret-handbook-15-6] |
+
+: The baseline {#tbl-baseline}
+
+The split of the 180 series between the three documents is approximate, because some series appear in two of them [@ret-assumptions].
+
+# Target Architecture {#sec-target}
+
+The schedule has 64 classes. Each class has a period, a trigger, the countries and laws it rests on, the action at the end and a rule for erasure requests [@ret-handbook-16-2].
+
+| Class (examples) | Period | Trigger | Action at the end | Erasure request |
+| :--- | :--- | :--- | :--- | :--- |
+| Order personal data, closed accounts | Two years | Account closed | Delete | Delete, unless a warranty claim or dispute is open |
+| Accounting records | Longest statutory period of the nine countries | End of financial year | Delete | Keep, with customer identity reduced to what tax law needs |
+| Payroll records | Longest statutory period for payroll | End of employment | Delete | Keep |
+| Store sensor readings | Two years for aggregates | Reading taken | Delete | Not personal data |
+| Recruitment files, unsuccessful | Six months | Decision | Delete | Delete |
+
+: Five of the 64 classes [@ret-handbook-16-6] [@ret-assumptions] {#tbl-classes}
+
+Three rules decided most of the design:
+
+- **The longest period wins, and fields go.** Where countries differ, the class takes the longest period. Fields that this period does not need are removed from what is kept [@ret-handbook-16-6].
+- **Two years for orders of closed accounts.** It covers warranty claims and most disputes. A longer period was asked for "in case", and refused [@ret-handbook-16-6].
+- **Holds before deletion.** No job deletes anything until legal's active holds are in the register and the job asks it [@ret-handbook-16-3].
+
+The first draft had 71 classes. The forum asked the platform team to map ten data sets with it, and the team disagreed with the stewards on four of them. Seven classes were merged. **Fewer classes delete more data than precise ones that nobody can map** [@ret-handbook-16-6].
+
+# Gap Matrices {#sec-gap_matrix}
+
+<!-- gap-summary -->
+
+<!-- gap-matrix -->
+
+# Consolidated Gaps, Solutions and Dependencies {#sec-consolidated}
+
+<!-- gap-consolidated -->
+
+# Stakeholder Concerns and Impact {#sec-impact}
+
+Legal asked that nothing covered by the franchisee dispute disappear. The answer is B-09: a test confirms that records under the hold are skipped and reported as held before the first real run [@ret-handbook-16-6]. Finance asked for the accounting classes to keep identity where tax law needs it, and nothing more. Owners asked who signs a first deletion; the forum decided that the data owner signs the first run of each data set [@ret-assumptions].
+
+The privacy team handles about 1,100 erasure requests a year. With an erasure rule per class, a request becomes a lookup instead of a debate [@ret-handbook-16-6].
+
+# Transition and Next Steps {#sec-next_steps}
+
+| Work package | Months of the programme | Output |
+| :--- | :--- | :--- |
+| WP-1 Requirements and classes | 1 to 6 | 214 cited requirements; 64 classes; erasure rules |
+| WP-2 Mapping | 3 to 9 | A class for each of the 60 critical data sets; labels for file collections |
+| WP-3 Hold register | 4 to 6 | All active holds in the register; jobs query it |
+| WP-4 Disposal | 6 to 12 | Automated disposal for most critical data sets |
+| WP-5 Evidence | From month 8 | Monthly deletion report; quarterly test across copies |
+
+: Work packages; month 1 is January 2028 [@ret-handbook-16-6] {#tbl-next}
+
+Backups are not edited. They expire by their own retention of 35 days, and the deletion report says so [@ret-assumptions]. The schedule is reviewed every year and when a law changes; the records manager owns it.

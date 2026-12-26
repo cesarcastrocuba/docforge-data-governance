@@ -1,0 +1,12 @@
+- {area: processes, name: "Decisions about data", current: "Taken by whoever runs the system, or not at all", target: "Taken by the owner of the data set; cross-domain ones by the forum, one per meeting", owner: "Chief data officer"}
+- {area: processes, name: "Escalation of shared data", current: "No path; disputes waited", target: "30 days in the forum, then the executive committee with a two-page paper", owner: "Chief data officer"}
+- {area: processes, name: "Exceptions to standards", current: "Granted informally by IT", target: "Owner decides low-risk ones within five working days; every exception has an end date", owner: "Data office"}
+- {area: organisation, name: "Owners", current: "None named; 'IT' assumed", target: "One business owner for each of the 60 critical data sets", owner: "Domain owners"}
+- {area: organisation, name: "Stewards", current: "Informal experts", target: "One steward per data set, two days a week, trained", owner: "Data owners"}
+- {area: organisation, name: "Data office", current: "Chief data officer and two analysts", target: "Five people, no operational data work", owner: "Chief data officer"}
+- {area: information, name: "Catalog of roles", current: "Spreadsheet of systems", target: "Owner, steward and custodian recorded for each data set in the catalog", owner: "Data office"}
+- {area: information, name: "Decision register", current: "Minutes nobody reads", target: "Public register with the reason for each decision", owner: "Chief data officer"}
+- {area: locations, name: "Where governance happens", current: "Head office only", target: "Four domain councils; the acquired chain's data through the same domains", owner: "Domain owners"}
+- {area: management, name: "Reporting", current: "None", target: "Quarterly report to the executive committee in outcome measures", owner: "Chief data officer"}
+- {area: management, name: "Steward activity", current: "Not measured", target: "Data sets without an active steward after 60 days reported to the owner's manager", owner: "Data office"}
+- {area: suppliers, name: "Data from suppliers", current: "Owner unclear; suppliers create most product attributes", target: "Owned by the domain that manages the relationship", owner: "Merchandising director"}
