@@ -5,7 +5,7 @@
 case: recovery-and-keys
 assumptions:
   - id: calendar
-    value: "risk committee's question on 10 January 2028; encryption standard 1.0.0 on 31 January and 1.1.0 on 30 October 2028; recovery plan 1.0.0 on 28 April and 1.1.0 on 24 July 2028; first restore round in May 2028, second in July; readiness report on 26 June 2028; ransomware at the acquired chain's file servers on Saturday 16 September 2028; file servers in the vault scope in November 2028; readiness deck on 27 November 2028; exceptions ending on 15 May 2029"
+    value: "risk committee's question on 10 January 2028; encryption standard 1.0.0 on 31 January and 1.1.0 on 30 October 2028; recovery plan 1.0.0 on 28 April and 1.1.0 on 24 July 2028; first restore round in May 2028, second in July; readiness report on 26 June 2028; ransomware at the acquired chain's file servers on Monday 18 September 2028; file servers in the vault scope in November 2028; readiness deck on 27 November 2028; exceptions ending on 15 May 2029"
     used_in: [case, tech-standards, bcdr, deck]
     why: "The handbook gives durations (six months, nine months, two months, three months after the report), not dates. The ransomware date is shared with the data architecture cases."
     status: proposed

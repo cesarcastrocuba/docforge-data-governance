@@ -71,17 +71,17 @@ The incident landed where the scope was not
 ---
 
 <!-- layout: content -->
-Kicker: Saturday 16 September 2028
+Kicker: Monday 18 September 2028
 # The acquired chain's file servers took 31 hours to restore
 
 ```diagram
 type: incident-timeline
 id: fig-deck-ransomware
 title: "Ransomware at the acquired chain's file servers"
-alt: "Timeline. Saturday 16 September: file servers encrypted. Same day: snapshots found intact. Restore planned for about six hours. Restore took about 31 hours because of millions of small files. November: file servers added to the vault scope and a file restore test added to tier 2."
+alt: "Timeline. Monday 18 September: file servers encrypted. Same day: snapshots found intact. Restore planned for about six hours. Restore took about 31 hours because of millions of small files. November: file servers added to the vault scope and a file restore test added to tier 2."
 events:
-  - {id: enc, time: "16 Sep", label: "File servers encrypted"}
-  - {id: snap, time: "16 Sep", label: "Snapshots intact", kind: action}
+  - {id: enc, time: "18 Sep", label: "File servers encrypted"}
+  - {id: snap, time: "18 Sep", label: "Snapshots intact", kind: action}
   - {id: plan, time: "Plan", label: "About 6 hours"}
   - {id: actual, time: "Actual", label: "About 31 hours", kind: milestone}
   - {id: scope, time: "Nov", label: "In the vault scope", kind: action}
