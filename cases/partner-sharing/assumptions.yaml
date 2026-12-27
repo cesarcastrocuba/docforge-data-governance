@@ -10,7 +10,7 @@ assumptions:
     why: "The handbook gives durations (a month asked, seven weeks, month two, three months' notice, eight weeks, seven weeks), not dates."
     status: proposed
   - id: sharing-before
-    value: "basket data pseudonymized under the analytics key in the lakehouse; ad hoc sales reports by product before the programme"
+    value: "basket data pseudonymized under the analytics key in the lakehouse; ad hoc sales reports by product before the programme; the loyalty notice covers the programme and the retailer's own analytics; value target of about 1 million euros of supplier-funded promotions in the first year"
     used_in: [case, threat-model]
     why: "The handbook does not describe the state before the request; the analytics key comes from the customer master data case."
     status: proposed
@@ -20,12 +20,12 @@ assumptions:
     why: "The handbook gives the result of the test (14 of 50), not how it was done."
     status: proposed
   - id: clean-room-design
-    value: "the names of the three templates; new templates gated by the privacy office's approval in the template store; no query console; named accounts; key rotation per programme year; sensitive products excluded; outputs logged for two years; the differencing test of March 2028; the threat list and its levels; the residual risks and who bears them; the data protection impact assessment completed on 20 March 2028, before go-live; the supplier not a joint controller because it only runs fixed templates and receives results for groups of 50 or more"
+    value: "the names of the three templates; new templates gated by the privacy office's approval in the template store; no query console; named accounts; key rotation per programme year; sensitive products excluded; outputs logged for two years; the differencing test of March 2028; the threat list and its levels; the residual risks and who bears them; the data protection impact assessment completed on 20 March 2028, before go-live; the Article 6(4) compatibility assessment of the aggregate analysis (link, context, nature of data, consequences, safeguards); the assessment that the supplier is not a joint controller because the retailer alone decides templates, data, parameters and platform and supplier proposals are only requests, with an Article 26 arrangement as fallback; the boundary design of the clean room and its crossings; the clean-room key derived with a retailer-held secret and its utility cost across programme years"
     used_in: [adr, threat-model]
     why: "The handbook gives three templates, the minimum group of 50, output controls and the contract, not these details."
     status: proposed
   - id: review-details
-    value: "the findings LR-01 to LR-06, their severities, owners and dates; the utility tree; the method label; the export test of the exit plan named as a finding"
+    value: "the findings LR-01 to LR-06, their severities, owners and dates; the utility tree; the method label; the export test of the exit plan named as a finding; support from abroad starting only once the pseudonymized view is live and LR-04 is closed; the fields of a transfer register entry for the analytics route"
     used_in: [arch-review]
     why: "The handbook gives the routes, the decisions, the sub-processor and the refreshed exit plan, not a review format."
     status: proposed

@@ -28,7 +28,7 @@ document_control:
     - version: "1.1.0"
       date: "2027-11-15"
       author: "Chief data officer"
-      changes: "Protection standard: 18-month transition for existing systems; exception levels made to depend on the class of data first"
+      changes: "Protection standard: 18-month transition for existing systems; exception levels made to depend on the class of data first, with Restricted data under a compensating control at medium risk; a fourth level, above risk appetite, decided by the executive committee; use of the principles in design reviews"
 ---
 
 # Purpose and Scope {#sec-purpose}
@@ -37,7 +37,7 @@ In March 2027 we had 46 pages of data rules in five documents, with 208 statemen
 
 This document replaces all five. It states the six principles of the data policy that the executive committee approved on 14 June 2027 [@gov-assumptions], and the eight standards that turn them into requirements an auditor can test. A principle guides a decision where no rule exists. A requirement says what must be true, who makes it true and who checks it [@gov-handbook-4-2]. The executive committee owns the policy; the chief data officer maintains this document for it.
 
-The policy set took less than four months, from the forum's first meeting on 6 May 2027 to the standards published on 30 August, counted from the start of the policy work rather than from the roadmap's approval on 12 April [@gov-assumptions].
+The policy set took less than four months, from 6 May to 30 August 2027 [@gov-assumptions].
 
 The policy applies to all data the group creates, buys or holds, in every country and in the acquired chain. It does not repeat the law or external standards; it points to them [@gov-handbook-4-3].
 
@@ -45,7 +45,7 @@ The policy applies to all data the group creates, buys or holds, in every countr
 
 # Principles {#sec-principles}
 
-The principles below are generated from the data file that also feeds the catalog's help page, so both quote the same words. Each one passed a test: it must change at least one decision we would otherwise take differently [@gov-handbook-1-4].
+The principles below are generated from the data file that also feeds the catalog's help page, so both quote the same words. Each one passed a test: it must change at least one decision we would otherwise take differently [@gov-handbook-1-4]. In the first quarter after the policy was approved, design reviews cited the principles 41 times; the most frequent was "one accountable owner", and four new data sets were held back until an owner signed [@gov-handbook-1-4].
 
 <!-- principles -->
 
@@ -87,14 +87,14 @@ The classification standard unified the three earlier schemes into four classes:
 
 *Changed in version 1.1.0.*
 
-Version 1.0.0 of the protection standard required customer-managed keys for all Restricted data from the first day. Forty-two legacy systems could not comply. The exceptions arrived in bulk, and the forum spent two meetings on them [@gov-handbook-4-6] [@gov-assumptions]. The standard now applies at once to new systems and gives existing systems 18 months, until 15 May 2029 [@gov-assumptions].
+Version 1.0.0 of the protection standard required customer-managed keys for all Restricted data from the first day. Forty-two legacy systems could not comply. The exceptions arrived in bulk, and the forum spent two meetings on them [@gov-handbook-4-6] [@gov-assumptions]. The standard now applies at once to new systems and gives existing systems 18 months, until 15 May 2029 [@gov-assumptions]. An existing system with a compensating control in place is a medium-risk exception, which its owner decides, so these cases no longer reach the forum [@gov-assumptions].
 
 | Level | When | Decided by | Within | Lasts at most |
 | :--- | :--- | :--- | :--- | :--- |
 | Low | Internal data, with a compensating control in place | Data owner | Five working days | Twelve months |
-| Medium | Confidential data, or Internal data without a compensating control | Data owner, advised by security or privacy; for a requirement of the protection standard, with the agreement of the chief information security officer | Ten working days | Twelve months |
+| Medium | Confidential data; Internal data without a compensating control; Restricted data with a compensating control in place, such as a legacy system in transition | Data owner, advised by security or privacy; for Restricted data or a requirement of the protection standard, with the agreement of the chief information security officer and the data protection officer's opinion | Ten working days | Twelve months |
 | High | Restricted data without a compensating control | Data governance forum, with the data protection officer's recorded opinion; executive committee informed | Next meeting | Six months |
-| Very high | Any exception that puts the risk above the group's risk appetite | Executive committee, on the forum's proposal | Next meeting | Six months |
+| Above risk appetite | Any exception that puts the risk above the group's risk appetite | Executive committee, on the forum's proposal | Next meeting | Six months |
 
 : Exception levels [@gov-handbook-4-5] [@gov-assumptions] {#tbl-exceptions}
 

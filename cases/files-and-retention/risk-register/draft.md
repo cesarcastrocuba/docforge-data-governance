@@ -88,10 +88,11 @@ The highest impact has the lowest likelihood: R-01. A deletion under the franchi
 | R-04 | Extracts and test copies registered in the catalog with a class; untracked copies removed | Chief data officer | 29 June 2029 |
 | R-06, TD-01 | The three unmapped data sets split by purpose, each part with its own class | Records manager | 30 March 2029 |
 | R-09 | Quarterly review of every legal hold with its matter; release recorded in the register and passed to the jobs | Head of legal | Each quarter, first by 30 March 2029 |
+| R-10 | Residual risk accepted by the forum with the schedule; country rules reviewed when a limitation period changes | Head of legal | Each year |
 | R-07 | Monthly check of permissions on the 120 folders locked after the scan | Collection owners | Monthly |
 
 : Treatment plan [@ret-assumptions] {#tbl-treatment}
 
 # Monitoring and Review {#sec-monitoring_and_review}
 
-The records manager reviews this register monthly with the platform team, and the forum sees the items scored 12 or more. The measures are the monthly deletion report, the quarterly test across copies and the share of data held beyond its retention period [@ret-handbook-16-6]. The register is next reviewed on 26 February 2029. The authority's letter of 8 January 2029 announced an inspection, with a submission due on 5 February; the monthly deletion reports and the quarterly test results may be requested as evidence [@ret-assumptions]. R-08 was carried over from the file scan of the winter, where it was closed before this register began.
+The records manager reviews this register monthly with the platform team, and the forum sees the items scored 12 or more. The measures are the monthly deletion report, the quarterly test across copies and the share of data held beyond its retention period [@ret-handbook-16-6]. The register is next reviewed on 26 February 2029. The authority's letter of 8 January 2029 announced an inspection, with a submission due on 5 February; the monthly deletion reports and the quarterly test results may be requested as evidence [@ret-assumptions]. R-08 was carried over from the file scan of the winter, where it was closed before this register began; it stays as a lesson for the next scan. The ransomware of 18 September 2028 on the acquired chain's head-office file servers came before the first file deletions of 6 November, so its restore from snapshots brought back no deleted file; any restore since then has the deletions applied again (A-01) [@ret-assumptions].

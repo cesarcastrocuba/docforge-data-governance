@@ -65,9 +65,9 @@ Chosen option: **"Aggregated monthly reports"** for standard questions, together
 
 - Good, because no record-level customer data leaves the retailer.
 - Good, because the supplier gets the analyses it asked for in a form we control.
-- Neutral, because producing aggregates and clean-room outputs from pseudonymized baskets is processing for a new purpose, joint promotion analysis. We rely on a lawful basis of its own, legitimate interest (GDPR Article 6(1)(f)), backed by a legitimate interest assessment, and the privacy notice for members is updated before go-live to describe the analysis [@shr-handbook-11-6]. We do not claim compatibility under Article 6(4) for it [@shr-gdpr].
-- Neutral, because the roles are fixed: the retailer is the controller, and the platform provider that operates the clean room for us is our processor under a processing contract (GDPR Article 28) [@shr-handbook-11-6]. The supplier is not a joint controller under Article 26: it does not determine the purposes and means of processing the baskets, because it can only run templates we have fixed on data we load, and it receives only results for groups of 50 or more, which are not personal data in its hands (Recital 26) [@shr-gdpr] [@shr-assumptions].
-- Neutral, because the baskets of about 4.6 million members [@shr-handbook-13-6] can reveal health or religion. The privacy office therefore carries out a data protection impact assessment under Article 35, on the advice of the data protection officer, and go-live waits for its completion [@shr-gdpr] [@shr-assumptions].
+- Neutral, because producing aggregates and clean-room outputs from pseudonymized baskets is further processing for a purpose other than the one for which loyalty data was collected, joint promotion analysis. Without consent or a law to rely on, it is allowed only if it passes the compatibility test of GDPR Article 6(4). We ran that test: (a) the link between purposes is close, since the members' notice already covers the retailer's own analysis of the programme; (b) the context is a loyalty relationship in which members expect their purchases to shape offers, not to be handed to a supplier, so no member-level data goes to the supplier; (c) baskets can reveal health or religion, so products on the sensitive categories list are excluded from every template; (d) the possible consequences for members are limited, because the supplier receives only counts and rates for groups of 50 or more; and (e) the safeguards are pseudonymization under the analytics key and aggregation with a minimum group and suppression [@shr-gdpr] [@shr-assumptions]. We conclude that the aggregate analysis is compatible with the original purpose. We also document a legitimate interest assessment (Article 6(1)(f)) for the analysis, and the privacy notice for members is updated before go-live to describe it [@shr-handbook-11-6].
+- Neutral, because the roles are fixed: the retailer is the controller, and the platform provider that operates the clean room for us is our processor under a processing contract (GDPR Article 28) [@shr-handbook-11-6]. We assessed whether the supplier would be a joint controller under Article 26, which turns on whether it jointly determines the purposes and the means of the processing, not on whether it sees personal data. The supplier funds the promotions and has an interest in the analysis, so we looked at who decides. The retailer alone decides which templates exist, what data is loaded, the minimum group, the suppression rules and the platform that runs them. The supplier may propose a template, but a proposal is only a request: the privacy office and the commerce director decide whether it is built and run, and they can refuse it. On these facts the supplier does not determine purposes or means of the processing of the baskets, and it is not a joint controller [@shr-gdpr] [@shr-assumptions]. If the facts change, for example if the supplier gains a say over templates, data or parameters, we conclude an arrangement under Article 26 before the change takes effect.
+- Neutral, because the baskets of about 4.6 million members [@shr-handbook-13-6] can reveal health or religion. The privacy office therefore carries out a data protection impact assessment under Article 35, on the advice of the data protection officer, and go-live waits for its completion. This decision stands only if the assessment finds the residual risk acceptable; otherwise it is revisited, and prior consultation under Article 36 is considered [@shr-gdpr] [@shr-assumptions].
 - Bad, because the programme goes live in about seven weeks instead of four.
 - Bad, because some local questions cannot be answered: results for groups below the minimum are suppressed.
 - Neutral, because the contract bans re-identification attempts and onward sharing and gives us audit rights; the clean room makes the ban checkable, not unnecessary [@shr-handbook-11-6].
@@ -82,7 +82,7 @@ The privacy office reviews every output of the first three months [@shr-handbook
 
 - Good, because it is what the supplier asked for and the quickest to deliver.
 - Bad, because a motivated intruder test re-identified 14 of 50 sampled baskets by combining store, date, time and a few rare products with public posts and loyalty receipts [@shr-handbook-11-6] [@shr-assumptions].
-- Bad, because it would be a further purpose incompatible with the one for which loyalty data was collected, and the loyalty notice does not cover it (GDPR Articles 5(1)(b) and 6(4)) [@shr-gdpr].
+- Bad, because the same Article 6(4) test fails for it: record-level baskets would go to the supplier, the test showed that pseudonymization alone does not protect them, and the loyalty notice does not cover sharing with suppliers, so it would be a further purpose incompatible with the one for which loyalty data was collected (GDPR Articles 5(1)(b) and 6(4)) [@shr-gdpr].
 
 ## Aggregated monthly reports {#sec-option-aggregates}
 
@@ -91,7 +91,7 @@ The privacy office reviews every output of the first three months [@shr-handbook
 
 ## Clean room with templates {#sec-option-clean-room}
 
-- Good, because approved analyses run on combined data and only checked results come out [@shr-handbook-11-3].
+- Good, because approved analyses run on combined data and only checked results come out [@shr-handbook-11-5].
 - Bad, because templates and output checks need review time, and a careless template can leak small groups.
 
 ## Synthetic basket data {#sec-option-synthetic}
@@ -101,4 +101,4 @@ The privacy office reviews every output of the first three months [@shr-handbook
 
 # More Information {#sec-more}
 
-The test followed the motivated intruder approach of the UK Information Commissioner's guidance on anonymisation [@shr-ico]. The design of the outputs is examined in the threat model of the sharing design.
+The test followed the motivated intruder approach of the UK Information Commissioner's guidance on anonymisation [@shr-ico]; the EU-level reference on anonymisation techniques is the Article 29 Working Party's Opinion 05/2014 [@shr-wp29-anonymisation]. The design of the outputs is examined in the threat model of the sharing design.

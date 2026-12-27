@@ -36,7 +36,7 @@ document_control:
     - version: "2.0.0"
       date: "2028-11-24"
       author: "Chief data officer"
-      changes: "After the ransomware of 18 September: the acquired chain's file servers in the vault scope, proposed by the forum and approved by the audit committee; a file restore test in tier 2; a readiness report line for data outside the vault; tier 1 tests of the third quarter; owners of the tier 1 data sets; strategy per tier 1 data set; dual control for opening the vault"
+      changes: "After the ransomware of 18 September: the acquired chain's file servers in the vault scope, proposed by the forum and approved by the audit committee; a file restore test in tier 2; a readiness report line for data outside the vault; the quarterly round of tier 1 tests of August to October; owners of the tier 1 data sets; strategy per tier 1 data set; dual control for opening the vault"
 ---
 
 # Scope and Context {#sec-scope_and_context}
@@ -68,7 +68,7 @@ Tier 1 has three recovery times because three kinds of event need them. A failed
 
 Each tier 1 data set has an owner who chose its tier and confirms its restored data [@rec-handbook-17-6].
 
-| Data set | Owner | How it is recovered |
+| Data set | Owner | Notes |
 | :--- | :--- | :--- |
 | Order database | Commerce director | Replica failover within the hour; point-in-time restore in four hours; vault within 24 hours |
 | Available stock | Supply chain director | Rebuilt from events and store systems; 60-second freshness after recovery |
@@ -79,7 +79,9 @@ Each tier 1 data set has an owner who chose its tier and confirms its restored d
 
 : Owners of the tier 1 data sets [@rec-handbook-17-6] {#tbl-owners}
 
-Available stock is not copied to a standby: it is rebuilt from events and store systems, so its strategy is a pilot light [@rec-handbook-17-6] [@rec-assumptions]. The payroll export is in tier 1 because staff must be paid on the day, and the tier holds it to the same one-hour objective as the other five. The package that produces it awaits replacement and runs under a dated key exception until May 2029, so it is kept as a pilot-light copy in the second region rather than a warm standby [@rec-handbook-17-6] [@rec-assumptions].
+Available stock has no standby copy of its own: it is rebuilt from source, from the events and store systems [@rec-handbook-17-6]. The events are replicated to the second region, where the stock service runs at minimum size and is scaled up to replay them. The plan's four strategies have no separate entry for a rebuild from source, so the table records it as a pilot light, the nearest of them: only the replicated core runs before a recovery [@rec-assumptions].
+
+The payroll export is in tier 1 because staff must be paid on the day, and the tier holds it to the same one-hour objective as the other five. The package that produces it awaits replacement and runs under a dated key exception until 15 May 2029, so it is kept as a pilot-light copy in the second region rather than a warm standby. A pilot light leaves less margin for a one-hour objective than a warm standby, so the human resources director holds this as a dated objective exception that ends with the key exception on 15 May 2029; each quarterly test checks the hour, and the forum reviews the exception if a test misses it [@rec-handbook-17-6] [@rec-assumptions].
 
 # Risk Assessment {#sec-risk_assessment}
 
@@ -87,7 +89,7 @@ Available stock is not copied to a standby: it is rebuilt from events and store 
 | :--- | :--- |
 | A copy cannot be decrypted | A key that had never been escrowed stopped the first vault exercise for nine hours [@rec-handbook-17-6] |
 | A dependency nobody wrote down | A data set restores complete but useless when the reference data it needs was never backed up [@rec-handbook-17-4] |
-| Snapshots expire before the promise | Two lakehouse tables could not be restored to the asked date: snapshots expired after 7 days, the backup promise was 35 [@rec-assumptions] |
+| Snapshots expire before the promise | Two lakehouse tables could not be restored to the asked date: snapshots expired after 7 days, the backup promise was 35; both figures follow the data engineering cases [@rec-assumptions] |
 | Data outside the vault | The acquired chain's file servers were outside it in September 2028 and took about 31 hours to restore [@rec-handbook-17-6]; tier 3 keeps isolated copies outside the vault, with a cyber recovery objective of a week; tier 4 and untiered data have no isolated copy |
 
 : What can stop a recovery {#tbl-risks}
@@ -96,7 +98,7 @@ Available stock is not copied to a standby: it is rebuilt from events and store 
 
 **Backup policy.** Tiers 1 to 3 follow the 3-2-1-1-0 rule: three copies, on two kinds of media, one off-site, one immutable or isolated, and zero errors in the last restore check. Tier 4 follows a simpler rule [@rec-handbook-17-6]: two copies, one off-site [@rec-assumptions].
 
-**Vault scope.** Tiers 1 and 2, with their configuration, identity data and escrowed keys [@rec-handbook-17-6]. The scope follows the tiers: a data set that moves to tier 2 enters the vault the next month. Since version 2.0.0 the scope also holds the acquired chain's file servers: after the ransomware of September, the forum proposed adding them and the audit committee approved it [@rec-handbook-17-6] [@rec-assumptions].
+**Vault scope.** Tiers 1 and 2, with their configuration, identity data and escrowed keys [@rec-handbook-17-6]. The scope follows the tiers: a data set that moves to tier 2 enters the vault the next month. Since version 2.0.0 the scope also holds the acquired chain's head-office file servers: after the ransomware of September, the forum proposed adding them and the audit committee approved it [@rec-handbook-17-6]. They are not one of the 40 data sets and have no tier yet, so they enter under a named scope exception. Their owner is the acquired chain's managing director; until their tier is set at the review of 30 April 2029, they follow the vault rules and the file restore test of tier 2 [@rec-assumptions].
 
 **Software as a service.** Fourteen applications were reviewed; six received a third-party backup [@rec-handbook-17-6], among them the loyalty platform [@rec-assumptions].
 
@@ -121,7 +123,9 @@ Every data set has a written procedure that names its backup, its keys in the es
 
 # Exercising and Testing {#sec-exercising_and_testing}
 
-The first round of restore tests covered all 40 data sets from 2 May to 15 June 2028; the lakehouse tables were tested last, in the quarterly drill of 15 June [@rec-assumptions]. Staff who had not built the systems used the written procedures and escrowed keys [@rec-handbook-17-6]. Thirty-one passed. Nine failed: keys missing from escrow, undocumented dependencies, snapshot expiry shorter than the promise, or no procedure at all. All nine passed in the second round, in July [@rec-handbook-17-6] [@rec-assumptions]. The tier 1 tests of the third quarter, from 16 August to 11 October, passed six of six [@rec-assumptions].
+The first round of restore tests covered all 40 data sets from 2 May to 15 June 2028; the lakehouse tables were tested last, in the quarterly drill of 15 June [@rec-assumptions]. Staff who had not built the systems used the written procedures and escrowed keys [@rec-handbook-17-6]. Thirty-one passed. Nine failed: keys missing from escrow, undocumented dependencies, snapshot expiry shorter than the promise, or no procedure at all. All nine passed in the second round, in July [@rec-handbook-17-6] [@rec-assumptions]. The quarterly round of tier 1 tests of August to October passed six of six [@rec-assumptions].
+
+The half-yearly tests of the eight tier 2 data sets last tested from 23 to 29 May 2028 fall due from 23 to 29 November 2028; those of the four tested in July fall due by 14 January 2029. The readiness report lists every data set overdue for testing [@rec-handbook-17-4]; this plan records no result for a test not yet run.
 
 <!-- bcdr-tests -->
 

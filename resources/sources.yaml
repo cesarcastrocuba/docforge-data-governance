@@ -325,3 +325,23 @@ sources:
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-27"
     url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch16-retention-schedules-and-legal-hold.qmd"
+  - id: gov-handbook-6-6
+    title: "Data Governance Handbook, Section 6.6: Worked Example — Classifying Twelve Million Files"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch06-classification-and-sensitivity.qmd"
+  - id: rec-handbook-12-1
+    title: "Data Governance Handbook, Section 12.1: Protection Requirements per Class"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch12-protection-and-encryption-policy.qmd"
+  - id: shr-scc
+    title: "Commission Implementing Decision (EU) 2021/914 on standard contractual clauses for the transfer of personal data to third countries"
+    publisher: "European Commission"
+    date: "2021-06-04"
+    url: "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj"
+  - id: shr-wp29-anonymisation
+    title: "Opinion 05/2014 on Anonymisation Techniques (WP216)"
+    publisher: "Article 29 Data Protection Working Party"
+    date: "2014-04-10"
+    url: "https://ec.europa.eu/justice/article-29/documentation/opinion-recommendation/files/2014/wp216_en.pdf"

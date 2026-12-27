@@ -50,7 +50,7 @@ Each event is a decision that nobody had the right to take. This roadmap therefo
 
 # Baseline Architecture {#sec-baseline_architecture}
 
-A new chief data officer and two analysts interviewed 34 people in four weeks. They read incidents, audit findings and the privacy team's data inventory [@gov-handbook-1-6]. They scored us at level 1 to 2 on the components of the DCAM model [@gov-handbook-1-5].
+A new chief data officer and two analysts interviewed 34 people in four weeks. They read incidents, audit findings and the privacy team's data inventory [@gov-handbook-1-6]. They scored us at level 1 to 2 on the components of the DCAM model [@gov-handbook-1-6].
 
 | Area | What we found |
 | :--- | :--- |
@@ -59,7 +59,7 @@ A new chief data officer and two analysts interviewed 34 people in four weeks. T
 | Classification | Three schemes that do not match: three levels, two levels and a list of record types [@gov-handbook-4-6] |
 | Retention | No schedule; order histories kept "forever" by default [@gov-assumptions] |
 | Audit | Two open findings on retention and one on access reviews [@gov-handbook-4-6] |
-| AI | No rule for documents or data that an assistant may read |
+| AI | No rule for documents or data that an assistant may read [@gov-handbook-1-6] |
 
 : The baseline in March 2027 {#tbl-baseline}
 
@@ -67,7 +67,7 @@ The team listed eleven pain points with rough costs. The cost figures are bands,
 
 # Target Architecture {#sec-target_architecture}
 
-We will not design a structure first. We will write each pain point as a decision, find who should take it, and measure the first result [@gov-handbook-1-5].
+We will not design a structure first. We will write each pain point as a decision, find who should take it, and measure the first result [@gov-handbook-1-6].
 
 | Pain point | Decision | Proposed owner | First measure |
 | :--- | :--- | :--- | :--- |

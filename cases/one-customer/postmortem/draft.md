@@ -9,7 +9,6 @@ status: "final"
 authors:
   - "Master data team lead"
   - "Customer data steward"
-  - "Data protection officer"
 date: "2027-12-03"
 started: "2027-11-15T22:00:00+01:00"
 detected: "2027-11-16T09:40:00+01:00"
@@ -27,7 +26,7 @@ document_control:
   reviewers:
     - "Commerce director"
     - "Customer data stewards"
-    - "Head of data quality"
+    - "Data protection officer"
   approvers:
     - "Data governance forum"
   history:
@@ -41,7 +40,7 @@ document_control:
 
 On 15 November 2027 the first matching run across both estates merged 2,300 accounts of unrelated customers of the acquired chain [@cus-handbook-8-6]. All of them had 1 January 1900 as their date of birth. The acquired chain had stored that date for every customer whose birth date it did not know. The probabilistic step of matching treated the placeholder as a real value. With a common surname and the same "birthday", strangers became one person [@cus-handbook-8-6].
 
-The golden records had not left the hub. A steward found the clusters the next morning, publication was frozen and the run rolled back [@cus-assumptions]. Had the privacy go-live of 22 November come first, an access request could have returned another person's orders.
+The golden records had not left the hub. A steward found the clusters the next morning, publication was frozen and the run rolled back [@cus-assumptions]. Had the run published directly to the privacy tool, an access request could have returned another person's orders.
 
 <!-- postmortem-metrics -->
 
@@ -52,7 +51,7 @@ The golden records had not left the hub. A steward found the clusters the next m
 - **Customers:** none. No golden record was published outside the hub's staging area [@cus-assumptions].
 - **Privacy:** the go-live of the enterprise identifier for access and erasure requests moved from 22 to 29 November 2027.
 - **People:** three days of the master data team and one day of each of two stewards [@cus-assumptions].
-- **What it could have been:** an access request answered with the data of up to 60 strangers, which is a personal data breach to report within 72 hours under Article 33 of the GDPR unless it is unlikely to result in a risk to the people concerned [@cus-gdpr]. The merge in staging was itself recorded in the breach register as an integrity incident without notification, as Article 33(5) requires documentation of every breach [@cus-gdpr]. The data protection officer advised on 16 November that the incident was unlikely to result in a risk to the people concerned, because nothing had left staging, and the privacy office recorded it the same day without notification [@cus-assumptions].
+- **What it could have been:** an access request answered with the data of up to 60 strangers, which is a personal data breach to report within 72 hours under Article 33 of the GDPR unless it is unlikely to result in a risk to the people concerned [@cus-gdpr]. The merge in staging was itself recorded in the breach register as an integrity incident without notification, as Article 33(5) requires documentation of every breach [@cus-gdpr]. The data protection officer advised on 16 November that the incident was unlikely to result in a risk to the people concerned, because nothing had left staging, the commerce director decided not to notify, and the privacy office recorded it the same day [@cus-assumptions].
 
 # Contributing Factors {#sec-contributing_factors}
 
@@ -76,7 +75,7 @@ The commerce director froze publication on 16 November, and the master data team
 
 # Detection {#sec-detection}
 
-A steward's routine morning check sorts golden records by the number of linked accounts. Sixty-one records had more than 20 accounts each. Detection depended on that habit; there was no automatic limit (MD-03) [@cus-assumptions].
+A steward's personal habit was to sort the golden records by the number of linked accounts each morning. Sixty-one records had more than 20 accounts each. Detection depended on that habit; there was no automatic limit (MD-03) [@cus-assumptions].
 
 # Action Items {#sec-action_items}
 
@@ -97,7 +96,7 @@ A steward's routine morning check sorts golden records by the number of linked a
 ## Where we got lucky {#sec-got_lucky}
 
 - Publication outside the hub was gated: the run could write only to the staging area, so the false golden records reached no privacy request and no loyalty balance.
-- A steward happened to sort the golden records by size that morning, out of personal habit; that check is now a rule and an automatic limit (MD-03).
+- A steward happened to sort the golden records by size that morning, out of personal habit; that check is now part of the stewardship procedure (MD-06) and backed by an automatic limit (MD-03).
 
 **Profile data for defaults and placeholders before matching on them** [@cus-handbook-8-6].
 
@@ -107,4 +106,4 @@ A steward's routine morning check sorts golden records by the number of linked a
 
 # Supporting Information {#sec-supporting_information}
 
-Steward ticket MDM-118, the hub's run logs, the profiling report of 22 November and tickets MDM-121 and MDM-122, which hold the validity rules until the next version of the data architecture records them.
+Steward ticket MDM-118, the hub's run logs, the profiling report of 22 November and tickets MDM-121 and MDM-122, which hold the validity rules until the next version of the data architecture records them. The data protection impact assessment of 8 November is reviewed under Article 35(11) of the GDPR, because the risk of the processing changed with the placeholder finding (MD-07) [@cus-gdpr].

@@ -35,7 +35,7 @@ document_control:
     - version: "1.2.0"
       date: "2029-01-22"
       author: "Head of the governance office"
-      changes: "Issue I-02 and assumption A-01 after the authority's letter of 8 January; R-05 and R-06 raised after the self-check"
+      changes: "Issue I-02 and assumption A-01 after the authority's letter of 8 January; R-05 and R-06 raised after the self-check; R-03 re-scored from 15 to 10 once the file servers were in the vault in November 2028; I-01 completed with its entry in the breach log"
 ---
 
 # Context and Scope {#sec-context_and_scope}
@@ -79,9 +79,9 @@ R-02 scores highest. The quarterly test across copies found 43 of 50 sample acco
 
 <!-- raid-log -->
 
-**I-01, the HR drafts.** Six weeks into the pilot of the store assistant, it cited a draft HR procedure on shift allowances. A group named "all staff, temporary" had been added months earlier to share one approved document and gave every employee read access to a drive with about 230 drafts. The drafts were removed within a day. The forum added a monthly permission review of the 14 drives and an alert on any new group that grants access to all staff [@lib-handbook-19-6]. R-01 stays above appetite because file shares outside the 14 drives have no such alert yet [@lib-assumptions].
+**I-01, the HR drafts.** Six weeks into the pilot of the store assistant, it cited a draft HR procedure on shift allowances. A group named "all staff, temporary" had been added months earlier to share one approved document and gave every employee read access to a drive with about 230 drafts. The drafts were removed within a day. The forum added a monthly permission review of the 14 drives and an alert on any new group that grants access to all staff [@lib-handbook-19-6]. The privacy operations lead assessed the exposure in the breach log (IN-02) on 23 March 2028: the drafts were procedures that named no employee, so it was logged as a confidentiality incident, not a personal data breach, and nothing was notified [@lib-assumptions]. R-01 stays above appetite because file shares outside the 14 drives have no such alert yet [@lib-assumptions].
 
-**I-02, the inspection.** The authority announced on 8 January 2029 an inspection after a rise in complaints about access requests, mostly from customers of the acquired chain. It asked for documents within four weeks and announced an on-site visit four weeks later. It named records of processing, rights handling, retention and processor contracts [@lib-handbook-21-6]. The self-check of the four areas found the two gaps now scored in R-05 and R-06. Both are disclosed in the submission with their correction dates; the three records entries are due before the visit. The chief data officer leads the preparation; the data protection officer is the authority's contact point and advises.
+**I-02, the inspection.** The authority announced on 8 January 2029 an inspection after a rise in complaints about access requests, mostly from customers of the acquired chain. It asked for documents within four weeks and announced an on-site visit four weeks later. It named records of processing, rights handling, retention and processor contracts [@lib-handbook-21-6]. The self-check of the four areas found the two gaps now scored in R-05 and R-06. Both will be disclosed in the submission due on 5 February with their correction dates; the three records entries are due before the visit. The chief data officer leads the preparation; the data protection officer is the authority's contact point and advises.
 
 **I-03, the superseded procedure.** In early September 2028 the store assistant cited a superseded version of a cash handling procedure. The index rule excluded drafts, but superseded versions kept their approved status and stayed in the index. They are now excluded and leave the index when a new version is approved. The issue was closed in September 2028 [@lib-assumptions].
 
@@ -99,8 +99,8 @@ R-02 scores highest. The quarterly test across copies found 43 of 50 sample acco
 
 : Treatment plan [@lib-assumptions] {#tbl-treatment}
 
-R-03 dropped from 15 to 10 when the audit committee approved the extension of the vault to the file servers in October 2028, in the same meeting in which it was asked [@lib-handbook-21-5].
+The audit committee approved the extension of the vault to the file servers in October 2028, in the same meeting in which it was asked [@lib-handbook-21-5]. R-03 stayed at 15 until the file servers were in the vault in November 2028; it was then re-scored to 10 [@lib-assumptions].
 
 # Monitoring and Review {#sec-monitoring_and_review}
 
-The quarterly report to the audit committee fits on one page: the top ten data risks, six tolerance measures, the breaches of the quarter, control test results and three items of regulatory change [@lib-handbook-21-5]. The tolerance measures are the median time to answer an access request, accounts found in copies, critical data sets restored in their tier, Restricted instances on owned keys, folders shared with all staff and records entries older than a year [@lib-assumptions]. The forum reviews the register every month, next on 19 February 2029; the audit committee sees it again in April, after the inspection.
+The quarterly report to the audit committee fits on one page: the top ten data risks, six tolerance measures, the breaches of the quarter, control test results and three items of regulatory change [@lib-handbook-21-5]. The tolerance measures are the median time to answer an access request, accounts found in copies, critical data sets restored in their tier, Restricted instances on owned keys, folders shared with all staff and records entries older than a year [@lib-assumptions]. The forum reviews the register every month, next on 19 February 2029; the audit committee sees it again in April, after the visit.

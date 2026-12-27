@@ -30,14 +30,14 @@ document_control:
     - version: "1.1.0"
       date: "2028-10-30"
       author: "Chief information security officer"
-      changes: "ENC-08 after the scheduled deletion of eleven keys; results after nine months; three dated exceptions"
+      changes: "ENC-08 after the scheduled deletion of eleven keys; ENC-02 and ENC-07: Restricted keys generated in the hardware security module, imported into each regional key service and escrowed per region, under dual control; ENC-09 only under a dated exception; results after nine months; three dated exceptions"
 ---
 
 # Purpose and Scope {#sec-purpose_scope}
 
 We had a protection standard with an 18-month transition. Early in the transition, nobody could show where it was met [@rec-handbook-12-6]. The vault exercise showed what that meant: nobody had a complete list of keys, and one missing key stopped a recovery for nine hours [@rec-handbook-12-6]. This standard covers every store that holds data of the classes Internal, Confidential or Restricted; the table of rules per class lists Public for completeness. **An encryption standard is mostly about keys and ownership, not about algorithms** [@rec-handbook-12-6].
 
-The rules are short. Data owners own keys, and the central data platform team holds them as custodian [@rec-handbook-12-3]. Restricted data uses customer-managed keys. No store goes live without its keys in the escrow inventory and one test restore that used them. Exceptions are dated, owned and reviewed quarterly [@rec-handbook-12-6].
+The rules are short. Data owners own keys, and the central data platform team holds them as custodian [@rec-handbook-12-3]. Restricted data uses customer-managed keys. No store goes live without its keys in the escrow inventory and one test restore that used them. Exceptions are dated, owned and reviewed quarterly [@rec-handbook-12-6]. Escrowed copies sit in a dedicated partition of the hardware security module in the recovery vault, and access to them needs dual control [@rec-handbook-12-3]. Because cloud keys usually cannot be exported, Restricted keys are generated in our hardware security module and imported into each regional key service, so each region's key has its escrowed copy [@rec-assumptions].
 
 <!-- standards -->
 
@@ -60,7 +60,7 @@ Entries move from trial to active, and from active to deprecated and obsolete. A
 | Confidential | Required | Platform default for most; customer-managed where the owner asks | TLS 1.2 or later | Escrow and yearly test |
 | Restricted | Required | Customer-managed; most sensitive in the hardware-backed ring | TLS 1.2 or later; mutual TLS between services | Escrow, test before go-live, quarterly |
 
-: One row per class [@rec-handbook-12-2] [@rec-assumptions] {#tbl-classes}
+: One row per class; the baseline of Section 12.1 [@rec-handbook-12-1] [@rec-handbook-12-2] [@rec-assumptions] {#tbl-classes}
 
 ## Results after nine months {#sec-results}
 

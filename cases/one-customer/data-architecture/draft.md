@@ -27,7 +27,7 @@ document_control:
     - version: "1.1.0"
       date: "2028-03-06"
       author: "Master data team lead"
-      changes: "Validity rules after the first run of 15 November; results of the steward review; lawful basis, notice and impact assessment recorded; consent kept per purpose and brand; match decisions removed on erasure"
+      changes: "Validity rules after the first run of 15 November; results of the steward review; lawful basis, notice and impact assessment recorded; consent kept per purpose and brand; match decisions removed on erasure; consent proof kept against the source account or a pseudonymised reference after the golden record is deleted"
 ---
 
 # Scope {#sec-scope}
@@ -57,7 +57,7 @@ entities:
   - {id: acc, name: source_account, attributes: ["PK source, account_id", "attributes as in source", "loaded_at"], at: [0, 0]}
   - {id: dec, name: match_decision, attributes: ["PK decision_id", "FK two accounts", "score", "decided_by", "decided_at", "merge or split"], at: [0, 1]}
   - {id: key, name: analytics_key, attributes: ["PK analytics_id", "FK enterprise_id (hub only)"], at: [2, 1]}
-  - {id: cons, name: consent, attributes: ["PK consent_id", "FK enterprise_id", "purpose, channel", "wording version", "given_at, withdrawn_at [0..1]"], at: [2, 0]}
+  - {id: cons, name: consent, attributes: ["PK consent_id", "FK enterprise_id [0..1]", "source account or pseudonymised ref", "purpose, channel", "wording version", "given_at, withdrawn_at [0..1]"], at: [2, 0]}
 relations:
   - {from: gold, to: xref, from_cardinality: one, to_cardinality: one-or-many, label: links}
   - {from: acc, to: xref, from_cardinality: one, to_cardinality: zero-or-one, label: is linked by}
@@ -92,7 +92,7 @@ The hub reads the seven systems of record every night; the web shop's sign-in, w
 | Score | Action | Share of pairs in the cross-estate run |
 | :--- | :--- | :--- |
 | 0.95 or more | Merge automatically | Most of the 310,000 matches |
-| 0.80 to 0.95 | Steward review | 18,000 pairs |
+| 0.80 to 0.95 | Provisional merge, flagged, steward review | 18,000 pairs |
 | Below 0.80 | Keep apart | The rest |
 
 : Matching thresholds [@cus-assumptions] {#tbl-thresholds}
@@ -107,7 +107,7 @@ Survivorship is decided per attribute, not per record, and the commerce director
 | :--- | :--- | :--- |
 | E-mail address | Most recently verified by the customer | Customers update e-mail in the channel they use |
 | Postal address | Validated by address service, then most recent | Validation removes typing errors |
-| Marketing consent | Not merged into one value: consent records stay per purpose, brand and wording version; a withdrawal in either estate applies to every brand's marketing | Old-brand consents do not cover the other brand; the latest refusal must be respected everywhere |
+| Marketing consent | Not merged into one value: consent records stay per purpose, brand and wording version; a withdrawal in either estate applies to every brand's marketing | Stricter than the most recent explicit choice of Section 8.2, because old-brand consents do not cover the other brand; the latest refusal must be respected everywhere |
 | Date of birth | Loyalty system, if present and valid | Collected with verification for age-restricted products |
 | Name | Longest validated form | Avoids initials and nicknames |
 
@@ -131,7 +131,7 @@ Every merge and split is a match decision with the rule or the steward who decid
 
 # Security and Classification {#sec-security_and_classification}
 
-The golden record is **Restricted**: it is a profile of about 5.6 million people [@cus-handbook-8-2]. Only the privacy office, the stewards and the loyalty service account can read it. Analysts see the analytics key and a reduced record: no name, no contact data, birth year instead of date [@cus-assumptions].
+The golden record is **Restricted**: it is a profile of about 5.6 million people [@cus-handbook-8-2]. Only the privacy office, the stewards and the loyalty service account can read it; hub administrators have privileged access, which is logged and reviewed. Analysts see the analytics key and a reduced record: no name, no contact data, birth year instead of date [@cus-assumptions].
 
 **Consent.** The acquired chain's consents were collected under different wording. About a third of them covered only the old brand's newsletters. On the data protection officer's advice, the commerce director decided that those did not transfer: matched customers kept their existing consent with the original company, and the others were asked again at their next login, checkout or store visit, never by e-mail, because a request for marketing consent sent by e-mail is itself marketing [@cus-handbook-8-6]. Consent is therefore not a survivorship attribute: the consent records stay per purpose and brand, under their own wording, and a withdrawal recorded in either estate stops every brand's marketing to that person [@cus-assumptions].
 
@@ -140,6 +140,8 @@ The golden record is **Restricted**: it is a profile of about 5.6 million people
 # Retention and Lifecycle {#sec-retention_and_lifecycle}
 
 A golden record lives as long as one of its source accounts. When the last account is erased or expires under the retention schedule, the golden record, its cross-references and its analytics key are deleted the same night [@cus-assumptions]. Match decisions are kept two years for audit [@cus-assumptions], except that a decision naming an erased account is deleted, or its account reference pseudonymised, together with the cross-references when the person is erased [@cus-handbook-8-5].
+
+Consent records are not deleted with the golden record. They are kept five years after withdrawal as proof of what the person agreed to and when, because the controller must be able to demonstrate consent (Article 7(1)) and erasure does not apply where the data is needed for the defence of legal claims (Article 17(3)(e)) [@cus-gdpr]. When the golden record goes, each consent record stays linked to its source account, or to a pseudonymised reference once that account is erased, and is used for nothing else [@cus-assumptions].
 
 # Integration and Interoperability {#sec-integration_and_interoperability}
 

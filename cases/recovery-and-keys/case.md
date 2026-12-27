@@ -4,7 +4,7 @@ summary: After a competitor's ransomware attack, the board asks which data the r
 source:
   title: Data Governance Handbook
   url: https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch17-backup-recovery-and-continuity-policy.qmd
-  section: "17.6, 12.6, 17.1"
+  section: "17.6, 12.6, 17.1, 17.4, 12.1, 12.2, 12.3"
 ---
 # Which data can we recover, and with which keys?
 
@@ -134,7 +134,7 @@ second day of the key service's seven-day wait *(handbook 12.6)*.
 
 ## Provenance
 
-The figures come from Sections 12.6, 17.1 and 17.6 of the *Data Governance Handbook*. The vault and its two
+The figures come from Sections 12.1, 12.2, 12.3, 12.6, 17.1, 17.4 and 17.6 of the *Data Governance Handbook*. The vault and its two
 exercises are those of the security architecture cases' cyber recovery vault case. The owners come from the
 first case on this site.
 

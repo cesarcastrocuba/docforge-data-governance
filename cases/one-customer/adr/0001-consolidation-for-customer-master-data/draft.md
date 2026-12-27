@@ -58,7 +58,7 @@ The style is chosen per domain. At the same forum meeting the owners of product 
 | :--- | :--- | :--- |
 | Customer | Consolidation, revisited in 2029 | Many channels create customers; privacy needs one identifier first |
 | Product | Centralized authoring in the product information system | One team owns it; suppliers deliver through one portal |
-| Supplier | Centralized authoring in the ERP, dual approval for bank details | Fraud risk; a small, controlled population |
+| Supplier | Centralized authoring in the ERP, dual approval and a call-back to a verified number for bank details | Fraud risk; a small, controlled population |
 
 : Style per domain [@cus-handbook-8-3] [@cus-assumptions] {#tbl-styles}
 
@@ -68,7 +68,7 @@ The style is chosen per domain. At the same forum meeting the owners of product 
 - Good, because the loyalty merge reads one list of distinct customers.
 - Good, because analytics gets a separate pseudonymous key, which analysts cannot resolve to the enterprise identifier, and stops using operational identifiers [@cus-handbook-8-5].
 - Bad, because sources are not corrected. Quality reports go to each source owner, and errors persist in operations until they act [@cus-handbook-8-3].
-- Bad, because the hub becomes Restricted data: a full profile of 5 million people or more, with access limited to the privacy office, the stewards and the loyalty service account [@cus-handbook-8-2].
+- Bad, because the hub becomes Restricted data: a full profile of 5 million people or more, with access limited to the privacy office, the stewards and the loyalty service account, and logged privileged access for hub administrators [@cus-handbook-8-2].
 - Neutral, because a household is defined for marketing separately and never merges people [@cus-handbook-8-6].
 
 ## Confirmation {#sec-confirmation}

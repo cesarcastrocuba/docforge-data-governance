@@ -56,7 +56,7 @@ The store assistant has answered from about 1,900 curated pages since 2026 [@lib
 
 **Decision of the AI governance board, 22 May 2028: approved for the whole library from 1 June 2028 until 31 May 2029, under five conditions** [@lib-handbook-19-6] [@lib-assumptions]:
 
-1. Only documents in approved status enter the index, and none without an owner, a review date and the personal data scan.
+1. Only documents in approved status, in folders on an allow-list curated by the stewards, enter the index, never whole drives, and none without an owner, a review date and the personal data scan.
 2. Deletions reach the index within 24 hours, verified by a monthly test.
 3. The 14 drives get a monthly permission review and an alert on any group that grants access to all staff.
 4. A sample of 200 answers is checked for personal data every month.
@@ -123,7 +123,7 @@ The index inherits the Internal class and stays in a European region of the sear
 
 # Affected Parties {#sec-affected_parties}
 
-In April 2028 the team interviewed 18 employees of the pilot stores, two stewards and the works council [@lib-assumptions]. The employees cared most about one thing: whether the answer was current. One cashier said she trusted the assistant only because it showed the document. The works council asked whether the logs could be used to judge employees. They cannot (M-06).
+In April 2028 the team interviewed 18 employees of the pilot stores, two stewards and the works council [@lib-assumptions]. The employees cared most about one thing: whether the answer was current. One cashier said she trusted the assistant only because it showed the document. The works council asked whether the logs could be used to judge employees. They cannot: on 16 May 2028 the agreement with the works councils on employee data in analytics (EM-01 in the register of obligations) was extended to the assistant's logs, which may not be used to evaluate an employee (M-06) [@lib-assumptions].
 
 <!-- affected-parties -->
 
@@ -141,7 +141,7 @@ Two events in the pilot changed this assessment.
 
 **Deletion.** On 28 February the data protection officer, as part of the monitoring of the index, asked the content team to delete ten outdated procedures and asked the assistant about them every hour. Eight disappeared within 20 minutes. Two were still cited the next day, because a second copy of each sat in an archive folder that was also indexed. The archive folders were removed from the index scope [@lib-handbook-19-3].
 
-**Drafts.** On 22 March, six weeks into the pilot, a store employee asked about holiday rules. The answer cited a draft of the human resources department on shift allowances that had not been announced. A group named "all staff, temporary" had been added months earlier to share one approved document. It gave every employee read access to the whole drive, with about 230 drafts. The permissions worked as designed. The drafts were removed within a day [@lib-handbook-19-6]. The review before indexing had looked for the built-in group of all employees, not for groups that contain everyone under another name [@lib-assumptions]. Condition 3 follows from it.
+**Drafts.** On 22 March, six weeks into the pilot, a store employee asked about holiday rules. The answer cited a draft of the human resources department on shift allowances that had not been announced. A group named "all staff, temporary" had been added months earlier to share one approved document. It gave every employee read access to the whole drive, with about 230 drafts. The permissions worked as designed. The drafts were removed within a day [@lib-handbook-19-6]. The review before indexing had looked for the built-in group of all employees, not for groups that contain everyone under another name [@lib-assumptions]. Condition 3 follows from it. So does the allow-list of condition 1: a whole drive brings its drafts with it [@lib-handbook-19-6].
 
 # Failures and Foreseeable Misuse {#sec-failures_and_misuse}
 
@@ -151,7 +151,7 @@ Two events in the pilot changed this assessment.
 | A copy outlives its source | An archive or a duplicate folder inside the index scope | Scope excludes archives; monthly deletion test (M-04) |
 | A document without an owner enters | A new folder created on an indexed drive | The indexer skips documents without owner and review date [@lib-assumptions] |
 | The short answer replaces the procedure | Time pressure at the counter | Cited step and link on safety topics (M-08) |
-| Another team wants the logs | "Who asked about leave?" | Access limited to operations and evaluation staff; no use to judge employees (M-06) |
+| Another team wants the logs | "Who asked about leave?" | Access limited to operations and evaluation staff; no use to judge employees under the works agreement (M-06) |
 | The library is used to tune a model | A team proposes it to improve answers | Not part of this approval; a new decision is needed |
 
 : Failures and misuse considered [@lib-assumptions] {#tbl-failures}
@@ -191,7 +191,7 @@ One harm stays serious after the measures: an outdated procedure on food safety 
 
 | Assumption | Measure | Examine | Stop |
 | :--- | :--- | :--- | :--- |
-| No personal data in answers | Monthly sample of 200 answers | Any finding | A finding in two months running |
+| No personal data in answers | Monthly sample of 200 answers | Any finding: the document leaves the index and is examined | A finding in two months running |
 | Deletions reach the index | Monthly test of ten deletions | Any entry after 24 hours | Two or more |
 | No broad permissions on the 14 drives | Monthly review and alert | Any new group for all staff | A group found by an employee before the review |
 | Answers are current | Flags per thousand answers; documents past their review date | More than 5 per thousand; more than 2 % past date | A safety procedure cited after its review date |

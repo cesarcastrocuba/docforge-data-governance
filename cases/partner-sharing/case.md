@@ -20,8 +20,8 @@ shows diets, health conditions, households and habits. The customer master data 
 this site gave each customer a pseudonymous analytics key, separate from the enterprise identifier.
 
 In 2028 two outside parties asked for this data. In February a large food supplier asked for basket
-data and offered to fund joint promotions *(handbook 11.6; date assumed)*. In September the loyalty
-platform's provider announced that analytics would move to a region on another continent and
+data and offered to fund joint promotions *(handbook 11.6; date assumed)*. On 4 September the retailer found
+the loyalty platform's provider's announcement that analytics would move to a region on another continent and
 second-level support outside the European Economic Area *(handbook 13.6; date assumed)*.
 
 ## 2. Business context and drivers
@@ -54,8 +54,8 @@ handing over the people behind it, and how does it know that what it shares cann
 | --- | --- | --- |
 | No people shared | Record-level customer data leaving the retailer for the supplier | None *(handbook 11.6)* |
 | Re-identification tested | Options tested by a motivated intruder before a decision | Every record-level option *(handbook 11.6)* |
-| Value | Promotions funded by the supplier in the first year | Reported *(handbook 11.6)* |
-| Residency | Identifiable member data leaving the EEA | None *(handbook 13.6)* |
+| Value | Promotions funded by the supplier in the first year | About 1 million euros *(assumed)* |
+| Residency | Directly identifying (clear) member data leaving the EEA | None *(handbook 13.6)* |
 
 ## 6. Scope
 
@@ -74,6 +74,8 @@ technology, the loyalty platform's architecture and the commercial terms of the 
 | Supplier's category team | Patterns for promotions | Uses the outputs |
 | Loyalty manager | A platform that keeps running | Works with the provider |
 | Procurement | Contracts and notices | Owns provider terms |
+| Data governance office | A review that follows the standard | Leads the architecture review of the provider's change |
+| Data governance forum | Sovereignty levels applied consistently | Approves exceptions to sovereignty level 3, on the data protection officer's advice *(handbook 13.6)* |
 
 ## 8. Requirements
 

@@ -4,7 +4,7 @@ summary: The retailer opens its library of 38,000 store procedures to an AI assi
 source:
   title: Data Governance Handbook
   url: https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch19-governing-data-for-ai.qmd
-  section: "19.6, 19.2, 19.3, 20.6, 21.6"
+  section: "19.6, 19.2, 19.3, 19.4, 20.6, 20.3, 21.6, 21.1, 21.2, 21.5, 16.6"
 ---
 # Ready before the assistant reads, and before the inspector asks
 
@@ -40,14 +40,14 @@ to answer from all five *(handbook 20.6)*.
 
 ## 3. Current state
 
-| Area | December 2027 |
-| --- | --- |
-| Procedures library | About 38,000 documents; owner the head of store operations, one steward per topic area *(handbook 19.6)* |
-| Personal data in the library | Not known before the scan; about 1,240 documents afterwards *(handbook 19.6)* |
-| Review dates | Many documents without one *(handbook 19.6)* |
-| Index deletion rule | None *(handbook 19.6)* |
-| Data obligations | Five separate lists, none complete *(handbook 20.6)* |
-| Median time to answer an access request | Baseline of 19 days, measured before the customer merger of 2027 *(handbook 21.6)* |
+| Area | Baseline (November 2027) | After the scan (January 2028) |
+| --- | --- | --- |
+| Procedures library | About 38,000 documents; owner the head of store operations, one steward per topic area *(handbook 19.6)* | Unchanged; readiness gate under way |
+| Personal data in the library | Not known | About 1,240 documents found by the scan *(handbook 19.6)* |
+| Review dates | Many documents without one *(handbook 19.6)* | Owner and review date added to every document kept for the index *(handbook 19.6)* |
+| Index deletion rule | None *(handbook 19.6)* | Within 24 hours of source deletion *(handbook 19.6)* |
+| Data obligations | Five separate lists, none complete *(handbook 20.6)* | Unchanged; one register planned for the first quarter of 2028 *(date assumed)* |
+| Median time to answer an access request | 19 days, before the request programme and the customer merger *(handbook 10.6, 21.6)* | Close to the baseline; identifier for requests live since 29 November 2027, about 12 days within a year *(handbook 10.6; from the third case)* |
 
 ## 4. The problem
 
@@ -79,9 +79,9 @@ hold, and the assistant itself.
 | Head of store operations | Correct answers for stores | Owner of the library and of the assistant use |
 | Stewards of the four topic areas | Current procedures | Exclude, redact, fix and retire documents |
 | Data protection officer | No personal data in answers; rights handled | Advises and monitors; contact point of the authority in the inspection, which the chief data officer leads; reviews the control matrix and the risk register; owns no control or risk |
-| Process owners | Controls that work | Own the controls of their process: records of processing (head of the governance office), requests (head of customer service), transfers and processor contracts (head of legal), notices and the breach log (privacy operations lead of the privacy office) |
+| Process owners | Controls that work | Own the controls of their process: records of processing (head of the governance office), requests (head of customer service), transfers and processor contracts (head of legal), the processor register (head of procurement), customer notices and the breach log (privacy operations lead of the privacy office), employee notices (head of human resources) |
 | AI governance board | An assessed and monitored AI use | Approves the assistant use |
-| Data governance forum | Rules per data class | Runs the data gate; owns the register of obligations; the data protection officer sits in it without a vote |
+| Data governance forum | Rules per data class | Runs the data gate; approves the register of obligations; the data protection officer sits in it without a vote |
 | Head of the governance office | One register | Register owner |
 | Audit committee | Top data risks and evidence | Receives the quarterly report |
 
@@ -156,7 +156,7 @@ corrected, and no fine *(handbook 20.6, 21.6; dates assumed)*.
 
 ## Provenance
 
-The figures come from Sections 19.2, 19.3, 19.6, 20.6, 21.1 and 21.6 of the *Data Governance Handbook*. The
+The figures come from Sections 16.6, 19.2, 19.3, 19.4, 19.6, 20.6, 21.1, 21.2, 21.5 and 21.6 of the *Data Governance Handbook*; the access request times also from Section 10.6, the activity check of sector rules from Section 20.3 and the pharmacy counters from Section 6.2. The
 store assistant is that of the AI systems architecture cases; the customer merger is the third case on
 this site; the encryption exceptions and the file servers outside the vault are those of the fifth.
 

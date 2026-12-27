@@ -10,7 +10,7 @@ version: "1.1.0"
 status: "Approved"
 owner: "Chief data officer"
 language: "en"
-date: "2027-11-08"
+date: "2027-11-22"
 diagram_style: classic
 data:
   elements: "data/elements.yaml"
@@ -30,11 +30,11 @@ document_control:
     - version: "1.0.0"
       date: "2027-06-07"
       author: "Chief data officer"
-      changes: "Forum, domain councils, three roles, default ownership rule; approved by the forum on 3 June"
+      changes: "Forum, domain councils, three roles, default ownership rule; approved by the forum on 3 June, its first decision after two meetings on its charter"
     - version: "1.1.0"
-      date: "2027-11-08"
+      date: "2027-11-22"
       author: "Chief data officer"
-      changes: "Second ownership rule for data from external parties; tie-breaking question; the executive committee decides at its next meeting, a rule the committee itself accepted on 25 October 2027; data protection officer listed as an advisory, non-voting member of the forum; a fourth exception level; results of the first eight months"
+      changes: "Second ownership rule for data from external parties; tie-breaking question; the executive committee decides at its next meeting, a rule the committee itself accepted on 25 October 2027; data protection officer listed as an advisory, non-voting member of the forum; the four exception levels of the principles' version 1.1.0 of 15 November 2027, including the level above risk appetite; access decisions moved to owners and stewards under rules the forum sets; results of the first eight months"
 ---
 
 # Strategy and Value Proposition {#sec-context}
@@ -75,7 +75,7 @@ We keep the bodies few and give each one a decision to make [@gov-handbook-3-1].
 | :--- | :--- | :--- | :--- |
 | Executive committee | Chief executive and direct reports | Policy; ties the forum cannot break | Quarterly on data, or on escalation |
 | Data governance forum | Voting: four domain owners, chief data officer (chair), chief information security officer. Advisory, non-voting: data protection officer, who gives a recorded opinion | Enterprise standards; definitions that cross domains; exceptions above low risk | Monthly until October 2027, then when decisions are pending |
-| Domain data councils | Domain owner, data owners and stewards of the domain | Definitions, thresholds and access inside the domain | Monthly |
+| Domain data councils | Domain owner, data owners and stewards of the domain | Definitions, thresholds and the owners' access rules inside the domain | Monthly |
 | Working groups | Stewards and specialists | One task, such as a standard; then they end | As needed |
 
 : Governance bodies [@gov-assumptions] {#tbl-bodies}
@@ -84,8 +84,8 @@ We keep the bodies few and give each one a decision to make [@gov-handbook-3-1].
 
 | Role | Who | Does | Time |
 | :--- | :--- | :--- | :--- |
-| Data owner | A business manager of the creating domain | Decides definitions, quality thresholds and investment; proposes access, which the forum decides for Confidential and Restricted data | About four hours a month |
-| Data steward | An expert in the owner's team, often for several data sets of one domain | Keeps definitions, rules and issues; answers users | One to two days a week |
+| Data owner | A business manager of the creating domain | Decides definitions, quality thresholds and investment; sets the access rules for their data sets and decides access to Restricted data | About four hours a month |
+| Data steward | An expert in the owner's team, often for several data sets of one domain | Keeps definitions, rules and issues; decides access to Confidential data under the owner's rules; answers users | One to two days a week |
 | Technical steward | An engineer of the platform or product team | Implements rules in pipelines and controls | As part of the team's work |
 | Data custodian | The team that runs the system | Runs storage, backup and access as the owner decides | As part of operations |
 
@@ -112,19 +112,19 @@ items:
 
 ## Decision rights {#sec-rights}
 
-The matrix has 14 decision types; the table shows ten of them, and the data office keeps the full matrix [@gov-handbook-3-4] [@gov-assumptions]. No level can grant an exception to a requirement that implements a legal obligation: only the way it is met can vary [@gov-assumptions].
+The matrix has 14 decision types; the table shows ten of them, and the data office keeps the full matrix [@gov-handbook-3-4] [@gov-assumptions]. Decisions are pushed down: stewards decide most access requests under rules their owner sets, and only disputes and high-risk exceptions go up [@gov-handbook-3-4]. The exception levels are those of the data policy's principles [@gov-assumptions]. No level can grant an exception to a requirement that implements a legal obligation: only the way it is met can vary [@gov-assumptions].
 
 | Decision | Owner | Steward | Forum | Executive committee |
 | :--- | :--- | :--- | :--- | :--- |
 | Definition inside one domain | Decides | Proposes | Informed | |
 | Definition used by two or more domains | Proposes | Proposes | Decides | Breaks a tie |
 | Quality threshold | Decides with main consumers | Measures | Informed | |
-| Access to Confidential data | Proposes | Checks the request | Decides; the data office grants routine requests | |
-| Access to Restricted data | Proposes | Checks the request | Decides, advised by the data protection officer and the security chief | |
-| Low-risk exception to a standard | Decides within five working days | Records | Informed | |
-| Medium-risk exception | Decides, advised by security or privacy; the security chief agrees for the protection standard | Records | Informed | |
-| High-risk exception | Proposes | Records | Decides, with the data protection officer's recorded opinion | Informed |
-| Exception above risk appetite | Proposes | Records | Recommends | Decides |
+| Access to Confidential data | Sets the rules | Decides under the owner's rules | Sets the enterprise access rules only | |
+| Access to Restricted data | Decides, advised by the data protection officer and the security chief | Checks the request | Sets the enterprise access rules only | |
+| Low-risk exception (Internal data with a compensating control) | Decides within five working days | Records | Informed | |
+| Medium-risk exception (Confidential data; Internal without, or Restricted with, a compensating control) | Decides, advised by security or privacy; for Restricted data or the protection standard, the security chief agrees and the data protection officer gives an opinion | Records | Informed | |
+| High-risk exception (Restricted data without a compensating control) | Proposes | Records | Decides, with the data protection officer's recorded opinion | Informed |
+| Exception above risk appetite (any class) | Proposes | Records | Recommends | Decides |
 | New enterprise standard | Consulted | Drafts | Decides | Informed |
 
 : Decision rights matrix [@gov-handbook-3-4] {#tbl-rights}
@@ -161,7 +161,8 @@ A dispute stays in the forum for at most 30 days. Then the chief data officer wr
 
 | When | What | Ready when |
 | :--- | :--- | :--- |
-| 3 June 2027 | Forum approves the default rule; stewards propose owners | 60 data sets with a proposed owner |
+| 6 and 20 May 2027 | Forum spends its first two meetings on its charter; the chief operating officer asks for one decision per meeting | A decision on every agenda |
+| 3 June 2027 | Forum's first decision: the default rule; stewards propose owners | 60 data sets with a proposed owner |
 | 1 July 2027 | Forum decides five contested owners | Reasons recorded in the register |
 | 25 October 2027 | Executive committee decides the last eight | 60 of 60 owned |
 | 31 December 2027 | Stewards trained; roles in the catalog | Owner, steward and custodian for each data set |

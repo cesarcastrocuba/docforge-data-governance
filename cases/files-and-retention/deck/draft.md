@@ -1,5 +1,5 @@
 ---
-title: "We delete by rule now, and we can prove it"
+title: "We delete by rule now, and we measure what still survives"
 subtitle: "Retention and lifecycle programme, results"
 author: "Records management and data governance office"
 doc_type: "presentation"
@@ -12,7 +12,7 @@ variants: [full, condensed]
 
 <!-- layout: title -->
 Kicker: Data governance forum · 23 April 2029
-# We delete by rule now, and we can prove it
+# We delete by rule now, and we measure what still survives
 Retention and lifecycle programme, results
 
 Note:
@@ -78,7 +78,7 @@ Kicker: The files we never looked at
 Source: [@ret-handbook-15-6]
 
 Note:
-Raw lakehouse loads older than 13 months now expire; the history migrated from the Hadoop cluster sits in curated tables under its classes, and the cluster's unread data was deleted by its own retirement project (assumed, see assumptions). Deletion and duplicate removal, mostly test copies, add about 50,000 euros a year to the storage saving; tiering gives most (handbook 18.7).
+Raw lakehouse loads older than 13 months now expire; the history migrated from the Hadoop cluster sits in curated tables under its classes, and the cluster's unread data was deleted by its own retirement project (assumed, see assumptions). Deletion also serves the storage goal of a third less over two years; its saving is measured at the end of year two.
 
 ---
 
@@ -127,7 +127,7 @@ Kicker: What still outlives its period
 Source: [@ret-assumptions]
 
 Note:
-The survivors sit in marketing extracts, test environments and report caches. The test is our only evidence that a promise to delete is true. Backups are not edited: central ones expire within 35 days, vault copies within a year.
+The survivors sit in marketing extracts, test environments and report caches. The test is our only evidence that a promise to delete is true. Backups are not edited: central ones expire within 35 days, vault copies within a year. The deletion reports and test results are among the evidence the authority may ask for in the inspection announced on 8 January (submission 5 February, visit 5-6 March); its closing letter has not arrived yet.
 
 ---
 

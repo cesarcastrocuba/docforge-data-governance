@@ -92,6 +92,7 @@ The workloads are the categories of data we decide about. Retire means delete, r
 
 - The hold register must answer every job; a job that cannot reach it stops [@ret-handbook-16-3].
 - Each critical data set needs its class in the catalog before its job runs.
+- WL-05 depends on WL-03: owners mark the records with legal retention during the wave 2 review of their old files, and only marked records move to managed repositories in wave 3 [@ret-assumptions].
 - The retirement of the online division's cluster is a separate project of the data platform team. Its unread data is deleted there, not here.
 
 # Cutover {#sec-cutover}

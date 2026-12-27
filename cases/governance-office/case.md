@@ -60,7 +60,7 @@ governance show results within a year without building a bureaucracy first?*
 | One figure | Published figures for active loyalty members | One, with an approved definition *(handbook 1.6)* |
 | Short rules | Pages of requirements in the policy set | One short policy and testable standards *(handbook 4.6)* |
 | Audit | Earlier audit findings on data closed | All three at the next audit *(handbook 4.6)* |
-| Automated evidence | Requirements whose evidence comes from logs | More than half by the end of the first year *(handbook 4.6)* |
+| Automated evidence | Requirements whose evidence comes from logs | More than half by the end of the first year *(assumed; the handbook gives only the outcome, 41 of 76, handbook 4.6)* |
 
 ## 6. Scope
 
@@ -76,8 +76,8 @@ platform itself, and the AI governance bodies, which keep their own model.
 | Chief operating officer | One plan, results within a year | Sponsor; asked for the plan |
 | Executive committee | Decisions that stick | Approves the policy; breaks ties |
 | Chief data officer | A model people use | Authors the documents; chairs the forum |
-| Domain owners (Commerce, Merchandising, Supply Chain, Finance) | Control over their data and their time | Decide definitions and thresholds; propose access within rules the forum sets |
-| Data protection officer and chief information security officer | Rules they can enforce | Security chief: voting member of the forum; data protection officer: advisory, non-voting member who gives a recorded opinion |
+| Domain owners (Commerce, Merchandising, Supply Chain, Finance) | Control over their data and their time | Decide definitions, thresholds and access to Restricted data; set the rules under which stewards decide access to Confidential data *(handbook 3.4)* |
+| Data protection officer and chief information security officer | Advice that is heard and controls that can be checked | Security chief: voting member of the forum; data protection officer: advisory, non-voting member who gives a recorded opinion |
 | Records manager | One retention format | Owns the retention standard |
 | Internal audit | Evidence | Tests the requirements |
 
@@ -120,14 +120,21 @@ The dates, the names of meetings, the steward time and several counts are illust
 - Until a schedule existed, a dated interim rule kept the existing periods, some of them indefinite, and
   barred new indefinite stores. Old data stayed longer than it should, and no blanket period had to be
   defended *(handbook 1.6)*.
-- The forum decides one question per meeting. Fewer topics are discussed, and more are closed
+- The forum decides one question per meeting, a rule the chief operating officer imposed after the forum
+  spent its first two meetings on its charter. Fewer topics are discussed, and more are closed
   *(handbook 1.6)*.
 - The protection standard gave existing systems up to 18 months to comply, so some Restricted data could
-  stay on provider-managed keys until they moved *(handbook 4.6)*. The encryption standard of 31 January 2028
-  replaced the protection standard's encryption rules with rules per class and set the order in which
-  systems move to customer-managed keys; it kept the end date of 15 May 2029 *(recovery case)*.
+  stay on provider-managed keys until they moved *(handbook 4.6)*. A second revision of the same
+  "Protection and encryption" standard on 31 January 2028, not a ninth standard, replaced its encryption
+  rules with rules per class and set the order in which systems move to customer-managed keys; it kept
+  the end date of 15 May 2029 *(dates assumed; the recovery and encryption case on this site tells it)*.
 
 ## What happened
+
+The forum met first on 6 May 2027 and spent that meeting and the next, on 20 May, on its charter.
+The chief operating officer stopped this and asked for one decision per meeting *(handbook 1.6; dates
+assumed)*. On 3 June the forum took its first decision, the default rule: the domain that creates the
+data owns it *(handbook 3.6)*.
 
 After six months, one figure for active loyalty members was published, 4.1 million, with a
 definition the commerce director approved: a member with a transaction in the last 12 months

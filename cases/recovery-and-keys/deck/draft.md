@@ -28,20 +28,20 @@ Kicker: Since June
 type: stats
 id: fig-deck-ready
 title: "Readiness in November 2028"
-alt: "Key figures. 40 data sets with objectives, 6 in tier 1, 31 of 40 passed the first restore round, 40 of 40 after the second, 6 of 6 tier 1 data sets passed the third-quarter tests, 22 hours for the minimum viable company in the vault exercise of November 2026."
+alt: "Key figures. 40 data sets with objectives, 6 in tier 1, 31 of 40 passed the first restore round, 40 of 40 after the second, 6 of 6 tier 1 data sets passed the quarterly round of August to October, 22 hours for the minimum viable company in the vault exercise of November 2026."
 items:
   - {value: "40", label: Data sets with objectives}
   - {value: "6", label: Tier 1}
   - {value: "31 / 40", label: First round}
   - {value: "40 / 40", label: Second round}
-  - {value: "6 / 6", label: "Tier 1 tests, Q3 2028"}
+  - {value: "6 / 6", label: "Tier 1 tests, Aug–Oct 2028"}
   - {value: "22 h", label: "Vault exercise, Nov 2026"}
 ```
 
 Source: [@rec-handbook-17-6]
 
 Note:
-The current evidence is the tier 1 quarterly tests of August to October: six of six passed (assumed). The 22 hours are older: they come from the vault's second exercise in November 2026, within the 24-hour objective for tier 1; the next full exercise is due in March 2029 (assumed). Nine data sets failed the first round, for keys, dependencies, snapshot expiry or a missing procedure. People who had not built the systems found them.
+The current evidence is the tier 1 quarterly tests of August to October: six of six passed (assumed). The 22 hours are older: they come from the vault's second exercise in November 2026, within the 24-hour objective for tier 1; the next full exercise is due in March 2029 and will be the first proof of the tiered scope, file servers included (assumed). The half-yearly tier 2 tests fall due from 23 November; the report lists any not run by its date as overdue. Nine data sets failed the first round, for keys, dependencies, snapshot expiry or a missing procedure. People who had not built the systems found them.
 
 ---
 
@@ -90,7 +90,7 @@ events:
 Source: [@rec-handbook-17-6]
 
 Note:
-The servers were outside the vault scope and outside the 40 data sets. Their snapshots survived; with their 24-hour recovery point (assumed), at most a day of changes was at risk. Nobody had ever tested restoring millions of small files. The throughput plan of about six hours (assumed) counted bytes, not files. The forum proposed the vault extension and the audit committee approved it.
+The servers were outside the vault scope and outside the 40 data sets. Their snapshots survived; with their 24-hour recovery point (assumed), at most a day of changes was at risk. Nobody had ever tested restoring millions of small files. The throughput plan of about six hours (assumed) counted bytes, not files. The forum proposed the vault extension and the audit committee approved it. Privacy and legal owned the assessment of whether the outage was a personal data breach to notify under GDPR Article 33, with the facts of the servers' owner, the chain's managing director, and the data protection officer advising (assumed).
 
 ---
 
@@ -116,7 +116,7 @@ Kicker: An incident and a near miss
 Source: [@rec-handbook-12-6]
 
 Note:
-The key service waits seven days before it deletes a key. A monitoring rule added with the standard caught the job on the second day. Without the wait, two backup generations would have become unreadable.
+The key service waits seven days before it deletes a key. A monitoring rule added with the standard caught the job on the second day. Without the wait, backups still under retention would have become unreadable.
 
 ---
 

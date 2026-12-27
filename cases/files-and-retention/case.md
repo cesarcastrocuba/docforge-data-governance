@@ -43,7 +43,7 @@ dated interim rule that kept existing periods and barred new indefinite stores u
 | Retention documents | Three: the original company's, the acquired chain's and a records list from finance; none applied by any system *(handbook 16.6)* |
 | Record series | About 180 in the old documents *(handbook 16.6)* |
 | Files | About 12 million in 3,400 collections; owners unknown for many *(handbook 6.6)* |
-| Legal holds | Kept by legal in a spreadsheet; a dispute with a former franchisee active *(handbook 16.6; spreadsheet assumed)* |
+| Legal holds | E-mails from legal to IT, about twelve active at any time; the longest a dispute with a former franchisee *(handbook 16.3, 16.6)* |
 | Deletion | Rare and ad hoc; never by rule *(handbook 15.6)* |
 
 ## 4. The problem
@@ -78,6 +78,9 @@ retention, and the store assistant's index, which has its own case on this site.
 | Data owners and collection owners | Their files and data sets | Choose the class; sign off the first run |
 | Data platform team | Jobs that can be trusted | Builds and runs disposal |
 | Chief financial officer | Records for tax and audit; lower storage cost | Consulted on accounting classes |
+| Chief data officer | Ending keep-everything across the estate | Owns the migration plan and the risks of copies and unanswered notices *(assumed)* |
+| Head of internal audit | Evidence that deletion happens as promised | Reviews the risk register *(assumed)* |
+| Head of infrastructure | Backups that expire as designed | Owns the backup assumption of the risk register *(assumed)* |
 
 ## 8. Requirements
 
@@ -92,6 +95,9 @@ retention, and the store assistant's index, which has its own case on this site.
 - Systems must be able to apply the schedule within a year *(handbook 16.6)*.
 - The longest period among the nine countries applies to a class, with fields not needed for it removed
   *(handbook 16.6)*.
+- Order personal data of closed accounts is kept two years after closure; where a country's limitation
+  period is longer, a country rule keeps the order data needed for claims, and the forum records the
+  residual risk *(handbook 16.6)*.
 
 ## 10. Assumptions and open questions
 

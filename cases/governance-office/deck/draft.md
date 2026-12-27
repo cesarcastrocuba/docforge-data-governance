@@ -16,7 +16,7 @@ Kicker: Executive committee · 17 April 2028
 Report to the executive committee
 
 Note:
-You approved the roadmap on 12 April 2027. Today: what moved in a year, two things that went wrong, two decisions for the second year and one item to note.
+You approved the roadmap on 12 April 2027. Today: what moved in a year, what went wrong, two decisions for the second year and one item to note. A third, smaller failure came first: the forum spent its first two meetings, 6 and 20 May, on its charter, until the chief operating officer asked for one decision per meeting; its first decision, the default ownership rule, came on 3 June (handbook 1.6; dates in the case assumptions).
 
 ---
 
@@ -65,7 +65,8 @@ Kicker: Results against the roadmap
 | Measure | March 2027 | April 2028 | Target |
 | :--- | :--- | :--- | :--- |
 | Critical data sets with an owner | 0 | 60 of 60 | 60 {.highlight} |
-| Data sets with an active steward | 0 | 55 | 60 |
+| Data sets with an active steward | 0 | 55, as in November | 60 |
+| Decisions by forum and committee | 0 | 13 and 2 | One per meeting |
 | Figures for active loyalty members | 2 | 1: 4.1 million | 1 |
 | Requirements with automated evidence | 0 | 41 of 76 | More than half |
 | Earlier audit findings open | 3 | 0 | 0 |
@@ -73,7 +74,7 @@ Kicker: Results against the roadmap
 Source: [@gov-handbook-4-6]
 
 Note:
-All 60 data sets have an owner (handbook 3.6). An active member has a transaction in the last 12 months; the commerce director approved the definition (handbook 1.6). Evidence for the 41 requirements now takes one day to assemble instead of three weeks. 55 data sets have an active steward; the five without one are all in Supply Chain (case assumptions).
+All 60 data sets have an owner (handbook 3.6). An active member has a transaction in the last 12 months; the commerce director approved the definition (handbook 1.6). Evidence for the 41 requirements now takes one day to assemble instead of three weeks. 55 data sets have had an active steward since November (handbook 3.6) and the number has not moved: the five without one are all in Supply Chain, where three stewards have less than a day a week (case assumptions). In the year the forum recorded 13 decisions and you took 2; stewards took 168 under rules and owners 29, of 212 in all (handbook 3.4).
 
 ---
 
@@ -150,7 +151,7 @@ Kicker: Lesson two
 Source: [@gov-handbook-4-6]
 
 Note:
-Existing systems have up to 18 months, until May 2029. The encryption standard of January 2028 replaced the encryption rules of the protection standard within that transition; it sets the order in which they move to keys we own; the recovery objectives follow in April.
+Existing systems have up to 18 months, until May 2029. In January 2028 we revised the same protection and encryption standard a second time, not a ninth standard: its encryption rules now apply per class and set the order in which systems move to keys we own, within that transition. The recovery objectives are due this April (case assumptions).
 
 ---
 
@@ -165,4 +166,4 @@ Kicker: Second year
 Source: [@gov-assumptions]
 
 Note:
-The interim rule kept existing periods, some indefinite; it was the price of starting quickly. The first draft, with 71 classes, went to the owners on 7 April; the forum approves the final schedule on 30 June. Supply Chain has three stewards with less than a day a week.
+Deputies, so that a decision on the eight shared data sets does not wait for one person (case assumptions). The interim rule kept existing periods, some indefinite; it was the price of starting quickly. The first draft, with 71 classes, went to the owners on 7 April; the forum approves the final schedule on 30 June. Supply Chain has three stewards with less than a day a week.
