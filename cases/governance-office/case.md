@@ -146,3 +146,10 @@ of the 76 requirements had automated controls, and the next audit closed all thr
 The figures come from Sections 1.6, 3.6 and 4.6 of the *Data Governance Handbook*. The data
 domains are those of Chapter 10 of the *Enterprise Architecture Handbook*. The other cases on this
 site start from the owners, classes and standards decided here.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Enterprise AI governance cases*: [From 12 known uses to 47, and a strategy on one page](https://cesarcastrocuba.github.io/docforge-enterprise-ai-governance/site/inventory-and-strategy/index.html)
+- *Enterprise architecture cases*: [Integrating an acquired retailer](https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/acquisition-integration/index.html)

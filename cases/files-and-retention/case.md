@@ -140,3 +140,10 @@ from backup within hours *(handbook 16.6)*.
 
 The figures come from Sections 6.6, 15.6 and 16.6 of the *Data Governance Handbook*. The owners, the
 classes and the default retention were set in the first case on this site.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Enterprise architecture cases*: [Retiring the ERP and leaving the data centre](https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/erp-datacentre-exit/index.html)
+- *Detection and incident response cases*: [Data theft at a distribution centre](https://cesarcastrocuba.github.io/docforge-detection-response/site/distribution-centre-theft/index.html)

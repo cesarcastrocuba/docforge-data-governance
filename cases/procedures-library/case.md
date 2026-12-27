@@ -151,3 +151,12 @@ corrected, and no fine *(handbook 20.6, 21.6; dates assumed)*.
 The figures come from Sections 19.2, 19.3, 19.6, 20.6, 21.1 and 21.6 of the *Data Governance Handbook*. The
 store assistant is that of the AI systems architecture cases; the customer merger is the third case on
 this site; the encryption exceptions and the file servers outside the vault are those of the fifth.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *AI systems architecture cases*: [A reliable answer in the store](https://cesarcastrocuba.github.io/docforge-ai-systems-architecture/site/store-assistant/index.html)
+- *AI systems architecture cases*: [Seven degrees for minced meat](https://cesarcastrocuba.github.io/docforge-ai-systems-architecture/site/food-safety-knowledge/index.html)
+- *Solutions architecture cases*: [Enterprise knowledge assistant](https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/knowledge-assistant/index.html)
+- *Enterprise AI governance cases*: [The work around two assistants](https://cesarcastrocuba.github.io/docforge-enterprise-ai-governance/site/work-around-assistants/index.html)

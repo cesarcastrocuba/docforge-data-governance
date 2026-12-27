@@ -137,3 +137,11 @@ second day of the key service's seven-day wait *(handbook 12.6)*.
 The figures come from Sections 12.6, 17.1 and 17.6 of the *Data Governance Handbook*. The vault and its two
 exercises are those of the security architecture cases' cyber recovery vault case. The owners come from the
 first case on this site.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Security architecture cases*: [Cyber recovery vault for important business services](https://cesarcastrocuba.github.io/docforge-security-architecture/site/cyber-recovery-vault/index.html)
+- *Detection and incident response cases*: [Seventy-two hours of a ransomware crisis](https://cesarcastrocuba.github.io/docforge-detection-response/site/ransomware-72-hours/index.html)
+- *Enterprise architecture cases*: [Keeping important business services within tolerance](https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/operational-resilience/index.html)

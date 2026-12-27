@@ -135,3 +135,10 @@ date *(handbook 8.6)*.
 The figures come from Sections 8.2, 8.3 and 8.6 of the *Data Governance Handbook* and from its Section
 10.6 for the access requests. The acquisition and the group's sign-in are those of the enterprise
 architecture cases' acquisition integration case.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Enterprise architecture cases*: [Integrating an acquired retailer](https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/acquisition-integration/index.html)
+- *Security architecture cases*: [Day-1 security for the acquired chain](https://cesarcastrocuba.github.io/docforge-security-architecture/site/acquired-chain-day-one/index.html)
