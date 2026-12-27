@@ -37,7 +37,7 @@ second-level support outside the European Economic Area *(handbook 13.6; date as
 
 | Area | February 2028 |
 | --- | --- |
-| Loyalty notice | Covers the programme and the retailer's own analytics; not sharing with suppliers *(handbook 11.6)* |
+| Loyalty notice | Does not cover sharing with suppliers *(handbook 11.6)*; covers the programme and the retailer's own analytics *(assumed)* |
 | Basket data | Pseudonymized in the lakehouse under the analytics key *(assumed)* |
 | Sharing with suppliers | Ad hoc sales reports by product, no customer dimension *(assumed)* |
 | Loyalty platform | Software as a service in a European region, customer-managed keys *(handbook 13.6)* |
@@ -110,7 +110,7 @@ The dates, the scores, the templates and several counts are illustrative; `assum
 - Analytics of the loyalty programme stays in a European region at a modest surcharge for the rest of the
   contract *(handbook 13.6)*.
 - Small regions are merged with their neighbours in every output, so some local questions cannot be
-  answered *(handbook 11.6)*.
+  answered *(threat model 1.1.0; assumed)*.
 
 ## What happened
 

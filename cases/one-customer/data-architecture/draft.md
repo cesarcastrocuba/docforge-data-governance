@@ -23,11 +23,11 @@ document_control:
     - version: "1.0.0"
       date: "2027-10-11"
       author: "Master data team lead"
-      changes: "Model, matching keys, survivorship and identifiers before the first run"
+      changes: "Model, matching keys, survivorship, identifiers and the consent rule of the data protection officer before the first run"
     - version: "1.1.0"
       date: "2028-03-06"
       author: "Master data team lead"
-      changes: "Validity rules after the first run of 15 November; results of the steward review; consent rule of the data protection officer"
+      changes: "Validity rules after the first run of 15 November; results of the steward review"
 ---
 
 # Scope {#sec-scope}
@@ -87,7 +87,7 @@ A household groups golden records for marketing without merging them; it lives i
 
 The hub reads the seven sources every night and the sign-in service by change events. It matches, builds golden records and publishes two things: the enterprise identifier with its cross-references to the privacy office's request tool and the loyalty service, and the analytics key with a reduced record to the lakehouse [@cus-assumptions].
 
-**Matching** uses four keys in order: verified e-mail, loyalty number, phone number, and probabilistic name and address. Pairs above the upper threshold merge automatically. Pairs between the thresholds go to stewards. Pairs below the lower threshold stay apart [@cus-handbook-8-2].
+**Matching** uses four keys in order: verified e-mail, loyalty number, phone number, and probabilistic name, address and date of birth. Pairs above the upper threshold merge automatically. Pairs between the thresholds go to stewards. Pairs below the lower threshold stay apart [@cus-handbook-8-2].
 
 | Score | Action | Share of pairs in the cross-estate run |
 | :--- | :--- | :--- |
@@ -133,7 +133,7 @@ Every merge and split is a match decision with the rule or the steward who decid
 
 The golden record is **Restricted**: it is a profile of about 5.6 million people [@cus-handbook-8-2]. Only the privacy office, the stewards and the loyalty service account can read it. Analysts see the analytics key and a reduced record: no name, no contact data, birth year instead of date [@cus-assumptions].
 
-**Consent.** The acquired chain's consents were collected under different wording. The data protection officer ruled that marketing consent did not transfer: matched customers kept their existing consent with the original company, and the others were asked again [@cus-handbook-8-6].
+**Consent.** The acquired chain's consents were collected under different wording. About a third of them covered only the old brand's newsletters. The data protection officer ruled that those did not transfer: matched customers kept their existing consent with the original company, and the others were asked again [@cus-handbook-8-6].
 
 # Retention and Lifecycle {#sec-retention_and_lifecycle}
 

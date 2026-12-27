@@ -20,9 +20,10 @@ cases, moved Vantmoor's customers onto the group's sign-in and checkout by the e
 account and without deciding which accounts belonged to the same person *(assumed)*. Both chains still
 ran their own loyalty programmes.
 
-In September 2027 the business asked for one loyalty programme within a year, and the privacy officer
+In August 2027 the business asked for one loyalty programme within a year, and the privacy officer
 asked for access and erasure requests to reach both estates from the first day of any change
-*(handbook 8.6; date assumed)*. The data governance forum and the data owners set up in the first case
+*(handbook 8.6; date assumed)*. The data strategy had placed customer master data in its second year; the
+loyalty deadline brought the privacy part forward *(handbook 2.6; assumed)*. The data governance forum and the data owners set up in the first case
 on this site take the decisions.
 
 ## 2. Business context and drivers
@@ -40,9 +41,9 @@ on this site take the decisions.
 | --- | --- |
 | Accounts | 7.2 million: 5.8 million of the original company and 1.4 million of the acquired chain *(handbook 8.6)* |
 | Distinct customers known | About 4.5 million, from the original company's own consolidation; the acquired accounts not matched *(handbook 8.6)* |
-| Systems holding customer data | Seven *(handbook 8.6)* |
+| Systems holding customer data | Seven systems of record for accounts *(handbook 8.1)*; 43 systems hold customer data *(handbook 8.5)* |
 | Consent | Two sets of wording; the acquired chain's collected under its own notices *(handbook 8.6)* |
-| Analytics | Customer identifiers of the operational systems used directly in the lakehouse *(assumed)* |
+| Analytics | Customer identifiers of the operational systems used directly in the warehouse and the three divisional platforms *(assumed)* |
 
 ## 4. The problem
 
@@ -86,7 +87,8 @@ acquired chain's systems, which the enterprise architecture cases hold.
 ## 9. Constraints
 
 - Sources stay authoritative for operations; the hub must not change them in the first year *(assumed)*.
-- Marketing consent collected under the acquired chain's wording does not transfer *(handbook 8.6)*.
+- About a third of the acquired chain's marketing consents covered only its old newsletters; those do not
+  transfer *(handbook 8.6)*.
 - Data collected for one purpose is not linked to data collected for an unrelated one, such as
   recruitment *(handbook 8.2)*.
 
@@ -113,8 +115,8 @@ lists them.
 
 - Consolidation does not fix the sources. Errors in the operational systems persist until their owners
   act on the quality reports *(handbook 8.3)*.
-- Matched customers keep their consent with the original company; the others are asked again, and many
-  will not answer *(handbook 8.6)*.
+- Matched customers keep their consent with the original company; the others are asked again *(handbook 8.6)*,
+  and many will not answer *(assumed)*.
 - A household is a marketing view and never merges people, so some offers reach two people at one
   address *(handbook 8.6)*.
 

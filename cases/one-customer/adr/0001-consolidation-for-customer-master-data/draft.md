@@ -25,7 +25,7 @@ language: "en"
 
 # Context and Problem Statement {#sec-context}
 
-We hold 7.2 million customer accounts: 5.8 million of the original company and 1.4 million of the acquired chain [@cus-handbook-8-6]. The original company's own consolidation knows about 4.5 million distinct customers. Nobody knows how many of the acquired accounts belong to people we already know [@cus-handbook-8-6]. Customer data sits in seven systems [@cus-assumptions].
+We hold 7.2 million customer accounts: 5.8 million of the original company and 1.4 million of the acquired chain [@cus-handbook-8-6]. The original company's own consolidation knows about 4.5 million distinct customers. Nobody knows how many of the acquired accounts belong to people we already know [@cus-handbook-8-6]. Customer accounts live in seven systems of record [@cus-handbook-8-1].
 
 The business wants one loyalty programme within a year. The data protection officer wants every access and erasure request to reach both estates, from the first day of any change [@cus-handbook-8-6].
 
@@ -103,4 +103,4 @@ The decision is confirmed when access requests reach both estates through the id
 
 # More Information {#sec-more}
 
-Matching uses verified e-mail, loyalty number, phone number and probabilistic name and address. Uncertain pairs go to stewards. Survivorship is decided per attribute and approved by the commerce director; the data architecture of customer master data describes both [@cus-handbook-8-2]. Marketing consent does not transfer between the chains: the data protection officer ruled that matched customers keep their consent with the original company, and others are asked again [@cus-handbook-8-6].
+Matching uses verified e-mail, loyalty number, phone number and probabilistic name, address and date of birth. Uncertain pairs go to stewards. Survivorship is decided per attribute and approved by the commerce director; the data architecture of customer master data describes both [@cus-handbook-8-2]. About a third of the acquired consents cover only the old brand's newsletters. The data protection officer ruled that those do not transfer: matched customers keep their consent with the original company, and the others are asked again [@cus-handbook-8-6].

@@ -1,8 +1,8 @@
 time,event,source
 2027-10-11T12:00:00+02:00,Data architecture 1.0.0 approved; matching keys include date of birth in the probabilistic step,Data architecture 1.0.0
 2027-10-25T10:00:00+02:00,Test run on a sample of 50000 acquired accounts; the sample held no placeholder birth date,Test record
-2027-11-15T01:00:00+01:00,First cross-estate run starts over 7.2 million accounts,Hub run log
-2027-11-15T05:40:00+01:00,Run ends; golden records published to the hub's staging area only,Hub run log
+2027-11-15T22:00:00+01:00,First cross-estate run starts over 7.2 million accounts,Hub run log
+2027-11-16T02:40:00+01:00,Run ends; golden records published to the hub's staging area only,Hub run log
 2027-11-16T09:40:00+01:00,A steward's morning check shows 61 golden records with more than 20 accounts each; all share 1 January 1900 as birth date,Steward ticket MDM-118
 2027-11-16T11:30:00+01:00,Master data team confirms 2300 accounts merged on name similarity and the placeholder date,Analysis notes
 2027-11-16T15:00:00+01:00,Publication frozen; privacy go-live of 22 November postponed by one week,Decision of the commerce director

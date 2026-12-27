@@ -28,7 +28,7 @@ document_control:
     - version: "1.1.0"
       date: "2028-06-05"
       author: "Privacy office"
-      changes: "After the template of May: T-02 rewritten; regions below the minimum merged in every output; review of new templates made a hard gate"
+      changes: "After the template of May: T-01 and T-03 rewritten; regions below the minimum merged in every output; review of new templates made a hard gate"
 ---
 
 # Scope and Assets {#sec-scope_and_assets}
@@ -95,7 +95,7 @@ In month two the supplier asked for a new template comparing two small regions. 
 
 - **A floor for every output.** A minimum group of 50 customers in every cell of every output, reports included [@shr-handbook-11-6].
 - **No free queries.** Only templates, fixed by the privacy office, so that two outputs cannot be cut to differ by one small group (T-02) [@shr-handbook-11-5].
-- **One key.** The analytics key is the only customer key in the room. Rotating it each programme year stops long-term linkage across outputs [@shr-assumptions].
+- **One key.** The only customer key in the room is a clean-room key derived from the analytics key and rotated each programme year, which stops long-term linkage across outputs without touching the lakehouse [@shr-assumptions].
 - **Sensitive products out.** Products on the sensitive categories list never enter a template, so that a pattern cannot reveal health or religion (T-08) [@shr-assumptions].
 - **Contract.** It bans re-identification attempts and onward sharing and gives audit rights [@shr-handbook-11-6].
 
@@ -118,7 +118,7 @@ In month two the supplier asked for a new template comparing two small regions. 
 | Test | Result |
 | :--- | :--- |
 | Motivated intruder test of a pseudonymized extract, February 2028 | 14 of 50 baskets matched; extract rejected [@shr-handbook-11-6] |
-| Review of every output, first three months | One template stopped in May; regions merged [@shr-handbook-11-6] |
+| Review of every output, first ten weeks | One template stopped in May; regions merged [@shr-handbook-11-6] |
 | Differencing test by the privacy office on the three templates, March 2028 | No group below 50 reachable by subtracting outputs [@shr-assumptions] |
 
 : Tests and their results {#tbl-tests}

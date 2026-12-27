@@ -26,7 +26,7 @@ language: "en"
 
 On 7 February 2028 a large food supplier asked for our basket data [@shr-assumptions]. It wants to see which products its customers buy together, how promotions change buying and how loyalty members in different regions respond. It offered to fund joint promotions in return. The commercial team wanted to agree within a month [@shr-handbook-11-6].
 
-The privacy office asked the supplier what it needed. The answer was patterns, not people [@shr-handbook-11-6]. Our loyalty notice does not cover sharing with suppliers, and the supplier does not need identities. So sharing identified or pseudonymized baskets as such was ruled out before any option was drawn [@shr-handbook-11-6].
+The privacy office asked the supplier what it needed. The answer was patterns, not people [@shr-handbook-11-6]. Our loyalty notice does not cover sharing with suppliers, and the supplier does not need identities.
 
 How do we give the supplier the patterns it needs, so that no customer can be traced from what it receives?
 
@@ -79,7 +79,7 @@ The privacy office reviews every output of the first three months, and every new
 
 - Good, because it is what the supplier asked for and the quickest to deliver.
 - Bad, because a motivated intruder test re-identified 14 of 50 sampled baskets by combining store, date, time and a few rare products with public posts and loyalty receipts [@shr-handbook-11-6] [@shr-assumptions].
-- Bad, because it would be a disclosure of personal data without a basis in the loyalty notice.
+- Bad, because it would be a further purpose incompatible with the one for which loyalty data was collected, and the loyalty notice does not cover it (GDPR Articles 5(1)(b) and 6(4)) [@shr-gdpr].
 
 ## Aggregated monthly reports {#sec-option-aggregates}
 

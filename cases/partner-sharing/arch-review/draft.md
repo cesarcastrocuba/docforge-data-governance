@@ -37,7 +37,7 @@ document_control:
 
 Our loyalty programme has about 4.6 million members. It runs on a provider's platform in a European region, and it is one of sixteen data sets at sovereignty level 3: European residency, support from EU staff only and customer-managed keys [@shr-handbook-13-6]. The provider announced a new operating model with three months' notice. Analytics would move to a region on another continent, and second-level support to a centre outside the European Economic Area. It offered standard contractual clauses and a short summary of its own assessment [@shr-handbook-13-6].
 
-**Verdict: the change is not accepted as announced.** Analytics stays in the European region. Support from abroad is accepted only through a pseudonymized view. Six findings: one critical, three high, two medium. The provider agreed to the first two conditions on 20 October 2028, at a modest surcharge for the rest of the contract [@shr-handbook-13-6] [@shr-assumptions].
+**Verdict: the change is not accepted as announced.** Analytics stays in the European region. Support from abroad is accepted only through a pseudonymized view. Six findings: one critical, three high, two medium. On the draft results, the provider agreed to the first two conditions on 20 October 2028, at a modest surcharge for the rest of the contract [@shr-handbook-13-6] [@shr-assumptions]. The four findings that need work stay open until their actions are done.
 
 | Question the commerce director asked | Answer |
 | :--- | :--- |
@@ -86,6 +86,10 @@ Encryption with keys held by us would block the analytics route: analytics needs
 3. Require the provider to replace the ticketing sub-processor that refuses our breach-notice terms, for European customers [@shr-handbook-13-6].
 4. Update the transfer register with two entries, each with this assessment, and the records of processing; revise the members' notice [@shr-handbook-13-6].
 5. Test the export of the member base, so that the exit plan is a fact and not a clause.
+6. Record a dated exception to level 3 for support from abroad through the pseudonymized view, reviewed each year by the forum [@shr-handbook-13-6].
+7. Keep processor-to-processor standard contractual clauses between the provider and its support centre for the pseudonymized route, because pseudonymized data is still personal data [@shr-handbook-13-6].
+
+Until the pseudonymized view is live, second-level support stays with EU staff, whatever date the new operating model starts [@shr-assumptions].
 
 # Action Plan {#sec-action_plan}
 
@@ -96,6 +100,7 @@ Encryption with keys held by us would block the analytics route: analytics needs
 | Sub-processor replaced for European customers | Procurement | 29 December 2028 |
 | Notice revised; register and records updated | Privacy office | 30 November 2028 |
 | Full export tested and timed | Loyalty manager | 29 December 2028 |
+| Exception for support from abroad recorded; first annual review set | Data governance office | 30 November 2028 |
 
 : Actions [@shr-assumptions] {#tbl-actions}
 
