@@ -25,8 +25,8 @@ assumptions:
     why: "The handbook gives the monthly sample, the permission review and the alert, not their sizes or the reason the group was missed."
     status: proposed
   - id: duty-types-and-controls
-    value: "the six other duty types and their 36 obligations (transfers 7, sharing and processors 9, consent 6, notices 6, AI 5, employee data 3); the split of the 52 controls among the 11 duty types; the names, owners and evidence of the controls; the four controls created for the twelve uncovered obligations; 214 processors; three duties found not to apply; the four partial controls and their due dates"
-    used_in: [control-matrix, risk-register, deck]
+    value: "the six other duty types and their 36 obligations (transfers 7, sharing and processors 9, consent 6, notices 6, AI 5, employee data 3); the split of the 52 controls among the 11 duty types; the names, owners and evidence of the controls; the four controls created for the twelve uncovered obligations; 214 processors; three duties found not to apply; the four partial controls and their due dates; the target of closing uncovered obligations within a year; the quarterly tests across copies dated September 2028 (43 of 50 accounts, the handbook's first test), December 2028 (19 of 50) and March 2029 (7 of 50)"
+    used_in: [case, control-matrix, risk-register, deck]
     why: "The handbook gives 150 obligations, 24 laws, 11 duty types, the first five rows of the table, 52 controls, twelve uncovered obligations and examples of them, not the full list."
     status: proposed
   - id: risk-scores

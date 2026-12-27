@@ -55,9 +55,9 @@ A new chief data officer and two analysts interviewed 34 people in four weeks. T
 | Area | What we found |
 | :--- | :--- |
 | Policy | One data policy from 2019; 46 pages of data rules in five documents [@gov-handbook-4-6] |
-| Ownership | No data set has a named owner; most people answered "IT" when asked |
+| Ownership | No data set has a named owner; most people answered "IT" when asked [@gov-assumptions] |
 | Classification | Three schemes that do not match: three levels, two levels and a list of record types [@gov-handbook-4-6] |
-| Retention | No schedule; order histories kept "forever" by default |
+| Retention | No schedule; order histories kept "forever" by default [@gov-assumptions] |
 | Audit | Two open findings on retention and one on access reviews [@gov-handbook-4-6] |
 | AI | No rule for documents or data that an assistant may read |
 

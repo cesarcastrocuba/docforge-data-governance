@@ -1,6 +1,6 @@
 ---
 title: Sixty owners and one policy set
-summary: A retailer with a data policy nobody could find names owners for its 60 most critical data sets, replaces 46 pages of rules with one short policy and eight standards, and learns that the hard cases are the data that two departments share.
+summary: A retailer with a data policy nobody followed names owners for its 60 most critical data sets, replaces 46 pages of rules with one short policy and eight standards, and learns that the hard cases are the data that two departments share.
 source:
   title: Data Governance Handbook
   url: https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch03-operating-model-roles-and-stewardship.qmd
@@ -18,7 +18,7 @@ Quillmere Retail Group runs about 180 stores, a web shop, an app and a marketpla
 employees and about 7.2 million customer accounts *(handbook 1.6)*. Its enterprise architecture had
 already defined four data domains, Commerce, Merchandising, Supply Chain and Finance, and chosen a
 lakehouse as the platform direction *(handbook 3.6)*. Governance existed only on paper: a data
-policy from 2019 that nobody could find *(handbook 1.6)*.
+policy from 2019 and four other rule documents that nobody followed *(handbook 1.6)*.
 
 Three events in the first quarter of 2027 raised the question *(handbook 1.6; dates assumed)*. The
 board saw two figures for active loyalty members. A data protection authority asked how long order

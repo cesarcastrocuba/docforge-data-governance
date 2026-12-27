@@ -40,7 +40,7 @@ document_control:
 
 # Context and Scope {#sec-context_and_scope}
 
-Deleting data has two kinds of risk. We can delete something that the law, a dispute or the business still needs. Or we can keep something we promised to delete [@ret-handbook-16-4]. Until 2028 we only had the second kind. This register holds both, for the retention schedule of 64 classes and the lifecycle programme that applies it [@ret-assumptions].
+Deleting data has two kinds of risk. We can delete something that the law, a dispute or the business still needs. Or we can keep something we promised to delete [@ret-handbook-16-6]. Until 2028 we only had the second kind. This register holds both, for the retention schedule of 64 classes and the lifecycle programme that applies it [@ret-assumptions].
 
 It covers the lakehouse, the main databases and the files of the file shares and the collaboration suite. Backups are in scope only as an assumption (A-01).
 
@@ -85,7 +85,7 @@ The highest impact has the lowest likelihood: R-01. A deletion under the franchi
 | :--- | :--- | :--- | :--- |
 | R-01, D-01 | Hold check tested before every new kind of run; a job without an answer from the register stops | Data platform team lead | Each run |
 | R-02 | Owner signs the first run of each data set; the report shows what will be deleted before it is deleted | Records manager | From 16 October 2028 |
-| R-04 | Extracts and test copies registered in the catalog with a class; untracked copies removed | Data protection officer | 29 June 2029 |
+| R-04 | Extracts and test copies registered in the catalog with a class; untracked copies removed | Chief data officer | 29 June 2029 |
 | R-06, TD-01 | The three unmapped data sets split by purpose, each part with its own class | Records manager | 30 March 2029 |
 | R-07 | Monthly check of permissions on the 120 folders locked after the scan | Collection owners | Monthly |
 

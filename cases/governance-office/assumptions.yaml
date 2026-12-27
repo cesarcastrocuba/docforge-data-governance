@@ -20,12 +20,12 @@ assumptions:
     why: "The handbook lists the decisions and the minimum viable governance, not a work plan."
     status: proposed
   - id: data-office-and-time
-    value: "a data office of five people (chief data officer, two analysts and two governance leads from the second quarter); about four hours a month for each domain owner; about 25 stewards for the 60 data sets, one to two days a week each; 'IT' given as owner and order histories kept 'forever' by default in the assessment interviews; the federated model described as coordination in enterprise architecture terms; two more Supply Chain stewards asked in April 2028; three Supply Chain stewards with less than one day a week; the glossary first drafted with 120 terms"
+    value: "a data office of five people (chief data officer, two analysts and two governance leads from the second quarter); about four hours a month for each domain owner; about 25 stewards for the 60 data sets, one to two days a week each; 'IT' given as owner and order histories kept 'forever' by default in the assessment interviews; the federated model described as coordination in enterprise architecture terms; two more Supply Chain stewards asked in April 2028; three Supply Chain stewards with less than one day a week; the five data sets without an active steward all in Supply Chain; the glossary first drafted with 120 terms"
     used_in: [case, roadmap, operating-model, deck]
     why: "The handbook names the roles and the bodies, not their size or time."
     status: proposed
   - id: bodies-and-rights
-    value: "the members and cadence of each body; the decision rights matrix; the committee deferring the paper on the eight shared data sets twice, and the rule added in version 1.1.0 that it decides at its next meeting; the four months the eight waited; administrators answering that 'IT' owned the data; the forum discussing them since July; auditors using the register for two decisions; 55 active stewards counted in November 2027; the open points and their owners"
+    value: "the members and cadence of each body; the decision rights matrix; the committee deferring the paper on the eight shared data sets twice, and the rule added in version 1.1.0 that it decides at its next meeting; the paper on the eight sent to the committee in August 2027; the four months the eight waited; system administrators answering that they only ran the systems; the forum discussing them since July; auditors using the register for two decisions; 55 active stewards counted in November 2027; the open points and their owners"
     used_in: [operating-model, deck]
     why: "The handbook gives the default rule, the second rule, the tie-breaking question and the escalation, not the matrix or the dates."
     status: proposed

@@ -73,8 +73,8 @@ retention, and the store assistant's index, which has its own case on this site.
 | Stakeholder | Interest | Decision rights |
 | --- | --- | --- |
 | Records manager | One schedule that systems apply | Owns the retention standard and the schedule |
-| Head of legal | Nothing deleted under a hold | Owns the hold register; approves the schedule |
-| Data protection officer | Maximum periods for personal data | Approves maximum periods |
+| Head of legal | Nothing deleted under a hold | Owns the hold register; advises the forum, which approves the schedule |
+| Data protection officer | Maximum periods for personal data | Advises on maximum periods; monitors the schedule |
 | Data owners and collection owners | Their files and data sets | Choose the class; sign off the first run |
 | Data platform team | Jobs that can be trusted | Builds and runs disposal |
 | Chief financial officer | Records for tax and audit; lower storage cost | Consulted on accounting classes |

@@ -16,7 +16,7 @@ assumptions:
     status: proposed
   - id: systems-and-access
     value: "nightly loads and change events from the web shop's sign-in; provisional merge of uncertain pairs, kept out of privacy requests until confirmed; consent data owned by the commerce director, with the data protection officer advising; who may read the golden record; the reduced analytics record with birth year; retention of match decisions for two years; deletion of the golden record the night its last account goes; consent kept five years after withdrawal as proof; a household kept as long as one member has an account; the strategy's customer master data brought forward from year two by the loyalty deadline; the style per domain confirmed at the same meeting"
-    used_in: [adr, data-architecture]
+    used_in: [case, adr, data-architecture]
     why: "The handbook gives the seven systems of record (8.1), the styles per domain and the pseudonymous analytics key, not these details."
     status: proposed
   - id: thresholds
@@ -25,7 +25,7 @@ assumptions:
     why: "The handbook describes thresholds and a steward queue without values."
     status: proposed
   - id: incident-details
-    value: "the test sample of the first 50,000 accounts; publication to the staging area only; the 61 golden records with more than 20 accounts; up to 60 strangers in one record; about one acquired account in nine with the placeholder; three placeholder dates and two placeholder phone numbers; no record above eight accounts after the rerun; the steward's morning check; tickets and action items; two former data staff of the acquired chain in customer service"
+    value: "the test sample of the first 50,000 accounts; publication to the staging area only; the 61 golden records with more than 20 accounts; up to 60 strangers in one record; about one acquired account in nine with the placeholder; three placeholder dates and two placeholder phone numbers; no record above eight accounts after the rerun; the steward's morning check; tickets and action items; two former data staff of the acquired chain in customer service; three days of the master data team and one day of each of two stewards spent on the incident"
     used_in: [postmortem, data-architecture]
     why: "The handbook gives the 2,300 merged customers, the rollback and the validity rule, not the course of the incident."
     status: proposed

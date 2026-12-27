@@ -135,7 +135,7 @@ Severity is judged from the position of the person. An outdated cooling temperat
 
 Two events in the pilot changed this assessment.
 
-**Deletion.** On 28 February the data protection officer asked the content team to delete ten outdated procedures and asked the assistant about them every hour. Eight disappeared within 20 minutes. Two were still cited the next day, because a second copy of each sat in an archive folder that was also indexed. The archive folders were removed from the index scope [@lib-handbook-19-3].
+**Deletion.** On 28 February the privacy officer asked the content team to delete ten outdated procedures and asked the assistant about them every hour. Eight disappeared within 20 minutes. Two were still cited the next day, because a second copy of each sat in an archive folder that was also indexed. The archive folders were removed from the index scope [@lib-handbook-19-3].
 
 **Drafts.** On 22 March, six weeks into the pilot, a store employee asked about holiday rules. The answer cited a draft of the human resources department on shift allowances that had not been announced. A group named "all staff, temporary" had been added months earlier to share one approved document. It gave every employee read access to the whole drive, with about 230 drafts. The permissions worked as designed. The drafts were removed within a day [@lib-handbook-19-6]. The review before indexing had looked for the built-in group of all employees, not for groups that contain everyone under another name [@lib-assumptions]. Condition 3 follows from it.
 

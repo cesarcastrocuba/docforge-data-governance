@@ -124,7 +124,7 @@ The key service waits seven days before it deletes a key. A monitoring rule adde
 Kicker: Decision
 # One decision for the committee today
 
-- Accept, with named owners, the risk of the data still outside the vault, listed on the report's last line
+- Endorse the risk that named owners accepted for the data still outside the vault, listed on the report's last line
 
 Source: [@rec-assumptions]
 

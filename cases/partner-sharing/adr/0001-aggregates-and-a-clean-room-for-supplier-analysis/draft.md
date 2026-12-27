@@ -8,7 +8,7 @@ decision_makers:
   - "Commerce director (owner of loyalty and customer data)"
 consulted:
   - "Data protection officer"
-  - "Commercial director"
+  - "Commercial team"
   - "Privacy office"
   - "Data platform team"
   - "Supplier's category team"
@@ -59,7 +59,7 @@ Chosen option: **"Aggregated monthly reports"** for standard questions, together
 
 : The options and their evidence [@shr-handbook-11-6] {#tbl-options}
 
-**How the clean room works.** The supplier loads its promotion calendar. We load baskets under the pseudonymous analytics key, never the enterprise identifier. Three templates are approved: promotion uplift, cross-purchase within the supplier's own categories, and regional response. Every output is checked for a minimum group of 50 customers, and smaller results are suppressed [@shr-handbook-11-6]. A new template should be reviewed by the privacy office before its first run [@shr-assumptions].
+**How the clean room works.** The supplier loads its promotion calendar. We load baskets under the pseudonymous analytics key, never the enterprise identifier. Three templates are approved: promotion uplift, cross-purchase within the supplier's own categories, and regional response [@shr-assumptions]. Every output is checked for a minimum group of 50 customers, and smaller results are suppressed [@shr-handbook-11-6]. A new template should be reviewed by the privacy office before its first run [@shr-assumptions].
 
 ## Consequences {#sec-consequences}
 

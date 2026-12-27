@@ -17,8 +17,8 @@ document_control:
     - "Data platform team"
     - "Security architecture"
     - "Commerce data steward"
-  approvers:
     - "Data protection officer"
+  approvers:
     - "Commerce director"
   history:
     - version: "1.0.0"
@@ -80,7 +80,7 @@ The clean room runs in our platform. The supplier crosses the boundary twice: it
 | Report job to the supplier | Monthly tables by region and segment | Fixed tables; minimum group of 50 |
 | Hub to the lakehouse | Analytics key, never the enterprise identifier | Only the hub links the two |
 
-: Boundary crossings {#tbl-crossings}
+: Boundary crossings [@shr-assumptions] {#tbl-crossings}
 
 # Threats {#sec-threats}
 
@@ -107,7 +107,7 @@ In month two the supplier asked for a new template comparing two small regions. 
 | T-02 | A patient analyst could combine outputs of different months to narrow a group. Logs make it visible, not impossible | Commerce director, advised by the data protection officer |
 | T-07 | We cannot see what the supplier combines on its side; only the contract and the audit reach there | Commerce director |
 
-: Accepted residual risks, reviewed each programme year {#tbl-residual}
+: Accepted residual risks, reviewed each programme year [@shr-assumptions] {#tbl-residual}
 
 # Assumptions {#sec-assumptions}
 

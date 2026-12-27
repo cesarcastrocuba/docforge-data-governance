@@ -75,7 +75,7 @@ items:
 
 : The eight standards [@gov-handbook-4-6] {#tbl-standards}
 
-Working groups wrote the standards in ten weeks. Every requirement has a number, a role that meets it and a role that checks it, for example: *DS-CLS-07. The data owner assigns a class to each data set before it is published. The catalog blocks publication without a class. Checked by: the data office, monthly* [@gov-handbook-4-2].
+Working groups wrote the standards in ten weeks. Every requirement has a number, a role that meets it and a role that checks it, for example: *DS-CLS-07. The data owner assigns a class to each data set before it is published. The catalog blocks publication without a class. Checked by: the data office, monthly* [@gov-handbook-4-2] [@gov-assumptions].
 
 The classification standard unified the three earlier schemes into four classes: Public, Internal, Confidential and Restricted [@gov-handbook-4-6]. The retention standard adopted the format of a retention schedule and keeps the dated interim rule of the roadmap until the schedule exists: existing periods stay, and no new store keeps data indefinitely [@gov-handbook-1-6].
 
@@ -90,7 +90,7 @@ Version 1.0.0 of the protection standard required customer-managed keys for all 
 | Level | When | Decided by | Within | Lasts at most |
 | :--- | :--- | :--- | :--- | :--- |
 | Low | Internal data, with a compensating control in place | Data owner | Five working days | Twelve months |
-| Medium | Confidential data, or Internal data without a compensating control | Data owner with security or privacy | Ten working days | Twelve months |
+| Medium | Confidential data, or Internal data without a compensating control | Data owner, advised by security or privacy | Ten working days | Twelve months |
 | High | Restricted data without a compensating control, or a legal requirement | Data governance forum, with the data protection officer's opinion; executive committee informed | Next meeting | Six months |
 
 : Exception levels [@gov-handbook-4-5] [@gov-assumptions] {#tbl-exceptions}
@@ -99,4 +99,4 @@ Every exception names the requirement, the compensating measure, the owner and a
 
 # Governance and Review {#sec-governance}
 
-The executive committee owns the policy and reviews it every two years. The forum owns the standards and reviews each one yearly, or earlier when its exceptions pile up. New rules run in warning mode for one month before they block [@gov-handbook-4-4].
+The executive committee owns the policy and reviews it every two years. The forum owns the standards and reviews each one yearly, or earlier when its exceptions pile up. New rules run in warning mode for one month before they block [@gov-handbook-4-4] [@gov-assumptions].

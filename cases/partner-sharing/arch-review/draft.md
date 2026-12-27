@@ -5,7 +5,8 @@ doc_type: "arch-review"
 system: "Loyalty platform (software as a service)"
 review_date: "2028-10-23"
 reviewers:
-  - "Lead reviewer (data protection officer)"
+  - "Lead reviewer (data governance office)"
+  - "Data protection officer"
   - "Privacy office"
   - "Security architecture"
   - "Procurement"
@@ -29,7 +30,7 @@ document_control:
   history:
     - version: "1.0.0"
       date: "2028-10-23"
-      author: "Data protection officer"
+      author: "Data governance office"
       changes: "Review and transfer impact assessment, seven weeks after the announcement was found"
 ---
 

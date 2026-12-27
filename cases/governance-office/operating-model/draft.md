@@ -60,7 +60,7 @@ Data must flow between domains: an order touches Commerce, Supply Chain and Fina
 
 The assessment of March 2027 found no working governance [@gov-handbook-1-6]:
 
-- **Nobody owned anything.** Asked who owned customer data, most people said "IT". The system administrators said they only ran the systems.
+- **Nobody owned anything.** Asked who owned customer data, most people said "IT". The system administrators said they only ran the systems [@gov-assumptions].
 - **Experts existed, without a role.** In each department, one or two people knew what the data meant. They answered questions in their spare time and were not asked about changes.
 - **Decisions waited.** The definition of an active loyalty member had been discussed for a long time without a decision. Two reports used two definitions.
 
@@ -117,9 +117,9 @@ items:
 | Definition used by two or more domains | Proposes | Proposes | Decides | Breaks a tie |
 | Quality threshold | Decides with main consumers | Measures | Informed | |
 | Access to Confidential data | Proposes | Checks the request | Decides; the data office grants routine requests | |
-| Access to Restricted data | Proposes | Checks the request | Decides, with the data protection officer and the security chief | |
+| Access to Restricted data | Proposes | Checks the request | Decides, advised by the data protection officer and the security chief | |
 | Low-risk exception to a standard | Decides within five working days | Records | Informed | |
-| Medium-risk exception | Decides with security or privacy | Records | Informed | |
+| Medium-risk exception | Decides, advised by security or privacy | Records | Informed | |
 | High-risk exception | Proposes | Records | Decides | |
 | New enterprise standard | Consulted | Drafts | Decides | Informed |
 
@@ -149,7 +149,7 @@ Of the eight, the executive committee gave six to Finance and two to Commerce on
 
 *Changed in version 1.1.0.*
 
-A dispute stays in the forum for at most 30 days. Then the chief data officer writes a paper of two pages: the data set, the claimants, the options and the forum's view [@gov-handbook-3-4]. The forum could not agree on the eight shared data sets within 30 days, and the paper went up in August [@gov-handbook-3-6]. Version 1.0.0 did not say when the committee must decide, and it deferred the paper twice for other business [@gov-assumptions]. The committee now decides at its next meeting.
+A dispute stays in the forum for at most 30 days. Then the chief data officer writes a paper of two pages: the data set, the claimants, the options and the forum's view [@gov-handbook-3-4]. The forum could not agree on the eight shared data sets within 30 days, and the paper went up in August [@gov-handbook-3-6] [@gov-assumptions]. Version 1.0.0 did not say when the committee must decide, and it deferred the paper twice for other business [@gov-assumptions]. The committee now decides at its next meeting.
 
 # Changes and Transition {#sec-changes}
 

@@ -60,7 +60,7 @@ Tier 1 has three recovery times because three kinds of event need them. A failed
 
 <!-- bcdr-bia -->
 
-The payroll export is tier 1 for its consequence, not for its speed: staff must be paid on the day. Its software package runs under a dated key exception until May 2029 [@rec-handbook-17-6].
+The payroll export is tier 1 for its consequence, not for its speed: staff must be paid on the day. Its software package runs under a dated key exception until May 2029 [@rec-handbook-17-6] [@rec-assumptions].
 
 # Risk Assessment {#sec-risk_assessment}
 

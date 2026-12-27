@@ -99,7 +99,7 @@ The privacy team handles about 1,100 erasure requests a year. With an erasure ru
 | Work package | Months of the programme | Output |
 | :--- | :--- | :--- |
 | WP-1 Requirements and classes | 1 to 6 | 214 cited requirements; 64 classes; erasure rules |
-| WP-2 Mapping | 3 to 9 | A class for each of the 60 critical data sets; labels for file collections |
+| WP-2 Mapping | 3 to 6 | A class for each of the 60 critical data sets; labels for file collections |
 | WP-3 Hold register | 4 to 6 | All active holds in the register; jobs query it |
 | WP-4 Disposal | 6 to 12 | Automated disposal for most critical data sets |
 | WP-5 Evidence | From month 8 | Monthly deletion report; quarterly test across copies |

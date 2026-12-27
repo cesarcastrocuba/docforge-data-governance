@@ -23,7 +23,7 @@ document_control:
     - version: "1.0.0"
       date: "2027-10-11"
       author: "Master data team lead"
-      changes: "Model, matching keys, survivorship, identifiers and the consent rule of the privacy officer before the first run"
+      changes: "Model, matching keys, survivorship, identifiers and the consent rule of the commerce director, on the data protection officer's advice, before the first run"
     - version: "1.1.0"
       date: "2028-03-06"
       author: "Master data team lead"
@@ -81,7 +81,7 @@ A household groups golden records for marketing without merging them; it lives i
 | Distinct customers after matching | About 5.6 million | One enterprise identifier each |
 | Uncertain pairs reviewed by stewards | 18,000 | 1.4 % false matches found and split |
 
-: Customer matching, December 2027 to February 2028 [@cus-handbook-8-6] {#tbl-volumes}
+: Customer matching, November 2027 to February 2028 [@cus-handbook-8-6] {#tbl-volumes}
 
 # Data Flows and Lineage {#sec-data_flows_and_lineage}
 
@@ -137,7 +137,7 @@ The golden record is **Restricted**: it is a profile of about 5.6 million people
 
 # Retention and Lifecycle {#sec-retention_and_lifecycle}
 
-A golden record lives as long as one of its source accounts. When the last account is erased or expires under the retention schedule, the golden record, its cross-references and its analytics key are deleted the same night [@cus-assumptions]. Match decisions are kept two years for audit.
+A golden record lives as long as one of its source accounts. When the last account is erased or expires under the retention schedule, the golden record, its cross-references and its analytics key are deleted the same night [@cus-assumptions]. Match decisions are kept two years for audit [@cus-assumptions].
 
 # Integration and Interoperability {#sec-integration_and_interoperability}
 
