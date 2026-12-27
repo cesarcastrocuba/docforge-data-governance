@@ -22,7 +22,7 @@ minimum viable company in about 22 hours *(handbook 17.6; SEC 21.6)*.
 
 Encryption had the same history: each platform team had chosen its own settings over fifteen years
 *(handbook 12.6)*. The protection standard of August 2027 required customer-managed keys for Restricted
-data, with 18 months for existing systems, but said nothing about who owns a key or how it is recovered
+data from the first day; its revision of November 2027 gave existing systems 18 months. Neither said anything about who owns a key or how it is recovered
 *(assumed)*.
 
 ## 2. Business context and drivers

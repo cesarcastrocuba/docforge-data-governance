@@ -158,7 +158,7 @@ Kicker: Lessons
 Source: [@lib-handbook-19-6]
 
 Note:
-Each lesson has an owner and a control in the register: PS-06 for the drives, RD-06 for deletions in the index, AR-04 for the reply template.
+Each lesson has an owner and a control in the register: PS-06 for the drives, RD-06 for deletions in the index, AR-04, now with the new reply template, for the requests.
 
 ---
 
@@ -171,4 +171,4 @@ Kicker: Decision
 Source: [@lib-assumptions]
 
 Note:
-The December test still found 19 of 50 sample accounts in some copy, mostly extracts and test environments. The inspectors did not ask, and the next ones will. The renewal of the store assistant from 1 June is for the AI governance board; it recommends renewal with the same conditions.
+The March test still found 7 of 50 sample accounts in some copy, down from 19 in December, mostly extracts and test environments. We disclosed the trend and the plan; the inspectors made no finding, and they will look again. The renewal of the store assistant from 1 June is for the AI governance board; it recommends renewal with the same conditions.

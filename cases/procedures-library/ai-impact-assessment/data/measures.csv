@@ -1,7 +1,7 @@
 id,measure,kind,owner,status,due,evidence
 M-01,"Scan before indexing; about 900 documents with personal data excluded and the rest redacted",avoid,Stewards of the four topic areas,tested,,"Scan of December 2027 and January 2028; rescan of the pilot drives in April 2028 found 3 new documents"
 M-02,"Permission review before indexing; broad grants on 31 folders removed",technical,Head of store operations,tested,,"Posture scan repeated monthly; 0 folders shared with all staff in May 2028"
-M-03,"An owner and a review date for every indexed document; outdated versions archived outside the indexed folders",organisational,Stewards of the four topic areas,in-place,,"Collection record of 15 January 2028"
+M-03,"An owner and a review date for every indexed document; outdated versions archived outside the indexed folders",organisational,Stewards of the four topic areas,in-place,,"Collection record of 14 January 2028"
 M-04,"Index entries deleted within 24 hours of source deletion; freshness 15 minutes; archive folders outside the index scope",technical,AI platform team lead,tested,,"Deletion test of 28 February 2028 repeated monthly; 10 of 10 gone within 24 hours in April and May"
 M-05,"Flag 'outdated' on every answer, routed to the steward of the cited document",oversight,Stewards of the four topic areas,in-place,,"Pilot: 410 flags, median 6 working days to fix"
 M-06,"Prompts and answers kept 30 days for operations; de-identified samples kept one year for evaluation; access limited to operations and evaluation staff",technical,AI platform team lead,in-place,,"Configuration check of 2 May 2028"

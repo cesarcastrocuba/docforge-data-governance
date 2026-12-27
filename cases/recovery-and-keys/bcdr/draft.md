@@ -45,16 +45,18 @@ We started from the six important business services and the 60 critical data set
 
 Owners placed their data sets in tiers after seeing a cost estimate per tier [@rec-handbook-17-6]. The tier sets the objectives; the owner decides the tier.
 
-| Tier | Data sets | Recovery point | Recovery time | Cyber recovery from the vault | Cost per TB a year |
+| Tier | Data sets | Recovery point | Recovery time | Cyber recovery | Restore test |
 | :--- | ---: | :--- | :--- | :--- | :--- |
-| 1 | 6 | 5 minutes operational; point in time | 1 hour by failover; 4 hours from backup | Within 24 hours | Highest |
-| 2 | 12 | 1 hour to 24 hours | 8 hours | Within 72 hours | High |
-| 3 | 14 | 24 hours | 3 days | Not in the vault | Medium |
-| 4 | 8 | 7 days | 2 weeks | Not in the vault | Low |
+| 1 | 6 | 5 minutes | 1 hour | Within 24 hours, from the vault | Quarterly, full data set |
+| 2 | 12 | 4 hours | 24 hours | Within 72 hours, from the vault | Half-yearly |
+| 3 | 14 | 24 hours | 72 hours | Within one week, from isolated copies | Yearly |
+| 4 | 8 | 7 days | 2 weeks | Best effort | Sample every two years |
 
-: Tiers and objectives [@rec-handbook-17-1] [@rec-assumptions] {#tbl-tiers}
+: Tiers and objectives; counts per tier from Section 17.6 [@rec-handbook-17-1] [@rec-handbook-17-6] {#tbl-tiers}
 
-Tier 1 has three numbers because three different events need them. A failed node or zone is a failover to the replica in about an hour. Corruption needs a point-in-time restore from backup within four hours. A destructive attack needs the vault, within 24 hours [@rec-handbook-17-1]. The table below lists the 18 data sets of tiers 1 and 2; tiers 3 and 4 are in the catalog [@rec-assumptions].
+Each owner saw the yearly cost per terabyte of each tier before choosing; tier 1 costs several times tier 3 [@rec-assumptions].
+
+Tier 1 has two recovery times because two kinds of event need them. A failed node or zone, or a corruption, is recovered within the hour by failover or a point-in-time restore. A destructive attack needs the vault, within 24 hours [@rec-handbook-17-1]. The table below lists the 18 data sets of tiers 1 and 2; tiers 3 and 4 are in the catalog [@rec-assumptions].
 
 <!-- bcdr-bia -->
 
@@ -64,20 +66,20 @@ The payroll export is tier 1 for its consequence, not for its speed: staff must 
 
 | Risk | Why it matters for recovery |
 | :--- | :--- |
-| A copy cannot be decrypted | A key created after the vault scope was set stopped the first vault exercise for nine hours [@rec-handbook-17-6] |
-| A dependency nobody wrote down | Available stock is rebuilt from events buffered in the store systems; without them it restores empty, and the central store sales events (tier 2) are not fast enough to replace them |
+| A copy cannot be decrypted | A key that had never been escrowed stopped the first vault exercise for nine hours [@rec-handbook-17-6] |
+| A dependency nobody wrote down | A data set restores complete but useless when the reference data it needs was never backed up [@rec-handbook-17-4] |
 | Snapshots expire before the promise | Two lakehouse tables could not be restored to the asked date: snapshots expired after 7 days, the backup promise was 35 [@rec-assumptions] |
-| Data outside the vault | Anything outside tiers 1 and 2 recovers only from production backups that an attacker may reach |
+| Data outside the vault | Tiers 3 and 4 keep isolated copies outside the vault, with no cyber recovery objective faster than a week |
 
 : What can stop a recovery {#tbl-risks}
 
 # Continuity Strategies {#sec-continuity_strategies}
 
-**Backup policy.** Tiers 1 to 3 follow the 3-2-1-1-0 rule: three copies, on two kinds of media, one off-site, one immutable or isolated, and zero errors in the last restore check. Tier 4 follows a simpler rule of two copies, one off-site [@rec-handbook-17-2].
+**Backup policy.** Tiers 1 to 3 follow the 3-2-1-1-0 rule: three copies, on two kinds of media, one off-site, one immutable or isolated, and zero errors in the last restore check. Tier 4 follows a simpler rule [@rec-handbook-17-6]: two copies, one off-site [@rec-assumptions].
 
 **Vault scope.** Tiers 1 and 2, with their configuration, identity data and escrowed keys [@rec-handbook-17-6]. The scope follows the tiers: a data set that moves to tier 2 enters the vault the next month.
 
-**Software as a service.** Fourteen applications were reviewed; six received a third-party backup, among them the loyalty platform [@rec-handbook-17-6].
+**Software as a service.** Fourteen applications were reviewed; six received a third-party backup [@rec-handbook-17-6], among them the loyalty platform [@rec-assumptions].
 
 **Every objective is in the catalog**, with the owner who chose it and the date of the last test [@rec-handbook-17-6].
 
@@ -99,21 +101,21 @@ Every data set has a written procedure that names its backup, its keys in the es
 
 # Exercising and Testing {#sec-exercising_and_testing}
 
-The first round of restore tests covered all 40 data sets in May 2028. Staff who had not built the systems used the written procedures and escrowed keys [@rec-handbook-17-6]. Thirty-one passed. Nine failed: keys missing from escrow, undocumented dependencies, snapshot expiry shorter than the promise, or no procedure at all. All nine passed in the second round, two months later [@rec-handbook-17-6].
+The first round of restore tests covered all 40 data sets from 2 May to 15 June 2028; the lakehouse tables were tested last, in the quarterly drill of 15 June [@rec-assumptions]. Staff who had not built the systems used the written procedures and escrowed keys [@rec-handbook-17-6]. Thirty-one passed. Nine failed: keys missing from escrow, undocumented dependencies, snapshot expiry shorter than the promise, or no procedure at all. All nine passed in the second round, two months later [@rec-handbook-17-6].
 
 <!-- bcdr-tests -->
 
 | Cause | Data sets in the first round | Fix |
 | :--- | ---: | :--- |
-| Key not in escrow | 3 | Keys escrowed; the encryption standard now requires a test before go-live |
-| Undocumented dependency | 3 | Dependencies written into the procedure and the catalog |
+| Key not in escrow | 3 | Keys escrowed; the standard's rule of a restore test before go-live now enforced |
+| Dependency on reference data that nobody backed up | 2 | Reference data backed up; dependencies written into the procedure and the catalog |
 | Snapshot expiry shorter than the promise | 2 | 35-day retention on critical lakehouse tables |
-| No written procedure | 1 | Procedure written by the person who restored it |
+| Recovery time exceeded for lack of a procedure | 2 | Procedures written by the people who restored them |
 
-: Why nine failed [@rec-assumptions] {#tbl-failures}
+: Why nine failed [@rec-handbook-17-4] {#tbl-failures}
 
 **Tests by people who did not build the system find what experts take for granted** [@rec-handbook-17-6].
 
 # Maintenance and Review {#sec-maintenance_and_review}
 
-The readiness report to the risk committee on 26 June 2028 showed 40 data sets with objectives, the date and result of each last test and the achieved times. It is now quarterly [@rec-handbook-17-6] [@rec-assumptions]. Tier 1 and 2 data sets are tested every quarter, tiers 3 and 4 once a year. The plan is reviewed on 30 October 2028.
+The readiness report to the risk committee on 26 June 2028 showed 40 data sets with objectives, the date and result of each last test and the achieved times. It is now quarterly [@rec-handbook-17-6] [@rec-assumptions]. Tests follow the tier: quarterly for tier 1, half-yearly for tier 2, yearly for tier 3 and a sample every two years for tier 4 [@rec-handbook-17-1]. The plan is reviewed on 30 October 2028.

@@ -36,7 +36,7 @@ document_control:
     - version: "1.2.0"
       date: "2029-02-02"
       author: "Head of the governance office"
-      changes: "Self-check for the inspection; records of processing and one processor contract lowered to partial and disclosed with their correction dates"
+      changes: "Self-check for the inspection; records of processing and one processor contract lowered to partial; both, and the copies found by the deletion tests, disclosed with their correction dates"
 ---
 
 # Scope and Context {#sec-scope_and_context}
@@ -102,7 +102,7 @@ Three groups of duties were examined and found not to apply, so they have no con
 | Duty | Why it does not apply |
 | :--- | :--- |
 | Data Act duties of manufacturers of connected products | We sell no connected products of our own; we are a user of refrigeration equipment |
-| Health data rules for providers of care | We provide no care; dietary preferences of loyalty members are personal data under the GDPR, given by opt-in |
+| Health data rules for providers of care | We provide no care; dietary preferences that may reveal health or religion are special category data under the GDPR and are kept only with explicit consent |
 | Financial sector resilience rules | No company of the group is a financial entity; the payment provider is |
 
 : Duties examined that do not apply [@lib-assumptions] {#tbl-not-applicable}
@@ -163,9 +163,9 @@ columns:
 
 : Gaps on 2 February 2029 [@lib-assumptions] {#tbl-gaps}
 
-**Disclosure.** RA-01 and SH-02 are disclosed in the submission to the authority with their correction dates. Inspectors find known gaps anyway, and a gap that we name with its correction is a smaller finding than one they find [@lib-handbook-21-6].
+**Disclosure.** RA-01 and SH-02 are disclosed in the submission to the authority with their correction dates. AR-03 belongs to rights handling and retention, two of the named areas, so the submission also gives the results of the quarterly tests across copies, their trend from 43 to 19 of 50 and the treatment due on 29 June. Inspectors find known gaps anyway, and a gap that we name with its correction is a smaller finding than one they find [@lib-handbook-21-6].
 
-AR-03 and PS-03 are outside the four areas the authority named. They stay in the register, the risk register and the quarterly report to the audit committee [@lib-handbook-21-1].
+PS-03 is outside the four areas the authority named. Like the other gaps, it stays in the register, the risk register and the quarterly report to the audit committee [@lib-handbook-21-1].
 
 # Approval {#sec-approval}
 

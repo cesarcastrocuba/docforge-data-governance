@@ -6,10 +6,10 @@ initiative: "Data risk register of the governance office"
 version: "1.2.0"
 status: "active"
 owner: "Head of the governance office"
-review_date: "2029-02-18"
+review_date: "2029-02-19"
 scale: 5
 language: "en"
-date: "2029-01-21"
+date: "2029-01-22"
 data:
   items: "data/items.csv"
 document_control:
@@ -33,7 +33,7 @@ document_control:
       author: "Head of the governance office"
       changes: "R-03 raised after the ransomware at the acquired chain's file servers; vault extension proposed to the audit committee"
     - version: "1.2.0"
-      date: "2029-01-21"
+      date: "2029-01-22"
       author: "Head of the governance office"
       changes: "Issue I-02 and assumption A-01 after the authority's letter of 8 January; R-05 and R-06 raised after the self-check"
 ---
@@ -73,7 +73,7 @@ R-02 scores highest. The quarterly test across copies found 43 of 50 sample acco
 
 <!-- risk-register -->
 
-**The two accepted risks.** R-11 is the payroll package, which cannot use customer-managed keys and awaits replacement; its exception under the encryption standard runs until 15 May 2029 [@lib-handbook-21-1]. R-12 is the scanned paper archive of the acquired chain, which has no index of its contents yet. The audit committee accepted both on 24 April 2028, R-11 until the end of its exception and R-12 for a year, and reviews them every quarter [@lib-assumptions].
+**The two accepted risks.** R-11 is the payroll package, which cannot use customer-managed keys and awaits replacement; its exception under the encryption standard runs until 15 May 2029 [@lib-handbook-21-1] [@lib-assumptions]. R-12 is the scanned paper archive of the acquired chain, which has no index of its contents yet. The audit committee accepted both for a year on 24 April 2028 and reviews them every quarter. R-11 will need a renewal of three weeks, to the end of its exception, unless the package is replaced earlier [@lib-assumptions].
 
 # Issues {#sec-issues}
 
@@ -101,4 +101,4 @@ R-03 dropped from 15 to 10 when the audit committee approved the extension of th
 
 # Monitoring and Review {#sec-monitoring_and_review}
 
-The quarterly report to the audit committee fits on one page: the top ten data risks, six tolerance measures, the breaches of the quarter, control test results and three items of regulatory change [@lib-handbook-21-5]. The tolerance measures are the median time to answer an access request, accounts found in copies, critical data sets restored in their tier, Restricted instances on owned keys, folders shared with all staff and records entries older than a year [@lib-assumptions]. The forum reviews the register every month, next on 18 February 2029; the audit committee sees it again in April, after the inspection.
+The quarterly report to the audit committee fits on one page: the top ten data risks, six tolerance measures, the breaches of the quarter, control test results and three items of regulatory change [@lib-handbook-21-5]. The tolerance measures are the median time to answer an access request, accounts found in copies, critical data sets restored in their tier, Restricted instances on owned keys, folders shared with all staff and records entries older than a year [@lib-assumptions]. The forum reviews the register every month, next on 19 February 2029; the audit committee sees it again in April, after the inspection.

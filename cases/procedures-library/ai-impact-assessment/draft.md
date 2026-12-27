@@ -46,7 +46,7 @@ document_control:
 
 # Summary and Decision {#sec-summary_and_decision}
 
-The store assistant has answered from about 1,900 curated pages since 2026. The procedures library holds about 38,000 documents on food safety, returns, cash handling and safety at work [@lib-handbook-19-6]. Opening it would let staff find the current procedure in a minute, with a citation. It would also show every employee whatever the library holds, including what nobody meant to share.
+The store assistant has answered from about 1,900 curated pages since 2026 [@lib-assumptions]. The procedures library holds about 38,000 documents on food safety, returns, cash handling and safety at work [@lib-handbook-19-6]. Opening it would let staff find the current procedure in a minute, with a citation. It would also show every employee whatever the library holds, including what nobody meant to share.
 
 **The benefit** is a correct procedure at the moment it is needed, and a library that improves because staff flag what is out of date. **The harms that matter** are a colleague's personal data in an answer, an outdated procedure followed as current, and a draft that reaches all staff through a wrong permission. The pilot met each of the last two once [@lib-assumptions].
 

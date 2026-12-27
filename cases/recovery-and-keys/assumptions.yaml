@@ -5,19 +5,19 @@
 case: recovery-and-keys
 assumptions:
   - id: calendar
-    value: "risk committee's question on 10 January 2028; encryption standard 1.0.0 on 31 January and 1.1.0 on 30 October 2028; recovery plan 1.0.0 on 28 April and 1.1.0 on 24 July 2028; first restore round in May 2028, second in July; readiness report on 26 June 2028; ransomware at the acquired chain's file servers on Monday 18 September 2028; file servers in the vault scope in November 2028; readiness deck on 27 November 2028; exceptions ending on 15 May 2029"
+    value: "risk committee's question on 10 January 2028; encryption standard 1.0.0 on 31 January and 1.1.0 on 30 October 2028; recovery plan 1.0.0 on 28 April and 1.1.0 on 24 July 2028; first restore round from 2 May to 15 June 2028 (lakehouse tables in the quarterly drill of 15 June, as in the data engineering cases), second in July; readiness report on 26 June 2028; ransomware at the acquired chain's file servers on Monday 18 September 2028; clean-up job scheduling eleven keys for deletion found on 10 October 2028; file servers in the vault scope in November 2028; readiness deck on 27 November 2028; exceptions ending on 15 May 2029"
     used_in: [case, tech-standards, bcdr, deck]
-    why: "The handbook gives durations (six months, nine months, two months, three months after the report), not dates. The ransomware date is shared with the data architecture cases."
+    why: "The handbook gives durations (six months, nine months, two months, three months after the report), not dates. The ransomware date was agreed with the data architecture cases thread; their calendar entry is being updated. The vault exercises of August and November 2026 (nine hours lost on a key, then about 22 hours) are those of the security architecture cases; the handbook reports the 22 hours among the results."
     status: proposed
   - id: protection-standard
-    value: "the protection standard of August 2027 required customer-managed keys for Restricted data with a transition until 15 May 2029, without rules on key ownership or recovery; the encryption standard replaces its encryption rules"
+    value: "the protection standard of August 2027 required customer-managed keys for Restricted data from the first day, and its revision of 15 November 2027 gave existing systems until 15 May 2029, without rules on key ownership or recovery; the encryption standard replaces its encryption rules"
     used_in: [case, tech-standards]
     why: "Links this case to the first case on this site; the handbook treats the two standards in separate chapters."
     status: proposed
   - id: tiers
-    value: "objectives of tiers 2 to 4 (recovery points, times, 72 hours of cyber recovery for tier 2), the relative cost per tier, the maximum tolerable periods, the recovery points of tier 1 data sets other than the order database, the twelve tier 2 data sets and their dependencies, the test dates of each data set, the split of the nine failures by cause (3, 3, 2, 1), quarterly and yearly test frequency"
+    value: "the relative cost per tier, the maximum tolerable periods, the twelve tier 2 data sets and their dependencies, the test dates of each data set, the tier 4 rule of two copies with one off-site, the loyalty platform among the six applications with third-party backup"
     used_in: [bcdr, deck]
-    why: "The handbook gives the six tier 1 data sets, the counts per tier, the tier 1 objectives and the causes of failure, not these values."
+    why: "The handbook gives the tier table with objectives and test frequencies (17.1), the six tier 1 data sets and the counts per tier (17.6) and the split of the nine failures (17.4), not these values."
     status: proposed
   - id: standards-entries
     value: "the catalogue entries ENC-01 to ENC-11, their status, owners and review dates; the rules per class for Public, Internal and Confidential; the lifecycle wording; the forum's handling of expired exceptions"

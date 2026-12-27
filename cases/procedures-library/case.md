@@ -20,7 +20,7 @@ library holds about 38,000 documents on file shares and on four of the 14 shared
 collaboration suite. The procedures cover food safety, returns, cash handling and safety at work. Staff
 searched folders or called the help desk *(handbook 19.6)*.
 
-The store assistant of the AI systems architecture cases has answered from about 1,900 curated pages
+The store assistant of the AI systems architecture cases has answered from about 1,900 curated pages *(from that case)*
 since 2026. In November 2027 the AI team proposed to open the whole library to it, and said it could
 index it within weeks *(handbook 19.6; date assumed)*.
 
