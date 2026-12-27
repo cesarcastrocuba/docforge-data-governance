@@ -35,7 +35,7 @@ document_control:
 
 # Purpose and Scope {#sec-purpose_scope}
 
-We had encryption, but no standard for it [@rec-handbook-12-6]. The vault exercise showed what that meant: nobody had a complete list of keys, and one missing key stopped a recovery for nine hours [@rec-handbook-12-6]. This standard covers every store that holds data of the classes Internal, Confidential or Restricted. **An encryption standard is mostly about keys and ownership, not about algorithms** [@rec-handbook-12-6].
+We had a protection standard with an 18-month transition, but nobody could show where it was met [@rec-handbook-12-6]. The vault exercise showed what that meant: nobody had a complete list of keys, and one missing key stopped a recovery for nine hours [@rec-handbook-12-6]. This standard covers every store that holds data of the classes Internal, Confidential or Restricted. **An encryption standard is mostly about keys and ownership, not about algorithms** [@rec-handbook-12-6].
 
 The rules are short. Data owners own keys, and the central data platform team holds them as custodian [@rec-handbook-12-3]. Restricted data uses customer-managed keys. No store goes live without its keys in the escrow inventory and one test restore that used them. Exceptions are dated, owned and reviewed quarterly [@rec-handbook-12-6].
 
@@ -57,8 +57,8 @@ Entries move from trial to active, and from active to deprecated and obsolete. A
 | :--- | :--- | :--- | :--- | :--- |
 | Public | Platform default | Provider-managed | TLS where offered | Not required |
 | Internal | Required | Provider-managed allowed | TLS 1.2 or later | Backup keys escrowed |
-| Confidential | Required | Customer-managed for new stores | TLS 1.2 or later | Escrow and yearly test |
-| Restricted | Required | Customer-managed; most sensitive in the hardware-backed ring | TLS 1.2 or later | Escrow, test before go-live, quarterly |
+| Confidential | Required | Platform default for most; customer-managed where the owner asks | TLS 1.2 or later | Escrow and yearly test |
+| Restricted | Required | Customer-managed; most sensitive in the hardware-backed ring | TLS 1.2 or later; mutual TLS between services | Escrow, test before go-live, quarterly |
 
 : One row per class [@rec-handbook-12-2] [@rec-assumptions] {#tbl-classes}
 
@@ -66,7 +66,7 @@ Entries move from trial to active, and from active to deprecated and obsolete. A
 
 | Finding in January 2028 | Rule | State on 30 October 2028 |
 | :--- | :--- | :--- |
-| 9 instances without encryption at rest | ENC-01 | 9 of 9 encrypted |
+| 9 instances without encryption at rest | ENC-01 | 9 of 9 encrypted; the object database at volume level with provider keys, under its exception |
 | 41 Restricted instances on provider keys only | ENC-02 | 38 of 41 moved; 3 on dated exceptions |
 | 23 internal connections without TLS | ENC-05 | 23 of 23 on TLS |
 | 30 % of keys without an owner | Owners for key groups | All key groups owned |

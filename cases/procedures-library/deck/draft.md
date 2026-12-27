@@ -79,7 +79,7 @@ Kicker: The register of obligations
 Source: [@lib-handbook-20-6]
 
 Note:
-Twelve obligations had no control at all in April 2028, among them trader data retention for the marketplace, AI log retention and one national rule on monitoring notices. All twelve were closed within nine months. Four controls are partial, two of them outside the inspected areas: copies and keys.
+Twelve obligations had no control at all in April 2028, among them trader data retention for the marketplace, AI log retention and one national rule on monitoring notices. All twelve were closed within nine months. Four controls are partial; we disclosed the three inside the inspected areas, and the fourth, keys, lies outside them.
 
 ---
 

@@ -30,8 +30,8 @@ to answer from all five *(handbook 20.6)*.
 
 ## 2. Business context and drivers
 
-- **What the scan had shown.** The file scan of the retention case had found personal data in places
-  nobody expected. The chief data officer asked for a governance gate before any indexing *(handbook 19.6)*.
+- **What the scan was showing.** The classification scan of the file shares, started that month, was
+  already finding personal data in places nobody expected. The chief data officer asked for a governance gate before any indexing *(handbook 19.6)*.
 - **Permissions copy mistakes.** A posture scan of the 14 shared drives found 31 folders shared with all
   staff that held Confidential documents *(handbook 19.2)*. An assistant that respects permissions also
   respects the wrong ones.
@@ -47,7 +47,7 @@ to answer from all five *(handbook 20.6)*.
 | Review dates | Many documents without one *(handbook 19.6)* |
 | Index deletion rule | None *(handbook 19.6)* |
 | Data obligations | Five separate lists, none complete *(handbook 20.6)* |
-| Median time to answer an access request | 19 days before the customer merger of 2027 *(handbook 21.6)* |
+| Median time to answer an access request | Baseline of 19 days, measured before the customer merger of 2027 *(handbook 21.6)* |
 
 ## 4. The problem
 
@@ -96,7 +96,7 @@ hold, and the assistant itself.
 
 - Grounding on Internal procedures is allowed under the rules per class; training or tuning a model on the
   library is not part of the request and would need a new decision *(handbook 19.6)*.
-- The index inherits the Internal class and stays in the European region of the lakehouse *(handbook 19.6)*.
+- The index inherits the Internal class and stays in a European region of the search service *(handbook 19.6)*.
 - An obligation is the smallest duty that one control can meet and one test can check *(handbook 20.6)*.
 - Known gaps are disclosed to the authority with the dates of correction *(handbook 21.6)*.
 

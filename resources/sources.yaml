@@ -315,3 +315,8 @@ sources:
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-27"
     url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch08-master-and-reference-data.qmd"
+  - id: lib-handbook-16-6
+    title: "Data Governance Handbook, Section 16.6: Worked Example — The Retention Schedule in Practice"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch16-retention-schedules-and-legal-hold.qmd"

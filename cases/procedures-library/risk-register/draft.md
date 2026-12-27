@@ -40,7 +40,7 @@ document_control:
 
 # Context and Scope {#sec-context_and_scope}
 
-The first data risk register had 38 risks, collected in workshops with owners, security, privacy and internal audit. Ten were rated above appetite, and two were accepted for a year with a recorded decision [@lib-handbook-21-1]. This document holds those twelve, the issues and the dependency that the audit committee follows. The other 26 risks stay with their owners and are reviewed every quarter.
+The first data risk register had 38 risks, collected in workshops with owners, security, privacy and internal audit. Ten were rated above appetite, and two were accepted for a year with a recorded decision [@lib-handbook-21-1]. This document holds the twelve now above appetite or accepted, the issues and the dependency that the audit committee follows. The other 26 risks stay with their owners and are reviewed every quarter.
 
 The programme registers keep their own risks: the retention programme, for instance, has a register for deleting and keeping. A programme risk enters this register when it is above appetite for the group [@lib-assumptions].
 
@@ -59,13 +59,13 @@ Likelihood and impact are scored from 1 to 5. Impact 5 means a sanction, exposur
 
 : Appetite and reporting [@lib-assumptions] {#tbl-criteria}
 
-A risk above appetite is either treated or accepted. Only the audit committee accepts it, for a year at most, with a recorded decision [@lib-handbook-21-1].
+A risk above appetite is either treated or accepted. Only the audit committee accepts it, with a recorded decision and an expiry date [@lib-handbook-21-1], for a year at most [@lib-assumptions].
 
 # Register Summary {#sec-register_summary}
 
 <!-- risk-summary -->
 
-R-02 scores highest. The quarterly test across copies found 43 of 50 sample accounts in some copy in September 2028 and 19 in December [@lib-assumptions]. The promise of the retention schedule is not yet true for copies.
+R-02 scores highest. The quarterly test across copies found 43 of 50 sample accounts in some copy in September 2028 [@lib-handbook-16-6] and 19 in December [@lib-assumptions]. The promise of the retention schedule is not yet true for copies.
 
 <!-- risk-matrix -->
 
@@ -90,7 +90,7 @@ R-02 scores highest. The quarterly test across copies found 43 of 50 sample acco
 | R-01 | The alert for groups that include everyone extended to file shares; posture scan of shares monthly | Head of store operations | 29 March 2029 |
 | R-02 | Extracts and test copies registered in the catalog with a class; untracked copies removed | Records manager | 29 June 2029 |
 | R-03 | File servers of the acquired chain in the vault since November 2028; file restore test in tier 2 | Head of infrastructure | 29 March 2029 |
-| R-04 | Request matching uses both customer numbers; sample of 30 answers a month checked | Data protection officer | 29 March 2029 |
+| R-04 | Complaints read one by one for their cause; sample of 30 answers a month checked | Data protection officer | 29 March 2029 |
 | R-05, D-01 | Three systems entered in the records; a records entry required before go-live | Data protection officer | 23 February 2029 |
 | R-06 | Amendment of the contract; all 214 processor contracts checked for the clause | Head of legal | 19 February 2029 |
 | R-10 | Every key tagged with its data set; owner approves any key deletion | Central data platform team lead | 29 March 2029 |

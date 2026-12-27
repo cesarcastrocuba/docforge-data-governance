@@ -112,7 +112,7 @@ The dates, the tier objectives other than tier 1, the tier 2 data sets and sever
 
 ## Trade-offs accepted
 
-- Twenty analytical or historical data sets stay at the default tier *(handbook 17.6)*.
+- Twenty analytical or historical data sets receive no tier: ordinary backup only *(handbook 17.6)*.
 - Three Restricted instances stay on provider-managed keys under dated exceptions, with network isolation,
   restricted administrators and extra monitoring *(handbook 12.6)*.
 - Keys for data in scope are owned by data owners who are not cryptographers; a short guide explains the

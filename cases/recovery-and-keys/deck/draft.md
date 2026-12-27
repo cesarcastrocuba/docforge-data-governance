@@ -41,7 +41,7 @@ items:
 Source: [@rec-handbook-17-6]
 
 Note:
-The 22 hours come from the vault's second exercise in November 2026, within the 24-hour objective; the next full exercise is planned. Nine data sets failed the first round, for keys, dependencies, snapshot expiry or a missing procedure. People who had not built the systems found them.
+The 22 hours come from the vault's second exercise in November 2026, within today's 24-hour objective for tier 1; the next full exercise is planned. Nine data sets failed the first round, for keys, dependencies, snapshot expiry or a missing procedure. People who had not built the systems found them.
 
 ---
 
@@ -90,12 +90,12 @@ events:
 Source: [@rec-handbook-17-6]
 
 Note:
-The servers were outside the vault scope and outside the 40 data sets. Their snapshots survived, so nothing was lost. Nobody had ever tested restoring millions of small files; the throughput plan counted bytes, not files.
+The servers were outside the vault scope and outside the 40 data sets. Their snapshots survived, so at most a day of changes was at risk. Nobody had ever tested restoring millions of small files; the throughput plan counted bytes, not files.
 
 ---
 
 <!-- layout: cards -->
-Kicker: Two near misses
+Kicker: An incident and a near miss
 # What changed after September and October
 
 ## File servers

@@ -24,7 +24,7 @@ RA-06,Data risk register with the top ten reported to the audit committee,yes,Ri
 AR-01,"One request process for access, rectification, erasure and portability",yes,"Access duties of the GDPR, the Data Act and national laws",implemented,Data protection officer,Request log; median 9 days in the second half of 2028,,R-04
 AR-02,Data map of the 43 systems that hold customer data,yes,Complete answers to requests,implemented,Data protection officer,37 of 43 systems answer requests automatically,,R-04
 AR-03,"Erasure propagated to copies, extracts and indexes",yes,Erasure across copies,partial,Records manager,"December 2028 test: 19 of 50 accounts still in an extract, a test environment or an old export",,R-02
-AR-04,"Identity check for requests, including the customer numbers of the acquired chain",yes,Requests answered to the right person,implemented,Head of customer service,Procedure of October 2027,,R-04
+AR-04,Identity check for requests,yes,Requests answered to the right person,implemented,Head of customer service,Procedure of October 2027,,R-04
 IN-01,One incident process with a legal clock sheet for each law and deadline,yes,"GDPR, NIS2 and national notification deadlines",implemented,Chief information security officer,"Exercise of 2028: early warning in 19 hours, GDPR notice in 60",,
 IN-02,Breach log with a decision for every breach,yes,Documentation of breaches,implemented,Data protection officer,"41 breaches in 2028, each with a decision",,
 IN-03,Scoping of a breach with lineage and the posture scans,yes,Notification within the deadline,implemented,Chief data officer,"Exercise of 2028: scoping in four hours, after 14 in 2027",,R-09
@@ -36,7 +36,7 @@ SH-01,"Processor register with contract, location and sub-processors",yes,Proces
 SH-02,"Processor contracts with the required terms, including breach notification",yes,Contract terms for processors,partial,Head of legal,One contract without a breach clause found in January 2029,,R-06
 SH-03,Sharing agreement and approval for every data set shared with a partner,yes,Sharing with third parties,implemented,Data owners,Sharing register; supplier analysis through aggregates and a clean room,,R-08
 SH-04,Data access for users of connected equipment,yes,Data Act user rights for refrigeration equipment,implemented,Head of facilities,Access requests to two equipment makers answered,,
-SH-05,Marketplace terms checked for unfair data terms on smaller sellers,yes,Data Act unfair terms,implemented,Head of legal,Two clauses revised in 2028,,
+SH-05,Marketplace terms checked for unfair data terms on smaller sellers,yes,Data Act unfair terms; gap found in April 2028,implemented,Head of legal,Two clauses revised in 2028,,
 CO-01,"Consent records for marketing, by channel",yes,Consent duties,implemented,Head of marketing,Consent store; audit of November 2028,,
 CO-02,Withdrawal of consent effective in all channels within 48 hours,yes,Withdrawal of consent,implemented,Head of marketing,Monthly test,,
 CO-03,Age of digital consent per country in the loyalty sign-up,yes,Children's consent in nine countries,implemented,Head of loyalty,Sign-up check per country,,

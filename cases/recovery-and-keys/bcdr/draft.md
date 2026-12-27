@@ -37,7 +37,7 @@ document_control:
 
 On 10 January 2028, after a ransomware attack on a competitor, the risk committee asked three questions. Which data could we recover, how fast, and how do we know? It asked the chief data officer and the chief information security officer to answer within six months [@rec-handbook-17-6] [@rec-assumptions].
 
-We started from the six important business services and the 60 critical data sets. With their owners we found the 40 data sets that the important services, payroll and finance depend on. The other 20 are analytical or historical and stay at the default tier [@rec-handbook-17-6].
+We started from the six important business services and the 60 critical data sets. With their owners we found the 40 data sets that the important services, payroll and finance depend on. The other 20 are analytical or historical and receive no tier: ordinary backup only, outside the recovery objectives [@rec-handbook-17-6].
 
 <!-- standards -->
 
@@ -56,7 +56,7 @@ Owners placed their data sets in tiers after seeing a cost estimate per tier [@r
 
 Each owner saw the yearly cost per terabyte of each tier before choosing; tier 1 costs several times tier 3 [@rec-assumptions].
 
-Tier 1 has two recovery times because two kinds of event need them. A failed node or zone, or a corruption, is recovered within the hour by failover or a point-in-time restore. A destructive attack needs the vault, within 24 hours [@rec-handbook-17-1]. The table below lists the 18 data sets of tiers 1 and 2; tiers 3 and 4 are in the catalog [@rec-assumptions].
+Tier 1 has three recovery times because three kinds of event need them. A failed node or zone is a failover to a replica within the hour. A corruption needs a point-in-time restore from backup within four hours. A destructive attack needs the vault, within 24 hours [@rec-handbook-17-1] [@rec-handbook-17-6]. The table below lists the 18 data sets of tiers 1 and 2; tiers 3 and 4 are in the catalog [@rec-assumptions].
 
 <!-- bcdr-bia -->
 
@@ -69,7 +69,7 @@ The payroll export is tier 1 for its consequence, not for its speed: staff must 
 | A copy cannot be decrypted | A key that had never been escrowed stopped the first vault exercise for nine hours [@rec-handbook-17-6] |
 | A dependency nobody wrote down | A data set restores complete but useless when the reference data it needs was never backed up [@rec-handbook-17-4] |
 | Snapshots expire before the promise | Two lakehouse tables could not be restored to the asked date: snapshots expired after 7 days, the backup promise was 35 [@rec-assumptions] |
-| Data outside the vault | Tiers 3 and 4 keep isolated copies outside the vault, with no cyber recovery objective faster than a week |
+| Data outside the vault | Tier 3 keeps isolated copies outside the vault, with a cyber recovery objective of a week; tier 4 and untiered data have no isolated copy |
 
 : What can stop a recovery {#tbl-risks}
 

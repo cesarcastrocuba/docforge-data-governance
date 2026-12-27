@@ -115,7 +115,7 @@ It is **not intended** for customer questions, for decisions about employees, fo
 
 The pilot ran from 7 February to 30 April 2028 in 24 stores of four countries. It answered about 1,050 questions a week [@lib-assumptions]. From 1 June the assistant serves all 220 stores. Procedures are written in the languages of the nine countries, and each answer is given in the language of the cited document.
 
-The index inherits the Internal class and stays in the European region of the lakehouse [@lib-handbook-19-6]. If the assistant is unavailable, staff use the folders, the printed binders and the help desk, as before.
+The index inherits the Internal class and stays in a European region of the search service [@lib-handbook-19-6]. If the assistant is unavailable, staff use the folders, the printed binders and the help desk, as before.
 
 # Affected Parties {#sec-affected_parties}
 
