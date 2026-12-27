@@ -1,0 +1,41 @@
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have.
+case: procedures-library
+assumptions:
+  - id: calendar
+    value: "AI team's proposal in November 2027; scan before indexing in December 2027 and January 2028; collection record on 14 January; the register of obligations planned for the first quarter of 2028; data protection impact assessment of the index and the logs in January 2028 and assessment 1.0.0 on 17 January 2028; pilot from 7 February to 30 April 2028; deletion test on 28 February; HR drafts cited on 22 March and removed the next day, and assessed in the breach log on 23 March as a confidentiality incident without personal data (the drafts named no employee), so not notified; deletion orchestrator live on 2 May 2028 (as in the data engineering cases); agreement with the works councils extended to the assistant logs on 16 May 2028; first monthly permission review on 24 April; risk register 1.0.0 on 24 April 2028; assessment 1.1.0 on 22 May 2028; whole library from 1 June 2028, approved until 31 May 2029; superseded cash handling procedure cited in early September 2028 (the failure of the data architecture case), superseded versions excluded since, and assessment 1.2.0 after the first review on 25 September 2028; register of obligations and control matrix 1.0.0 on 10 April 2028; internal audit in the autumn of 2028 and matrix 1.1.0 on 27 November 2028; risk register 1.1.0 on 16 October 2028; R-03 re-scored from 15 to 10 in November 2028, when the file servers entered the vault; authority's letter on 8 January 2029; risk register 1.2.0 on 22 January; forum review on 19 February; matrix 1.2.0 on 2 February, before the submission due on 5 February; visit on 5 and 6 March; closing letter on 7 May 2029; second review of the impact assessment in March 2029, no stop value reached and renewal recommended to the AI governance board; forum renewal on 15 May 2029, for a year, of the key exception of the warehouse system's object database, which has no replacement date; audit committee on 21 May 2029"
+    used_in: [case, ai-impact-assessment, control-matrix, risk-register, deck]
+    why: "The handbook gives the order of events and durations (four weeks for documents, four more to the visit, nine months to close the gaps), not dates. The pilot dates and the HR drafts date were agreed with the data architecture and data engineering cases; the drafts came six weeks into the pilot."
+    status: proposed
+  - id: pilot
+    value: "24 pilot stores in four countries; about 1,050 questions a week; help desk calls about procedures down by about a third; 410 flags and 140 documents fixed or retired; median six working days to fix; 262 of 300 test questions correct with a correct citation, 21 of the others citing a document fixed since; two safety questions with an incomplete answer; 18 employees interviewed; about 2 % of prompts with personal details in the April sample; 3 new documents with personal data in the April rescan; about 9,000 questions a week expected in all stores; the go-live threshold of 255 of 300 test questions (85 %) correct with a correct citation"
+    used_in: [case, ai-impact-assessment]
+    why: "The handbook says the assistant went live in pilot stores and then in all stores and that help desk calls fell, without figures. The 300 test questions come from the handbook (19.4)."
+    status: proposed
+  - id: curated-pages
+    value: "the store assistant answering from about 1,900 curated pages since 2026"
+    used_in: [case, ai-impact-assessment]
+    why: "The 1,900 pages of operating rules come from the store assistant case of the AI systems architecture examples (AIS 6.6); the handbook section says only that the assistant answers from the library."
+    status: proposed
+  - id: parties-and-measures
+    value: "about 5,000 store employees; about 600 seasonal and agency staff without a work account each December; printed binders of the 40 most used procedures; the monthly sample of 200 answers; the stop values of the monitoring table, including the suspension of safety topics after a safety procedure cited past its review date or an incomplete safety answer found twice in a quarter; the privacy operations lead of the privacy office who runs the monthly sample; the review of permissions that looked for the built-in group of all employees only; the indexer skipping documents without owner and review date"
+    used_in: [case, ai-impact-assessment]
+    why: "The handbook gives the monthly sample, the permission review and the alert, not their sizes or the reason the group was missed."
+    status: proposed
+  - id: duty-types-and-controls
+    value: "the six other duty types and their 36 obligations (transfers 7, sharing and processors 9, consent 6, notices 6, AI 5, employee data 3); the split of the 52 controls among the 11 duty types; the names, owners and evidence of the controls; the four controls created for the twelve uncovered obligations; 176 processors; the process owners of the controls (head of the governance office, head of customer service, head of legal for transfers and processor contracts, head of procurement for the processor register, privacy operations lead for customer notices and the breach log, head of human resources for employee notices), the data protection officer owning none; the last of the twelve to close, the review of marketplace terms in January 2029; the activity check of three groups of sector duties: no connected products under own brands; no patient or prescription records and no optician service; pharmacy counters in 24 stores selling over-the-counter medicines (handbook 6.2), their sales lines Restricted and kept out of personalization; sick leave and occupational health records under EM-02; no credit of the group's own, instalments at checkout provided by the payment provider; gift cards redeemable only in the group's stores and web shop, assessed by legal under the limited network exclusion and so outside the anti-money laundering duties for issuers; the four partial controls on 2 February 2029 (RA-01, SH-02, RD-04, PS-03) and their due dates; AR-03 evidenced by the deletion orchestrator across 23 data sets with a mean of four days (handbook 16.6); the three key exceptions: two payroll package instances to 15 May 2029 and the warehouse system's object database, sent to the forum for renewal; the target of closing uncovered obligations within a year; the quarterly tests across copies of accounts past their retention dated September 2028 (43 of 50 accounts, the handbook's first test), December 2028 (19 of 50) and March 2029 (7 of 50), kept under RD-04 as storage limitation"
+    used_in: [case, control-matrix, risk-register, deck]
+    why: "The handbook gives 150 obligations, 24 laws, 11 duty types, the first five rows of the table, 52 controls, twelve uncovered obligations and examples of them, not the full list."
+    status: proposed
+  - id: risk-scores
+    value: "the twelve risks shown and their likelihood and impact; the appetite rule by score and impact; the acceptance of R-11 and R-12 for a year on 24 April 2028, with R-11's exception running to 15 May 2029 as in the recovery case; the April 2029 committee renewing R-12 for a year and R-11 to 15 May 2029, when the payroll package was replaced; the rule that an accepted risk leaves the count above appetite until its acceptance expires; issue I-03 of September 2028; the paper archive of the acquired chain; the six tolerance measures named"
+    used_in: [case, risk-register, deck]
+    why: "The handbook gives 38 risks, ten above appetite, two accepted for a year (one of them the payroll package), six tolerance measures and the vault decision, not the scores or the other risks."
+    status: proposed
+  - id: closing
+    value: "the closing letter of 7 May 2029 and the decision asked of the audit committee"
+    used_in: [deck]
+    why: "The handbook says the authority closed the inspection with two minor findings, no fine and no order, without a date."
+    status: proposed

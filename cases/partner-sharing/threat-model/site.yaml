@@ -1,0 +1,5 @@
+summary: "The threats of re-identification in the sharing design with the supplier, after a new template in month two would have shown groups of about twenty customers."
+section: "11.6, 11.3, 11.5"
+shows:
+  - "A data-flow diagram with the clean room as a trust boundary"
+  - "Threats classified with STRIDE and generated from a CSV file"

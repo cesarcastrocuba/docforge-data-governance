@@ -1,0 +1,10 @@
+id,element,stride,title,likelihood,impact,mitigation,status,residual
+T-01,clean,I,A template returns results for groups small enough to single out a customer,medium,high,Minimum group of 50 checked on every output; smaller cells suppressed; regions below the minimum merged with neighbours,mitigated,low
+T-02,clean,I,Differencing: two allowed outputs subtracted from each other reveal a small group,medium,high,Templates fixed by the privacy office; no free queries; overlapping filters in one template refused; outputs logged and compared,mitigated,medium
+T-03,templ,T,A new template is added without review and leaks what the approved three do not,medium,high,New templates run only after the privacy office's review; template store writable by the data platform team only,mitigated,low
+T-04,supp,E,The supplier runs its own queries on the combined data,low,high,Supplier can load its calendar and run approved templates; no query console; access by named accounts,mitigated,low
+T-05,base,I,Baskets loaded under an identifier that links back to a customer,low,high,Only the pseudonymous analytics key is loaded; the enterprise identifier never leaves the hub; key rotated per programme year,mitigated,low
+T-06,rep,I,An aggregated report row describes a rare combination (a small store and a rare speciality product),medium,medium,Minimum group of 50 customers per cell; rare products grouped into their category below a threshold,mitigated,low
+T-07,supp,I,The supplier combines outputs with its own loyalty or panel data to re-identify,low,high,Contract bans re-identification and onward sharing; audit rights; outputs are counts and rates only,partial,medium
+T-08,base,I,Special categories are inferred from baskets (health or religion from products),medium,high,Products of the sensitive categories list excluded from every template; dietary segment based on opt-in only,mitigated,low
+T-09,clean,R,The retailer cannot show later which outputs the supplier received,low,medium,"Every output stored with template, parameters and date for two years",mitigated,low

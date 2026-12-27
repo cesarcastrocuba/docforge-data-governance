@@ -1,0 +1,53 @@
+id,name,applicable,justification,implementation,owner,evidence,csf,risks
+RD-01,Retention schedule of 64 classes with a legal basis per class,yes,34 retention and deletion duties,implemented,Records manager,Schedule approved by the forum on 30 June 2028,,R-02
+RD-02,"Disposal runs by class in the lakehouse, databases and files",yes,Storage limitation; national retention periods,implemented,Data platform team lead,Monthly deletion reports since October 2028,,R-02
+RD-03,Legal hold register checked before every disposal run,yes,Holds for disputes and audits,implemented,Head of legal,Run logs show the check on every job; hold test of December 2028,,
+RD-04,Quarterly deletion test across copies on 50 sample accounts,yes,Proof of deletion; storage limitation for copies,partial,Records manager,"Tests of September and December 2028: 43, then 19 of 50 sample accounts past their retention found in a copy other than backups",,R-02
+RD-05,Retention class for trader data of the marketplace,yes,Digital Services Act trader records; gap found in April 2028,implemented,Head of marketplace,Class added to the schedule in June 2028; first disposal run in October 2028,,
+RD-06,Index entries of AI assistants deleted within 24 hours of source deletion,yes,Storage limitation for derived copies,implemented,AI platform team lead,Monthly deletion test since February 2028,,R-01
+RD-07,Raw zone of the lakehouse expires after 13 months,yes,Storage limitation for raw copies,implemented,Data platform team lead,Expiry rule active since September 2028,,R-02
+PS-01,Protection baseline per class for every store,yes,Security of processing; NIS2 risk measures,implemented,Chief information security officer,"Posture scan, monthly",,
+PS-02,Encryption at rest for every store and TLS on every internal connection,yes,Security of processing; PCI DSS,implemented,Chief information security officer,Encryption report of October 2028: 0 stores and 0 connections without,,
+PS-03,"Customer-managed keys for Restricted data, owned and escrowed",yes,Encryption standard of January 2028,partial,Central data platform team lead,61 of 64 instances; three under dated exceptions: two instances of the payroll package and the object database of the warehouse management system,,R-10 R-11
+PS-04,Quarterly access review of Restricted and Confidential data by owners,yes,Access control duties,implemented,Data owners,Reviews of December 2028; three reviews by delegates redone after the internal audit,,
+PS-05,Monthly posture scan of file shares and shared drives,yes,Security of processing for unstructured data,implemented,Head of infrastructure,Scan reports since January 2028,,R-01
+PS-06,Monthly permission review of the 14 drives and alert on groups for all staff,yes,Access control for collections exposed to assistants,implemented,Head of store operations,Reviews since April 2028; alert tested in May 2028,,R-01
+PS-07,Masking of personal data outside production,yes,Data minimisation; PCI DSS test data,implemented,Data platform team lead,"Masking report per environment, quarterly",,
+PS-08,Card data confined to the payment zone,yes,PCI DSS scope,implemented,Head of payments,Assessment report of September 2028,,
+PS-09,"Backup and recovery tiers for 40 data sets, tested by staff who did not build them",yes,Availability and resilience duties,implemented,Head of infrastructure,Second restore round of July 2028: all pass,,R-03
+RA-01,Records of processing kept in the catalog and reviewed when a system changes,yes,Records of processing in nine countries,partial,Head of the governance office,112 activities; three systems of 2028 not yet reviewed,,R-05
+RA-02,"Data catalog with owner, class and retention for every critical data set",yes,Accountability; evidence of governance,implemented,Head of the governance office,60 of 60 critical data sets owned,,
+RA-03,"Data policy and eight standards, reviewed every year",yes,Accountability; documented policies,implemented,Chief data officer,Policy set reviewed in June 2028,,
+RA-04,Data protection impact assessment for new processing that needs one,yes,Impact assessment duties,implemented,Privacy operations lead,Screening log; 31 full assessments,,
+RA-05,Register of obligations with watch owners and a monthly change summary,yes,Tracking of regulatory change,implemented,Head of the governance office,Register 1.1; monthly summaries since April 2028,,
+RA-06,Data risk register with the top ten reported to the audit committee,yes,Risk management duties,implemented,Head of the governance office,Quarterly report of January 2029,,
+AR-01,"One request process for access, rectification, erasure and portability",yes,"Access duties of the GDPR, the Data Act and national laws",implemented,Head of customer service,Request log; median 9 days in the second half of 2028,,R-04
+AR-02,Data map of the 43 systems that hold customer data,yes,Complete answers to requests,implemented,Head of customer service,37 of 43 systems answer requests automatically,,R-04
+AR-03,Erasure requests carried out across every data set that holds customer data,yes,Right to erasure (GDPR Article 17),implemented,Data platform team lead,Deletion orchestrator live since 2 May 2028 across 23 data sets; mean time to erase 4 days (19 before); index entries by RD-06; backups expire after 35 days,,
+AR-04,Identity check for requests,yes,Requests answered to the right person,implemented,Head of customer service,Procedure of October 2027,,R-04
+IN-01,One incident process with a legal clock sheet for each law and deadline,yes,"GDPR, NIS2 and national notification deadlines",implemented,Chief information security officer,"Exercise of 2028: early warning in 19 hours, GDPR notice in 60",,
+IN-02,Breach log with a decision for every breach,yes,Documentation of breaches,implemented,Privacy operations lead,"41 breaches in 2028, each with a decision",,
+IN-03,Scoping of a breach with lineage and the posture scans,yes,Notification within the deadline,implemented,Chief data officer,"Exercise of 2028: scoping in four hours, after 14 in 2027",,R-09
+IN-04,Notification of people affected when the risk is high,yes,Communication to data subjects,implemented,Chief information security officer,One notification in 2028,,
+TR-01,Register of transfers outside the European Economic Area with their mechanism,yes,International transfer duties,implemented,Head of legal,"Transfer register, reviewed in September 2028",,
+TR-02,Transfer impact assessment for each transfer that needs one,yes,Supplementary measures,implemented,Head of legal,Assessments for nine transfers,,
+TR-03,"Data location rule per class, checked in the posture scan",yes,Sovereignty and location duties,implemented,Chief data officer,Posture scan rule since March 2028,,
+SH-01,"Processor register with contract, location and sub-processors",yes,Processor duties,implemented,Head of procurement,Processor register; 176 processors,,R-06
+SH-02,"Processor contracts with the required terms, including breach notification",yes,Contract terms for processors,partial,Head of legal,One contract without a breach clause found in January 2029,,R-06
+SH-03,Sharing agreement and approval for every data set shared with a partner,yes,Sharing with third parties,implemented,Data owners,Sharing register; supplier analysis through aggregates and a clean room,,R-08
+SH-04,Data access for users of connected equipment,yes,Data Act user rights for refrigeration equipment,implemented,Head of facilities,Access requests to two equipment makers answered,,
+SH-05,Marketplace terms checked for unfair data terms on smaller sellers,yes,Data Act unfair terms; gap found in April 2028,implemented,Head of legal,Two clauses revised in 2028,,
+CO-01,"Consent records for marketing, by channel",yes,Consent duties,implemented,Head of marketing,Consent store; audit of November 2028,,
+CO-02,Withdrawal of consent effective in all channels within 48 hours,yes,Withdrawal of consent,implemented,Head of marketing,Monthly test,,
+CO-03,Age of digital consent per country in the loyalty sign-up,yes,Children's consent in nine countries,implemented,Head of loyalty,Sign-up check per country,,
+CO-04,"Cookie consent on web and app, logged",yes,Electronic communications rules,implemented,Head of digital,"Consent log; scan of the web shop, quarterly",,
+NT-01,"Privacy notices for customers, current in nine countries",yes,Information duties,implemented,Privacy operations lead,Notice review of September 2028,,
+NT-02,"Privacy notice for employees, including monitoring and AI tools",yes,Employee information duties,implemented,Head of human resources,Notice of July 2028,,
+NT-03,Employee monitoring notice under the national rule of one country,yes,National rule on monitoring notices; gap found in April 2028,implemented,Head of human resources,Notice issued in August 2028,,
+AI-01,AI use rules per data class applied in every AI approval,yes,Rules for data used by AI,implemented,Chief data officer,Gate records of the AI governance board,,
+AI-02,Logs of high-risk AI systems kept for at least six months,yes,AI Act record-keeping; gap found in April 2028,implemented,AI platform team lead,Retention class for AI logs added in July 2028,,
+AI-03,Collection record and readiness gate before a collection is indexed,yes,Data governance for grounding data,implemented,Stewards of the indexed collections,Collection record of the procedures library,,R-01
+AI-04,Prompts and answers kept 30 days; de-identified samples one year,yes,Storage limitation for AI logs,implemented,AI platform team lead,Configuration check of May 2028,,
+AI-05,Register of data sets used to train or tune each model and version,yes,Traceability of training data,implemented,AI platform team lead,Register entries for the models in use,,R-07
+EM-01,"Rules for employee data in analytics, with the works councils",yes,Employee data rules in national laws,implemented,Head of human resources,"Agreement with the works councils of 2028, extended in May 2028 to the logs of the store assistant",,
+EM-02,"Access to personnel files, including sick leave and occupational health records, limited and logged",yes,Confidentiality of employee data; health data under GDPR Article 9,implemented,Head of human resources,"Access log review, quarterly",,

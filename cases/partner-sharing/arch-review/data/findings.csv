@@ -1,0 +1,7 @@
+id,title,severity,quality_attribute,status,owner,due,recommendation,scenario
+LR-01,Nightly analytics would send purchase summaries of all 4.6 million members to a jurisdiction where authorities can compel disclosure from the provider,critical,Security,open,Commerce director (accountable); Procurement (responsible),2028-11-30,Keep analytics in the provider's European region for the rest of the contract; accept the surcharge,UT-01
+LR-02,Second-level support would open clear member profiles from outside the EEA,high,Security,open,Loyalty manager,2028-12-19,"Allow support from abroad only through a pseudonymized view with points, last transactions and preference flags, log every view",UT-02
+LR-03,Escalated tickets need clear profiles,medium,Functional suitability,accepted,Loyalty manager,2028-12-29,Route escalations to EU staff under the existing model,UT-03
+LR-04,A ticketing sub-processor refuses the retailer's breach-notice terms,high,Security,open,Procurement,2028-12-29,Ask the provider to replace the sub-processor for European customers,UT-04
+LR-05,The change notice arrived by newsletter and not through the contract notice process,high,Security,closed,Procurement,2028-10-23,Add the provider's change notices of every level 3 service to the transfer register's watched mailbox,UT-05
+LR-06,The exit plan's export of the member base has not been tested since the contract began,medium,Portability,open,Loyalty manager,2028-12-29,Run and time a full export to the retailer's platform; keep the keys with the retailer,UT-06

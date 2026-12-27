@@ -1,0 +1,7 @@
+id,attribute,refinement,scenario,importance,difficulty
+UT-01,Security,Residency,Purchase summaries of all members stay readable only inside the EEA under customer-managed keys,H,H
+UT-02,Security,Support access,"A support agent abroad answers a points question without seeing the member's name, address or e-mail",H,M
+UT-03,Functional suitability,Escalations,A complex ticket that needs the clear profile is answered within two working days by EU staff,M,L
+UT-04,Security,Breach notice,Every sub-processor notifies a breach to the provider within the contract's deadline,H,M
+UT-05,Security,Accountability: change notice,A provider change to a level 3 service reaches the data owner on the day it is announced,H,L
+UT-06,Portability,Exit,The full member base can be exported and loaded elsewhere within the time the exit plan states,M,M

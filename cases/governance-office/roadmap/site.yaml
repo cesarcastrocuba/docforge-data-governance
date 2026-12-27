@@ -1,0 +1,5 @@
+summary: "The first-year roadmap of minimum viable data governance, built from five decisions that hurt and not from a structure chart."
+section: "1.6, 1.5, 4.1"
+shows:
+  - "Work packages in three plateaus generated from a CSV file"
+  - "Pain points turned into decisions, owners and first measures"

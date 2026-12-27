@@ -1,0 +1,14 @@
+id,name,domain,baseline,target,resolution,category,solution,depends_on,work_package
+B-01,Retention rules of the original company (about 90 series),business,yes,no,eliminate,process,Replaced by the group schedule; each series mapped to a class,B-04,WP-1 Requirements and classes
+B-02,Retention rules of the acquired chain (about 60 series),business,yes,no,eliminate,process,Replaced by the group schedule; each series mapped to a class,B-04,WP-1 Requirements and classes
+B-03,Finance records list (about 30 series),business,yes,no,eliminate,process,Accounting classes in the schedule with the longest statutory period of the nine countries,B-04,WP-1 Requirements and classes
+B-04,One retention schedule of 64 classes for nine countries,business,no,yes,develop,process,Records manager with legal and the privacy officer; 214 cited requirements,,WP-1 Requirements and classes
+B-05,Erasure rule per class (delete; restrict; keep minimized),business,no,yes,develop,process,Privacy team looks up the class instead of debating each request,B-04,WP-1 Requirements and classes
+B-06,Retention class recorded for each critical data set,data,no,yes,develop,information,Catalog field set by the owner; publication blocked without it,B-04,WP-2 Mapping
+B-07,Retention labels for files in the collaboration suite,data,no,yes,develop,information,Default label per collection from its class; records moved to managed repositories,B-04,WP-2 Mapping
+B-08,Legal holds in a spreadsheet,application,yes,no,eliminate,,Moved to the hold register before any deletion,B-09,WP-3 Hold register
+B-09,Legal hold register queried by every disposal job,application,no,yes,develop,,Legal owns the entries; the platform owns the query,,WP-3 Hold register
+B-10,Disposal jobs for the lakehouse and the main databases,application,no,yes,develop,,Built by the platform team; each run checks holds and writes a report,B-06;B-09,WP-4 Disposal
+B-11,Default policies of the collaboration suite,technology,no,yes,develop,,Retention policies applied from the labels; recycle period kept,B-07;B-09,WP-4 Disposal
+B-12,Monthly deletion report and quarterly test across copies,data,no,yes,develop,information,One report by owner and rule; 50 sample accounts traced through every copy each quarter,B-10;B-11,WP-5 Evidence
+B-13,Interim rule (existing periods kept),business,yes,no,eliminate,process,Applies only to data sets that have no class yet,B-06,WP-2 Mapping

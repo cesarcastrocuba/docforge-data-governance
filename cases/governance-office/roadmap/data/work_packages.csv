@@ -1,0 +1,14 @@
+id,name,plateau,start,end,depends_on,owner
+D-01,Data governance forum chartered and meeting monthly,First 100 days,2027-Q2,2027-Q2,,Chief data officer
+D-02,Owners proposed for the 60 critical data sets by the default rule,First 100 days,2027-Q2,2027-Q2,D-01,Data stewards
+D-03,Contested owners decided or escalated,Six months,2027-Q2,2027-Q3,D-02,Data governance forum
+D-04,Definition of active loyalty member published as one figure,First 100 days,2027-Q2,2027-Q2,D-01,Commerce director
+D-05,Immediate reply to the authority stating the interim rule; retention schedule for order data sent by July,First 100 days,2027-Q2,2027-Q2,,Head of legal with records manager
+P-01,Data policy of three pages approved,Six months,2027-Q2,2027-Q2,D-01,Chief data officer
+P-02,Eight standards with numbered requirements,Six months,2027-Q2,2027-Q3,P-01,Standard owners
+P-03,Four-level classification replacing three schemes,Six months,2027-Q3,2027-Q3,P-01,Data office
+P-04,Glossary of 40 disputed terms,Six months,2027-Q2,2027-Q4,D-02,Data stewards
+P-05,Exception process with expiry dates,Six months,2027-Q3,2027-Q3,P-02,Data office
+Q-01,Quality threshold for product attributes and supplier interface fix,First year,2027-Q3,2028-Q1,D-02,Merchandising director
+C-01,Controls and automated evidence for the requirements,First year,2027-Q3,2028-Q1,P-02,Data platform team
+C-02,Scan of file shares and shared drives for personal data,First year,2027-Q4,2028-Q1,P-03,Data office with privacy office

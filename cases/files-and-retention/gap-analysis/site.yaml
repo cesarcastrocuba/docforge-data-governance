@@ -1,0 +1,5 @@
+summary: "The gap between three retention documents that no system applied and one schedule of 64 classes that every disposal job reads."
+section: "16.6, 16.2, 16.3"
+shows:
+  - "Gap matrices and consolidated gaps generated from a CSV file of building blocks"
+  - "Holds before deletion as a dependency in the gap list"

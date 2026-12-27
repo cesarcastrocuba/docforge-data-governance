@@ -1,0 +1,6 @@
+summary: "The customer master data after the cross-estate matching: seven sources, one golden record per person, survivorship approved by the owner, an enterprise identifier for privacy and a separate key for analytics."
+section: "8.2, 8.5, 8.6"
+shows:
+  - "Ownership and classification of customer entities generated from a CSV file"
+  - "An entity relationship diagram of golden records, cross-references and match decisions"
+  - "Survivorship per attribute and the counts of the matching"

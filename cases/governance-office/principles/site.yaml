@@ -1,0 +1,6 @@
+summary: "The six principles of the retailer's data policy, the eight standards that make them testable and the exception process, after the first revision."
+section: "1.4, 4.6, 4.5"
+shows:
+  - "Principles in the TOGAF format generated from a data file"
+  - "A policy hierarchy from one policy to 76 requirements"
+  - "An exception process with levels and expiry dates"
