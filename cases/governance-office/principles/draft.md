@@ -24,11 +24,11 @@ document_control:
     - version: "1.0.0"
       date: "2027-08-30"
       author: "Chief data officer"
-      changes: "Policy of three pages approved on 14 June; eight standards with 76 numbered requirements published"
+      changes: "Policy of three pages approved on 14 June; eight standards with 76 numbered requirements published; exception process live, low-risk exceptions decided by owners"
     - version: "1.1.0"
       date: "2027-11-15"
       author: "Chief data officer"
-      changes: "Protection standard: 18-month transition for existing systems; low-risk exceptions decided by owners"
+      changes: "Protection standard: 18-month transition for existing systems; exception levels made to depend on the class of data first"
 ---
 
 # Purpose and Scope {#sec-purpose}
@@ -75,9 +75,9 @@ items:
 
 : The eight standards [@gov-handbook-4-6] {#tbl-standards}
 
-Working groups wrote the standards in ten weeks. Every requirement has a number, a role that meets it and a role that checks it, for example: *CH-07. The data owner assigns a class to each data set before it is published. The catalog blocks publication without a class. Checked by: the data office, monthly* [@gov-handbook-4-2].
+Working groups wrote the standards in ten weeks. Every requirement has a number, a role that meets it and a role that checks it, for example: *DS-CLS-07. The data owner assigns a class to each data set before it is published. The catalog blocks publication without a class. Checked by: the data office, monthly* [@gov-handbook-4-2].
 
-The classification standard unified the three earlier schemes into four classes: Public, Internal, Confidential and Restricted [@gov-handbook-4-6]. The retention standard adopted the format of a retention schedule and keeps seven years as the default until the schedule exists [@gov-handbook-1-6].
+The classification standard unified the three earlier schemes into four classes: Public, Internal, Confidential and Restricted [@gov-handbook-4-6]. The retention standard adopted the format of a retention schedule and keeps the dated interim rule of the roadmap until the schedule exists: existing periods stay, and no new store keeps data indefinitely [@gov-handbook-1-6].
 
 **Automated controls.** 41 of the 76 requirements are to be checked by code within the first year, mostly in the lakehouse's publication workflow and in storage scans [@gov-handbook-4-6]. The rest need judgement, such as whether a purpose is legitimate, and stay with people.
 
@@ -85,12 +85,12 @@ The classification standard unified the three earlier schemes into four classes:
 
 *Changed in version 1.1.0.*
 
-Version 1.0.0 of the protection standard required enterprise-managed keys for all Restricted data from the first day. Forty-two legacy systems could not comply. The exceptions arrived in bulk, and the forum spent two meetings on them [@gov-handbook-4-6]. The standard now applies at once to new systems and gives existing systems 18 months, until 15 May 2029 [@gov-assumptions].
+Version 1.0.0 of the protection standard required customer-managed keys for all Restricted data from the first day. Forty-two legacy systems could not comply. The exceptions arrived in bulk, and the forum spent two meetings on them [@gov-handbook-4-6] [@gov-assumptions]. The standard now applies at once to new systems and gives existing systems 18 months, until 15 May 2029 [@gov-assumptions].
 
 | Level | When | Decided by | Within | Lasts at most |
 | :--- | :--- | :--- | :--- | :--- |
-| Low | Internal data, or a compensating control already in place | Data owner | Five working days | Twelve months |
-| Medium | Confidential data, or a requirement of the protection, access or retention standard | Data governance forum | Next meeting | Twelve months |
+| Low | Internal data, with a compensating control in place | Data owner | Five working days | Twelve months |
+| Medium | Confidential data, or Internal data without a compensating control | Data governance forum | Next meeting | Twelve months |
 | High | Restricted data without a compensating control, or a legal requirement | Forum, with the data protection officer's opinion; executive committee informed | Next meeting | Six months |
 
 : Exception levels [@gov-handbook-4-5] [@gov-assumptions] {#tbl-exceptions}

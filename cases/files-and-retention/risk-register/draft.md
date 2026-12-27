@@ -48,13 +48,14 @@ It covers the lakehouse, the main databases and the files of the file shares and
 
 # Risk Criteria {#sec-risk_criteria}
 
-Likelihood and impact are scored from 1 to 5. Impact 5 means a sanction by a court or an authority, or exposure of Restricted data. Impact 4 means a wrong figure in the books or a broken promise to customers. A score of 12 or more is reported to the forum each month; 20 or more goes to the executive committee [@ret-assumptions].
+Likelihood and impact are scored from 1 to 5. Impact 5 means a sanction by a court or an authority, or exposure of Restricted data. Impact 4 means a wrong figure in the books or a broken promise to customers. A score of 12 or more is reported to the forum each month; 20 or more goes to the executive committee. Any risk with impact 5 goes to the forum each month whatever its likelihood, because one occurrence is enough [@ret-assumptions].
 
 | Score | Treatment by | Review |
 | :--- | :--- | :--- |
 | 20 to 25 | Executive committee | Weekly |
 | 12 to 19 | Data governance forum | Monthly |
-| Below 12 | Owner | Quarterly |
+| Below 12, impact 5 | Data governance forum | Monthly |
+| Other below 12 | Owner | Quarterly |
 
 : Escalation by score [@ret-assumptions] {#tbl-criteria}
 

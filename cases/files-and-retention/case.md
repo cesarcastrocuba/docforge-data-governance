@@ -1,6 +1,6 @@
 ---
 title: Twelve million files and one retention schedule
-summary: A retailer that never deleted anything on purpose classifies twelve million files, writes one retention schedule for nine countries and makes its systems delete by it, with legal holds that work first and reports that prove it.
+summary: A retailer that had deleted data only rarely and ad hoc classifies twelve million files, writes one retention schedule for nine countries and makes its systems delete by it, with legal holds that work first and reports that prove it.
 source:
   title: Data Governance Handbook
   url: https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch16-retention-schedules-and-legal-hold.qmd
@@ -22,8 +22,8 @@ liability, after a data protection authority's question revealed order histories
 left nine years earlier *(handbook 15.6; date assumed)*.
 
 The data policy of June 2027 set four classes, Public, Internal, Confidential and Restricted, and a
-default retention of seven years until a schedule existed *(handbook 1.6, 4.6)*. This case follows the
-work that replaced the default with real rules, from November 2027 to April 2029 *(dates assumed)*.
+dated interim rule that kept existing periods and barred new indefinite stores until a schedule existed
+*(handbook 1.6, 4.6)*. This case follows the work that replaced the interim rule with real rules, from November 2027 to April 2029 *(dates assumed)*.
 
 ## 2. Business context and drivers
 
@@ -48,7 +48,7 @@ work that replaced the default with real rules, from November 2027 to April 2029
 
 ## 4. The problem
 
-*How can a retailer that has never deleted data on purpose start deleting it by rule, across nine
+*How can a retailer that has deleted data only rarely and ad hoc start deleting it by rule, across nine
 countries and every copy, without destroying what the law, a dispute or the business still needs?*
 
 ## 5. Objectives and success measures
@@ -139,7 +139,7 @@ from backup within hours *(handbook 16.6)*.
 ## Provenance
 
 The figures come from Sections 6.6, 15.6 and 16.6 of the *Data Governance Handbook*. The owners, the
-classes and the default retention were set in the first case on this site.
+classes and the interim retention rule were set in the first case on this site.
 
 ## Related cases in the library
 

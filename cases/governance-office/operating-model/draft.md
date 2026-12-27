@@ -33,7 +33,7 @@ document_control:
     - version: "1.1.0"
       date: "2027-11-08"
       author: "Chief data officer"
-      changes: "Second ownership rule for data from external parties; tie-breaking question; 30-day limit before escalation; results of the first eight months"
+      changes: "Second ownership rule for data from external parties; tie-breaking question; the executive committee decides at its next meeting; results of the first eight months"
 ---
 
 # Strategy and Value Proposition {#sec-context}
@@ -62,7 +62,7 @@ The assessment of March 2027 found no working governance [@gov-handbook-1-6]:
 
 - **Nobody owned anything.** Asked who owned customer data, most people said "IT". The system administrators said they only ran the systems.
 - **Experts existed, without a role.** In each department, one or two people knew what the data meant. They answered questions in their spare time and were not asked about changes.
-- **Decisions waited.** The definition of an active loyalty member had been discussed for two years. Two reports used two definitions.
+- **Decisions waited.** The definition of an active loyalty member had been discussed for a long time without a decision. Two reports used two definitions.
 
 # Target Operating Model {#sec-target}
 
@@ -116,7 +116,8 @@ items:
 | Definition inside one domain | Decides | Proposes | Informed | |
 | Definition used by two or more domains | Proposes | Proposes | Decides | Breaks a tie |
 | Quality threshold | Decides with main consumers | Measures | Informed | |
-| Access to Confidential or Restricted data | Decides | Checks the request | | |
+| Access to Confidential data | Proposes | Checks the request | Decides; the data office grants routine requests | |
+| Access to Restricted data | Proposes | Checks the request | Decides, with the data protection officer and the security chief | |
 | Low-risk exception to a standard | Decides within five working days | Records | Informed | |
 | Other exceptions | Proposes | Records | Decides | |
 | New enterprise standard | Consulted | Drafts | Decides | Informed |
@@ -145,9 +146,9 @@ Of the eight, the executive committee gave six to Finance and two to Commerce on
 
 ## Escalation {#sec-escalation}
 
-*Time limit added in version 1.1.0.*
+*Changed in version 1.1.0.*
 
-A dispute stays in the forum for at most 30 days. Then the chief data officer writes a paper of two pages: the data set, the claimants, the options and the forum's view. The executive committee decides at its next meeting [@gov-handbook-3-4]. Version 1.0.0 had no limit, and the eight shared data sets waited almost four months.
+A dispute stays in the forum for at most 30 days. Then the chief data officer writes a paper of two pages: the data set, the claimants, the options and the forum's view [@gov-handbook-3-4]. The forum could not agree on the eight shared data sets within 30 days, and the paper went up in August [@gov-handbook-3-6]. Version 1.0.0 did not say when the committee must decide, and it deferred the paper twice for other business [@gov-assumptions]. The committee now decides at its next meeting.
 
 # Changes and Transition {#sec-changes}
 
@@ -165,7 +166,7 @@ A dispute stays in the forum for at most 30 days. Then the chief data officer wr
 
 # Governance {#sec-governance}
 
-The chief data officer owns this model. The decision register is public inside the company and records the reason for each decision; auditors already used it to answer questions about two ownership decisions [@gov-handbook-3-6].
+The chief data officer owns this model. The decision register is public inside the company and records the reason for each decision; auditors already used it to answer questions about two ownership decisions [@gov-handbook-3-6] [@gov-assumptions].
 
 **Measures.** Owned data sets, decisions taken per meeting, days from dispute to decision, and data sets with an active steward. A data set without an active steward after 60 days is reported to the owner's manager [@gov-handbook-3-6]. In November 2027, 55 of the 60 had one [@gov-assumptions].
 

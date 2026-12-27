@@ -69,7 +69,7 @@ Kicker: Results against the roadmap
 | Requirements with automated evidence | 0 | 41 of 76 | More than half |
 | Earlier audit findings open | 3 | 0 | 0 |
 
-Source: [@gov-handbook-1-6] [@gov-handbook-4-6]
+Source: [@gov-handbook-4-6]
 
 Note:
 An active member has a transaction in the last 12 months; the commerce director approved the definition. Evidence for the 41 requirements now takes one day to assemble instead of three weeks. The five data sets without an active steward are all in Supply Chain.
@@ -78,20 +78,20 @@ An active member has a transaction in the last 12 months; the commerce director 
 
 <!-- layout: comparison -->
 Kicker: Results for the business
-# Returns caused by wrong product data fell by a fifth
+# Five open decisions now have owners
 
 | Decision | Owner | Result |
 | :--- | :--- | :--- |
 | Definition of active member | Commerce director | One published figure |
-| Retention of order data | Head of legal | Schedule sent to the authority |
-| Quality threshold for product attributes | Merchandising director | Returns from wrong dimensions down a fifth |
+| Retention of order data | Head of legal | Schedule for order data sent to the authority |
+| Quality threshold for product attributes | Merchandising director | Threshold set; returns measured against it |
 | Handling rule for files | Data owners | File shares scanned |
 | Documents for assistants | Data owners with AI governance | Standard "Data for AI" in force |
 
 Source: [@gov-handbook-1-6]
 
 Note:
-The returns figure came after the threshold and a fix at the supplier interface. The scan of the file shares is its own project this year; the first figures are in the next slide deck.
+The file scan ended in February: about 8 percent of 12 million files held personal data, and 41,000 such files sat in 120 folders open to all employees. Those folders are locked; the retention programme deals with the rest.
 
 ---
 
@@ -116,7 +116,7 @@ Kicker: Lesson one
 - Twenty minutes
 
 ## What changed
-- 30 days in the forum, then you
+- 30 days in the forum, then your next meeting
 - Tie-breaker in the model
 - External parties rule added
 
@@ -132,7 +132,7 @@ Kicker: Lesson two
 # A standard that 42 systems could not meet
 
 ## What happened
-- Enterprise-managed keys for Restricted data
+- Customer-managed keys for Restricted data
 - From the first day
 - 42 legacy systems could not comply
 
@@ -157,11 +157,11 @@ Until May 2029, some Restricted data sits on keys that the cloud provider manage
 Kicker: Second year
 # Three decisions for you today
 
-- Replace the seven-year default with a retention schedule by year end
+- Approve the retention schedule in June and retire the interim rule
 - Fund stewards in Supply Chain: two days a week each
 - Keep the forum only when decisions are pending
 
 Source: [@gov-assumptions]
 
 Note:
-The seven-year default kept data that should have gone; it was the price of starting quickly. The schedule needs the records manager and legal for about six months. Supply Chain has three stewards with less than a day a week.
+The interim rule kept existing periods, some indefinite; it was the price of starting quickly. The draft schedule of 64 classes went to the owners on 7 April and comes to the forum for approval on 30 June. Supply Chain has three stewards with less than a day a week.

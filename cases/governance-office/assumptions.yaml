@@ -25,17 +25,17 @@ assumptions:
     why: "The handbook names the roles and the bodies, not their size or time."
     status: proposed
   - id: bodies-and-rights
-    value: "the members and cadence of each body; the decision rights matrix; the 30-day limit added in version 1.1.0 and the four months the eight shared data sets waited; the forum discussing them since July; auditors using the register for two decisions; 55 active stewards counted in November 2027; the open points and their owners"
+    value: "the members and cadence of each body; the decision rights matrix; the committee deferring the paper on the eight shared data sets twice, and the rule added in version 1.1.0 that it decides at its next meeting; the four months the eight waited; administrators answering that 'IT' owned the data; the forum discussing them since July; auditors using the register for two decisions; 55 active stewards counted in November 2027; the open points and their owners"
     used_in: [operating-model, deck]
     why: "The handbook gives the default rule, the second rule, the tie-breaking question and the escalation, not the matrix or the dates."
     status: proposed
   - id: exceptions
-    value: "the three exception levels, who decides each and their maximum duration; the example requirement CH-07; the two forum meetings lost to protection exceptions; warning mode of one month"
+    value: "the three exception levels, who decides each and their maximum duration; the example requirement DS-CLS-07; the two forum meetings lost to protection exceptions; warning mode of one month"
     used_in: [principles, deck]
     why: "The handbook describes risk-based exception levels and the flood of exceptions, not this table."
     status: proposed
   - id: second-year-decisions
-    value: "the three decisions asked of the executive committee in April 2028 and the six months the retention schedule is expected to take"
+    value: "the three decisions asked of the executive committee in April 2028; the draft schedule sent to the owners on 7 April and due for approval on 30 June, as in the retention case"
     used_in: [deck]
     why: "The handbook gives the lessons, not the follow-up decisions."
     status: proposed

@@ -37,7 +37,7 @@ document_control:
 
 # Context and Scope {#sec-context_and_scope}
 
-We have never deleted data on purpose [@ret-handbook-15-6]. This plan changes that for the lakehouse, the main databases and about 12 million files, under the retention schedule approved on 30 June 2028 [@ret-assumptions]. It is a migration in an unusual direction: most workloads do not move anywhere. They end.
+Until now we deleted data rarely, and only ad hoc [@ret-handbook-15-6]. This plan changes that for the lakehouse, the main databases and about 12 million files, under the retention schedule approved on 30 June 2028 [@ret-assumptions]. It is a migration in an unusual direction: most workloads do not move anywhere. They end.
 
 Legal set one condition, and we keep it: no deletion without an approved schedule and a working legal hold process [@ret-handbook-15-6]. Both exist since June.
 
@@ -51,7 +51,7 @@ The goal comes from the forum: within two years of the start of the programme, a
 | :--- | :--- | :--- |
 | Files | About 12 million in 3,400 collections, 0.3 PB | Every collection has an owner and a class since the scan of the winter [@ret-handbook-6-6] |
 | Files untouched for seven years | About 4.3 million | Nobody has looked at them [@ret-handbook-15-6] |
-| Lakehouse raw zone | Every load kept since the platform started | No expiry [@ret-handbook-15-6] |
+| Lakehouse raw zone | Every load kept, including raw history copied from the Hadoop cluster since 2016 | No expiry [@ret-handbook-15-6] [@ret-assumptions] |
 | Order data | Since 2005, including customers who left nine years ago | No rule applied [@ret-handbook-15-6] |
 
 : The baseline in June 2028 {#tbl-baseline}
@@ -60,11 +60,11 @@ The goal comes from the forum: within two years of the start of the programme, a
 
 Three defaults do most of the work [@ret-handbook-15-6]:
 
-1. Every data set without a class keeps the default of seven years until its owner chooses a class.
+1. Every data set without a class keeps its existing period under the interim rule until its owner chooses a class, and no new store keeps data indefinitely.
 2. Raw data in the lakehouse expires after 13 months, enough for a year-on-year comparison, unless an owner approves longer.
 3. Files not modified for seven years are reviewed by their owners and deleted unless kept.
 
-**Defaults change behaviour more than appeals do.** An owner who does nothing gets the default, and every exception is a decision with a name on it [@ret-handbook-15-4].
+**Defaults change behaviour more than appeals do.** An owner who does nothing gets the default, and every exception is a decision with a name on it [@ret-handbook-15-6].
 
 # Strategy by Workload {#sec-strategy_by_workload}
 
@@ -86,7 +86,7 @@ The workloads are the categories of data we decide about. Retire means delete, r
 
 : Waves {#tbl-waves}
 
-*Changed in version 1.1.0.* Wave 2 began on 10 July with a four-week notice. It was the week before the summer holidays, and most owners did not reply. Deletion by default would have applied to their files. We paused on 24 July and restart today with eight weeks' notice and reminders through managers [@ret-handbook-15-6] [@ret-assumptions].
+*Changed in version 1.1.0.* In version 1.0.0 the files came first, with a four-week notice from 10 July. It was the week before the summer holidays, and most owners did not reply. Deletion by default would have applied to their files. We paused on 24 July. The files now form wave 2 and restart today with eight weeks' notice and reminders through managers [@ret-handbook-15-6] [@ret-assumptions].
 
 # Dependencies {#sec-dependencies}
 
@@ -121,7 +121,7 @@ flows:
 
 # Rollback {#sec-rollback}
 
-Deletion is trusted when it is consistent, reported and reversible for a short time [@ret-handbook-15-6]. Files deleted in the collaboration suite stay in its recycle period for 30 days, and owners can ask for them back. Lakehouse tables keep their snapshots for seven days after a run. After those periods there is no rollback, apart from backups, which expire by their own retention of 35 days [@ret-assumptions].
+Deletion is trusted when it is consistent, reported and reversible for a short time [@ret-handbook-15-6]. Files deleted in the collaboration suite stay in its recycle period for 30 days, and owners can ask for them back. Lakehouse tables keep their snapshots for 35 days after a run. After those periods there is no rollback, apart from backups, which expire by their own retention of 35 days [@ret-assumptions].
 
 # Validation and Acceptance {#sec-validation_and_acceptance}
 

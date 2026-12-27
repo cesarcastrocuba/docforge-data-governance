@@ -78,7 +78,7 @@ Kicker: The files we never looked at
 Source: [@ret-handbook-15-6]
 
 Note:
-The raw zone of the lakehouse also shrank by more than half once the 13-month expiry applied. The deletions add about 50,000 euros a year to the storage saving, a small part of it; tiering gives most.
+The raw zone of the lakehouse also lost the Hadoop raw history older than 13 months once the expiry applied. Deletion and duplicate removal, mostly test copies, add about 50,000 euros a year to the storage saving; tiering gives most.
 
 ---
 
@@ -136,7 +136,7 @@ Kicker: Decisions
 # Two decisions for the forum today
 
 - Require every extract and test copy to be registered with a class by 29 June
-- Split the three unmapped data sets by purpose by the end of the quarter
+- Split the three unmapped data sets by purpose by 29 June; March slipped
 
 Source: [@ret-assumptions]
 

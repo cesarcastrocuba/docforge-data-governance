@@ -22,9 +22,8 @@ policy from 2019 that nobody could find *(handbook 1.6)*.
 
 Three events in the first quarter of 2027 raised the question *(handbook 1.6; dates assumed)*. The
 board saw two figures for active loyalty members. A data protection authority asked how long order
-histories were kept, and nobody could answer within the deadline. And the AI governance board asked
-whether the store assistant could search the whole procedures library, when nobody knew what else lay
-in the same shared drives. On 22 February 2027 the chief operating officer asked for a plan within
+histories were kept, and nobody could answer within the deadline. And the store assistant was about
+to search the whole procedures library, when nobody knew what else lay in the same shared drives. On 22 February 2027 the chief operating officer asked for a plan within
 six weeks *(assumed)*.
 
 ## 2. Business context and drivers
@@ -118,8 +117,9 @@ The dates, the names of meetings, the steward time and several counts are illust
 
 ## Trade-offs accepted
 
-- A default retention of seven years applied to every data set until a schedule existed. It kept data
-  that should have gone, and it was easy to apply *(handbook 1.6)*.
+- Until a schedule existed, a dated interim rule kept the existing periods, some of them indefinite, and
+  barred new indefinite stores. Old data stayed longer than it should, and no blanket period had to be
+  defended *(handbook 1.6)*.
 - The forum decides one question per meeting. Fewer topics are discussed, and more are closed
   *(handbook 1.6)*.
 - The protection standard gave existing systems 18 months to comply. Restricted data sat on
@@ -135,7 +135,7 @@ Finance and two to Commerce in 20 minutes, with one question: who answers to an 
 this data? *(handbook 3.6)*
 
 The policy set came out at one policy of three pages and eight standards with 76 requirements
-*(handbook 4.6)*. The protection standard demanded enterprise-managed keys for all restricted data
+*(handbook 4.6)*. The protection standard demanded customer-managed keys for all restricted data
 from the first day, and 42 legacy systems could not comply. The exceptions flooded the forum, and
 the standard was revised with a transition period *(handbook 4.6)*. By the end of the first year, 41
 of the 76 requirements had automated controls, and the next audit closed all three earlier findings

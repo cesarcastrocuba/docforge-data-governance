@@ -11,4 +11,4 @@ B-09,Legal hold register queried by every disposal job,application,no,yes,develo
 B-10,Disposal jobs for the lakehouse and the main databases,application,no,yes,develop,,Built by the platform team; each run checks holds and writes a report,B-06;B-09,WP-4 Disposal
 B-11,Default policies of the collaboration suite,technology,no,yes,develop,,Retention policies applied from the labels; recycle period kept,B-07;B-09,WP-4 Disposal
 B-12,Monthly deletion report and quarterly test across copies,data,no,yes,develop,information,One report by owner and rule; 50 sample accounts traced through every copy each quarter,B-10;B-11,WP-5 Evidence
-B-13,Default retention of seven years,business,yes,no,eliminate,process,Applies only to data sets that have no class yet,B-06,WP-2 Mapping
+B-13,Interim rule (existing periods kept),business,yes,no,eliminate,process,Applies only to data sets that have no class yet,B-06,WP-2 Mapping

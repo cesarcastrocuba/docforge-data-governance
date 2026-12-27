@@ -6,7 +6,7 @@ baseline: "A data policy from 2019 that nobody can find, no named owners, 46 pag
 target: "Sixty critical data sets with owners, one policy and eight standards, and five decisions taken that people can see"
 horizon: "2027-Q2 to 2028-Q1"
 language: "en"
-date: "2027-04-05"
+date: "2027-04-12"
 diagram_style: classic
 data:
   work_packages: "data/work_packages.csv"
@@ -26,10 +26,14 @@ document_control:
       date: "2027-03-26"
       author: "Chief data officer"
       changes: "Assessment of 34 interviews; eleven pain points with rough costs"
-    - version: "1.0.0"
+    - version: "0.10.0"
       date: "2027-04-05"
       author: "Chief data officer"
-      changes: "Five decisions first; glossary cut from 120 to 40 terms; default retention of seven years added; approved on 12 April"
+      changes: "Five decisions first; glossary cut from 120 to 40 terms; interim retention rule added; sent to the executive committee"
+    - version: "1.0.0"
+      date: "2027-04-12"
+      author: "Chief data officer"
+      changes: "Approved by the executive committee without changes"
 ---
 
 # Context and Drivers {#sec-context_and_drivers}
@@ -38,7 +42,7 @@ On 22 February 2027 the chief operating officer asked for a plan within six week
 
 - **Two figures for one thing.** The board saw two different numbers for active loyalty members, from two reports that both looked official.
 - **A deadline we missed.** A data protection authority asked how long we keep order histories. Nobody could answer within its deadline.
-- **A request we cannot decide.** The AI governance board asked whether the store assistant may search the whole procedures library. Nobody knows what else lies in the same shared drives, and no rule says who decides.
+- **A request we cannot decide.** The store assistant is about to search the whole procedures library. Nobody knows what else lies in the same shared drives, and no rule says who decides.
 
 Each event is a decision that nobody had the right to take. This roadmap therefore starts from decisions and only then names roles. It is written for the executive committee, which approves the money and the first rules, and for the four domain owners, who will carry most of the work.
 
@@ -81,19 +85,19 @@ The target at the end of the first year is minimum viable governance, and nothin
 - one data policy of at most three pages, with standards for the detail;
 - one classification scheme of four levels;
 - a glossary of the 40 most disputed terms;
-- a default retention of seven years until a schedule exists;
+- a dated interim retention rule until a schedule exists: existing periods are kept and no new store may keep data indefinitely;
 - one data governance forum of the four domain owners, the chief data officer, the data protection officer and the chief information security officer.
 
 ```diagram
 type: pyramid
 id: fig-mvg
 title: "Minimum viable governance, from the forum down"
-alt: "Four levels from top to base. The data governance forum decides. Sixty critical data sets get owners. A short policy and a four-level classification set the rules. A glossary of 40 terms and a default retention of seven years cover the basics."
+alt: "Four levels from top to base. The data governance forum decides. Sixty critical data sets get owners. A short policy and a four-level classification set the rules. A glossary of 40 terms and an interim retention rule cover the basics."
 items:
   - {label: "One forum", text: "Four domain owners, CDO, privacy, security"}
   - {label: "60 owners", text: "One per critical data set"}
   - {label: "Policy and classes", text: "Three pages; four levels"}
-  - {label: "Basics", text: "40 terms; seven years until a schedule"}
+  - {label: "Basics", text: "40 terms; interim retention rule"}
 ```
 
 # Gap Analysis {#sec-gap_analysis}
@@ -136,7 +140,7 @@ The forum meets monthly for six months and afterwards only when decisions are pe
 | Data sets shared by two domains stay unowned | Contested list does not shrink in a month | Escalation to the executive committee with a two-page paper |
 | Standards demand what legacy systems cannot do | Exceptions requested in bulk | Scope and transition periods written into each standard |
 | Domain owners delegate the role to IT | Steward is the system administrator | Owner must be able to change the process that creates the data |
-| Default retention keeps too much | Seven years applied to data with a shorter need | Replaced by the retention schedule in the second year |
+| The interim rule keeps too much | Existing periods, some indefinite, stay until the schedule | Replaced by the retention schedule in the second year |
 
 : Dependencies and risks {#tbl-risks}
 

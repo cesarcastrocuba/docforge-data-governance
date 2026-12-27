@@ -38,7 +38,7 @@ document_control:
 
 On 3 January 2028 the data governance forum asked the records manager, legal and the data protection officer for one retention schedule. It must cover nine countries and be usable by systems within a year [@ret-handbook-16-6] [@ret-assumptions]. This analysis compares what we had on that day with what the schedule approved today requires, block by block, and gives each gap to a work package.
 
-We had three retention documents. One came from the original company, one from the acquired chain, and the third was a records list from finance. None covered digital data well, and no system applied any of them [@ret-handbook-16-6]. Until now, every data set without a rule has kept the default of seven years from the data policy [@ret-handbook-1-6].
+We had three retention documents. One came from the original company, one from the acquired chain, and the third was a records list from finance. None covered digital data well, and no system applied any of them [@ret-handbook-16-6]. Until now, every data set without a rule has kept its existing period under the interim rule of the data policy, and some of those periods are indefinite [@ret-handbook-1-6] [@ret-handbook-15-6].
 
 <!-- standards -->
 
@@ -73,7 +73,7 @@ The schedule has 64 classes. Each class has a period, a trigger, the countries a
 Three rules decided most of the design:
 
 - **The longest period wins, and fields go.** Where countries differ, the class takes the longest period. Fields that this period does not need are removed from what is kept [@ret-handbook-16-6].
-- **Two years for orders of closed accounts.** It covers warranty claims and most disputes. A longer period was asked for "in case", and refused [@ret-handbook-16-6].
+- **Two years for orders of closed accounts.** It covers warranty claims and most disputes. A longer period was asked for "in case", and refused [@ret-handbook-16-6] [@ret-assumptions].
 - **Holds before deletion.** No job deletes anything until legal's active holds are in the register and the job asks it [@ret-handbook-16-3].
 
 The first draft had 71 classes. The forum asked the platform team to map ten data sets with it, and the team disagreed with the stewards on four of them. Seven classes were merged. **Fewer classes delete more data than precise ones that nobody can map** [@ret-handbook-16-6].

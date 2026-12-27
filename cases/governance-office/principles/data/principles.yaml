@@ -5,7 +5,7 @@
   name: "One accountable owner"
   domain: "data"
   statement: "Every critical data set has exactly one named owner from the business, who can change the process that creates the data."
-  rationale: "In March 2027 nobody owned any data set, and the definition of an active loyalty member had been disputed for two years. A threshold without an owner is not enforced."
+  rationale: "In March 2027 nobody owned any data set, and the definition of an active loyalty member had been disputed for a long time. A threshold without an owner is not enforced."
   implications: "No data set is published on the platform without an owner in the catalog. Shared data sets are resolved by the tie-breaking rule of the operating model, never by joint ownership. Owners spend about four hours a month on the role."
   status: "Approved"
 
@@ -22,7 +22,7 @@
   domain: "data"
   statement: "We collect data only for a stated purpose and delete or anonymize it when the purpose ends."
   rationale: "We could not tell a data protection authority how long we keep order histories. Every record that does not exist cannot be breached, requested or migrated, and it costs nothing to store."
-  implications: "Every data set has a purpose and a retention period. Until the retention schedule exists, seven years applies by default. A new purpose for existing data is reviewed before use. Some analyses of old data become impossible."
+  implications: "Every data set has a purpose and a retention period. Until the retention schedule exists, the interim rule keeps existing periods and bars new indefinite stores. A new purpose for existing data is reviewed before use. Some analyses of old data become impossible."
   status: "Approved"
 
 - id: "DP-04"
