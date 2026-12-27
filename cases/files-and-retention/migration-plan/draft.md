@@ -32,7 +32,7 @@ document_control:
     - version: "1.1.0"
       date: "2028-09-04"
       author: "Chief data officer"
-      changes: "Wave 2 paused in July and restarted: eight weeks' notice, reminders through managers, 30-day recycle period made part of the process"
+      changes: "Wave 2 paused in July and restarted: eight weeks' notice, reminders through managers, 30-day recycle period of the suite confirmed for deleted files"
 ---
 
 # Context and Scope {#sec-context_and_scope}
@@ -103,7 +103,7 @@ type: swimlane
 orientation: landscape
 id: fig-run
 title: "One disposal run"
-alt: "Swimlane with three lanes. The disposal job selects records past their period. It asks the hold register, which returns held records. The job skips held records, deletes or moves the rest and writes a report. The owner signs the report, or asks for a restore within the 30-day recycle period."
+alt: "Swimlane with three lanes. The disposal job selects records past their period. It asks the hold register, which returns held records. The job skips held records, deletes or moves the rest and writes a report. The owner reviews the report, or asks for a restore within the 30-day recycle period."
 lanes:
   - {id: job, label: Disposal job}
   - {id: legal, label: Hold register}
@@ -112,7 +112,7 @@ steps:
   - {id: select, lane: job, kind: task, label: "Select records past period", at: 0}
   - {id: holds, lane: legal, kind: task, label: "Return held records", at: 1}
   - {id: act, lane: job, kind: task, label: "Skip held; delete; report", at: 2}
-  - {id: sign, lane: owner, kind: task, label: "Sign, or ask a restore in 30 days", at: 3}
+  - {id: sign, lane: owner, kind: task, label: "Review, or ask a restore in 30 days", at: 3}
 flows:
   - {from: select, to: holds}
   - {from: holds, to: act}

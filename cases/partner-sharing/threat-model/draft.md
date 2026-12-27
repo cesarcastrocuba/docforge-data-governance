@@ -71,12 +71,13 @@ relations:
 
 # Trust Boundaries {#sec-trust_boundaries}
 
-The clean room runs in our platform. The supplier crosses the boundary twice: it brings in its calendar and takes out checked results. Nothing else crosses [@shr-handbook-11-3].
+The clean room runs in our platform. The supplier crosses the boundary twice: it brings in its calendar and takes out checked results. The report job sends it fixed monthly tables. Nothing else crosses [@shr-handbook-11-3].
 
 | Crossing | What crosses | Control |
 | :--- | :--- | :--- |
 | Supplier into the room | Promotion calendar; a request to run an approved template | Named accounts; no query console |
 | Room to the supplier | Counts and rates per group | Minimum group of 50; suppression; log |
+| Report job to the supplier | Monthly tables by region and segment | Fixed tables; minimum group of 50 |
 | Hub to the lakehouse | Analytics key, never the enterprise identifier | Only the hub links the two |
 
 : Boundary crossings {#tbl-crossings}
@@ -95,7 +96,7 @@ In month two the supplier asked for a new template comparing two small regions. 
 
 - **A floor for every output.** A minimum group of 50 customers in every cell of every output, reports included [@shr-handbook-11-6].
 - **No free queries.** Only templates, fixed by the privacy office, so that two outputs cannot be cut to differ by one small group (T-02) [@shr-handbook-11-5].
-- **One key.** The only customer key in the room is a clean-room key derived from the analytics key and rotated each programme year, which stops long-term linkage across outputs without touching the lakehouse [@shr-assumptions].
+- **One key.** Baskets arrive under the analytics key, which the room replaces at once by a clean-room key derived from it and rotated each programme year, which stops long-term linkage across outputs without touching the lakehouse [@shr-assumptions].
 - **Sensitive products out.** Products on the sensitive categories list never enter a template, so that a pattern cannot reveal health or religion (T-08) [@shr-assumptions].
 - **Contract.** It bans re-identification attempts and onward sharing and gives audit rights [@shr-handbook-11-6].
 
@@ -103,7 +104,7 @@ In month two the supplier asked for a new template comparing two small regions. 
 
 | Threat | What remains | Who bears it |
 | :--- | :--- | :--- |
-| T-02 | A patient analyst could combine outputs of different months to narrow a group. Logs make it visible, not impossible | Data protection officer |
+| T-02 | A patient analyst could combine outputs of different months to narrow a group. Logs make it visible, not impossible | Commerce director, advised by the data protection officer |
 | T-07 | We cannot see what the supplier combines on its side; only the contract and the audit reach there | Commerce director |
 
 : Accepted residual risks, reviewed each programme year {#tbl-residual}

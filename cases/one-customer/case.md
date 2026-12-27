@@ -23,7 +23,7 @@ ran their own loyalty programmes.
 In August 2027 the business asked for one loyalty programme within a year, and the privacy officer
 asked for access and erasure requests to reach both estates from the first day of any change
 *(handbook 8.6; date assumed)*. The data strategy had placed customer master data in its second year; the
-loyalty deadline brought the privacy part forward *(handbook 2.6; assumed)*. The data governance forum and the data owners set up in the first case
+loyalty deadline brought the privacy part forward *(handbook 2.5; assumed)*. The data governance forum and the data owners set up in the first case
 on this site take the decisions.
 
 ## 2. Business context and drivers
@@ -54,7 +54,7 @@ first and loyalty second, and keep the resulting profile from becoming a new ris
 
 | Objective | Measure | Target |
 | --- | --- | --- |
-| One identity for privacy | Access and erasure requests reaching both estates | From month two *(handbook 8.6)* |
+| One identity for privacy | Access and erasure requests reaching both estates | Ten weeks after the decision *(handbook 8.6: month two; dates assumed)* |
 | One programme | Customers of both chains seeing one balance | Within a year *(handbook 8.6)* |
 | Correct matches | False matches found in the steward review | Measured and split *(handbook 8.6)* |
 | Faster requests | Median days for an access request | Below 19 *(handbook 10.6)* |
@@ -125,7 +125,7 @@ lists them.
 About 310,000 of the 1.4 million acquired accounts matched existing customers, which gave about 5.6
 million distinct customers with one enterprise identifier each *(handbook 8.6)*. Stewards reviewed 18,000
 uncertain pairs in three months and found 1.4 percent false matches *(handbook 8.6)*. The identifier went
-live for privacy requests in month two, and within a year the loyalty programmes merged; the median access
+live for privacy requests on 29 November 2027, ten weeks after the decision, and within a year the loyalty programmes merged; the median access
 request fell from 19 to 12 days *(handbook 8.6)*.
 
 The first run merged 2,300 unrelated customers who shared the acquired chain's placeholder birth date of

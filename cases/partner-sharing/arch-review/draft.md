@@ -35,7 +35,7 @@ document_control:
 
 # Executive Summary {#sec-executive_summary}
 
-Our loyalty programme has about 4.6 million members. It runs on a provider's platform in a European region, and it is one of sixteen data sets at sovereignty level 3: European residency, support from EU staff only and customer-managed keys [@shr-handbook-13-6]. The provider announced a new operating model with three months' notice. Analytics would move to a region on another continent, and second-level support to a centre outside the European Economic Area. It offered standard contractual clauses and a short summary of its own assessment [@shr-handbook-13-6].
+Our loyalty programme has about 4.6 million members. It runs on a provider's platform in a European region, and it is one of nineteen data sets at sovereignty level 3: European residency, support from EU staff only and customer-managed keys [@shr-handbook-13-6]. The provider announced a new operating model with three months' notice. Analytics would move to a region on another continent, and second-level support to a centre outside the European Economic Area. It offered standard contractual clauses and a short summary of its own assessment [@shr-handbook-13-6].
 
 **Verdict: the change is not accepted as announced.** Analytics stays in the European region. Support from abroad is accepted only through a pseudonymized view. Six findings: one critical, three high, two medium. On the draft results, the provider agreed to the first two conditions on 20 October 2028, at a modest surcharge for the rest of the contract [@shr-handbook-13-6] [@shr-assumptions]. The four findings that need work stay open until their actions are done.
 

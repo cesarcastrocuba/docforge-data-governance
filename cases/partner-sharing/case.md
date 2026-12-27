@@ -30,7 +30,7 @@ second-level support outside the European Economic Area *(handbook 13.6; date as
   agree within a month *(handbook 11.6)*.
 - **A notice that almost went unseen.** The provider gave three months' notice, through a newsletter
   rather than the contract's notice process *(handbook 13.6)*.
-- **Sovereignty.** The loyalty data is one of sixteen data sets at sovereignty level 3: European
+- **Sovereignty.** The loyalty data is one of nineteen data sets at sovereignty level 3: European
   residency, support from EU staff only and customer-managed keys *(handbook 13.6)*.
 
 ## 3. Current state

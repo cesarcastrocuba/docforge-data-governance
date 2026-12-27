@@ -6,8 +6,8 @@ status: "accepted"
 date: "2028-03-06"
 decision_makers:
   - "Commerce director (owner of loyalty and customer data)"
-  - "Data protection officer"
 consulted:
+  - "Data protection officer"
   - "Commercial director"
   - "Privacy office"
   - "Data platform team"
@@ -59,14 +59,14 @@ Chosen option: **"Aggregated monthly reports"** for standard questions, together
 
 : The options and their evidence [@shr-handbook-11-6] {#tbl-options}
 
-**How the clean room works.** The supplier loads its promotion calendar. We load baskets under the pseudonymous analytics key, never the enterprise identifier. Three templates are approved: promotion uplift, cross-purchase within the supplier's own categories, and regional response. Every output is checked for a minimum group of 50 customers, and smaller results are suppressed [@shr-handbook-11-6]. A new template needs the privacy office's review before its first run [@shr-assumptions].
+**How the clean room works.** The supplier loads its promotion calendar. We load baskets under the pseudonymous analytics key, never the enterprise identifier. Three templates are approved: promotion uplift, cross-purchase within the supplier's own categories, and regional response. Every output is checked for a minimum group of 50 customers, and smaller results are suppressed [@shr-handbook-11-6]. A new template should be reviewed by the privacy office before its first run [@shr-assumptions].
 
 ## Consequences {#sec-consequences}
 
 - Good, because no record-level customer data leaves the retailer.
 - Good, because the supplier gets the analyses it asked for in a form we control.
 - Bad, because the programme goes live in about seven weeks instead of four.
-- Bad, because some local questions cannot be answered: regions below the minimum group are merged with their neighbours.
+- Bad, because some local questions cannot be answered: results for groups below the minimum are suppressed.
 - Neutral, because the contract bans re-identification attempts and onward sharing and gives us audit rights; the clean room makes the ban checkable, not unnecessary [@shr-handbook-11-6].
 
 ## Confirmation {#sec-confirmation}

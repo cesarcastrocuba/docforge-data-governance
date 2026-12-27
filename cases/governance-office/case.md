@@ -43,7 +43,7 @@ six weeks *(assumed)*.
 | --- | --- |
 | Maturity | Level 1 to 2 on the DCAM components *(handbook 1.6)* |
 | Ownership | No named owner for any data set; owners were assumed to be "IT" *(handbook 1.6; second part assumed)* |
-| Rules | 214 statements in five documents, 37 duplicates and 12 conflicts *(handbook 4.6)* |
+| Rules | 208 statements in five documents, 37 duplicates and 12 conflicts *(handbook 4.6)* |
 | Classification | Three schemes: three levels in security, two in privacy, a list of record types in records management *(handbook 4.6)* |
 | Data office | A chief data officer appointed on 1 February 2027 and two analysts *(handbook 1.6; date assumed)* |
 
@@ -76,7 +76,7 @@ platform itself, and the AI governance bodies, which keep their own model.
 | Chief operating officer | One plan, results within a year | Sponsor; asked for the plan |
 | Executive committee | Decisions that stick | Approves the policy; breaks ties |
 | Chief data officer | A model people use | Authors the documents; chairs the forum |
-| Domain owners (Commerce, Merchandising, Supply Chain, Finance) | Control over their data and their time | Decide definitions, thresholds and access |
+| Domain owners (Commerce, Merchandising, Supply Chain, Finance) | Control over their data and their time | Decide definitions and thresholds; propose access within rules the forum sets |
 | Data protection officer and chief information security officer | Rules they can enforce | Members of the forum |
 | Records manager | One retention format | Owns the retention standard |
 | Internal audit | Evidence | Tests the requirements |
@@ -122,8 +122,9 @@ The dates, the names of meetings, the steward time and several counts are illust
   defended *(handbook 1.6)*.
 - The forum decides one question per meeting. Fewer topics are discussed, and more are closed
   *(handbook 1.6)*.
-- The protection standard gave existing systems 18 months to comply. Restricted data sat on
-  provider-managed keys for that time *(handbook 4.6)*.
+- The protection standard gave existing systems up to 18 months to comply, so some Restricted data could
+  stay on provider-managed keys until they moved *(handbook 4.6)*; the encryption standard of January 2028
+  set the order *(recovery case)*.
 
 ## What happened
 

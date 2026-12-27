@@ -10,7 +10,7 @@ assumptions:
     why: "The case sites of the library share one fictitious enterprise."
     status: proposed
   - id: calendar
-    value: "events in the first quarter of 2027; chief data officer appointed 1 February 2027; plan asked for on 22 February; roadmap 0.9.0 on 26 March and 1.0.0 on 5 April, approved by the executive committee on 12 April 2027; forum from 6 May 2027, default rule approved on 3 June, five contested owners decided on 1 July; operating model 1.0.0 on 7 June and 1.1.0 on 8 November 2027; data policy approved on 14 June 2027; standards published on 30 August 2027; protection standard revised on 15 November 2027 with a transition until 15 May 2029; executive committee decision on the last eight owners on 25 October 2027; first-year report on 17 April 2028"
+    value: "events in the first quarter of 2027; chief data officer appointed 1 February 2027; plan asked for on 22 February; roadmap 0.9.0 on 26 March, 0.10.0 on 5 April and 1.0.0 approved by the executive committee on 12 April 2027; forum from 6 May 2027, default rule approved on 3 June, five contested owners decided on 1 July; operating model 1.0.0 on 7 June and 1.1.0 on 8 November 2027; data policy approved on 14 June 2027; standards published on 30 August 2027; protection standard revised on 15 November 2027 with a transition until 15 May 2029; executive committee decision on the last eight owners on 25 October 2027; first-year report on 17 April 2028"
     used_in: [case, roadmap, operating-model, principles, deck]
     why: "The handbook gives durations (six weeks, four months, ten weeks, six and eight months), not dates."
     status: proposed
@@ -20,7 +20,7 @@ assumptions:
     why: "The handbook lists the decisions and the minimum viable governance, not a work plan."
     status: proposed
   - id: data-office-and-time
-    value: "a data office of five people (chief data officer, two analysts and two governance leads from the second quarter); about four hours a month for each domain owner and two days a week for each steward; three Supply Chain stewards with less than one day a week; the glossary first drafted with 120 terms"
+    value: "a data office of five people (chief data officer, two analysts and two governance leads from the second quarter); about four hours a month for each domain owner; about 25 stewards for the 60 data sets, one to two days a week each; 'IT' given as owner and order histories kept 'forever' by default in the assessment interviews; the federated model described as coordination in enterprise architecture terms; two more Supply Chain stewards asked in April 2028; three Supply Chain stewards with less than one day a week; the glossary first drafted with 120 terms"
     used_in: [case, roadmap, operating-model, deck]
     why: "The handbook names the roles and the bodies, not their size or time."
     status: proposed

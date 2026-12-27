@@ -33,7 +33,7 @@ document_control:
 
 # Purpose and Scope {#sec-purpose}
 
-In March 2027 we had 46 pages of data rules in five documents, with 214 statements. Thirty-seven said the same thing twice and twelve contradicted each other [@gov-handbook-4-6]. Nobody followed them, and nobody could have.
+In March 2027 we had 46 pages of data rules in five documents, with 208 statements. Thirty-seven said the same thing twice and twelve contradicted each other [@gov-handbook-4-6]. Nobody followed them, and nobody could have.
 
 This document replaces all five. It states the six principles of the data policy that the executive committee approved on 14 June 2027 [@gov-assumptions], and the eight standards that turn them into requirements an auditor can test. A principle guides a decision where no rule exists. A requirement says what must be true, who makes it true and who checks it [@gov-handbook-4-2].
 

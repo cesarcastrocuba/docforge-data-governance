@@ -50,7 +50,7 @@ The model covers the 60 critical data sets named in the first-year roadmap [@gov
 
 <!-- operating-model-type -->
 
-Data must flow between domains: an order touches Commerce, Supply Chain and Finance. The processes that create data differ a lot between a store, a distribution centre and the finance department. So integration is high and standardization is low. Common rules cover only what must be the same everywhere: classes, retention, access and quality reporting [@gov-handbook-3-3].
+Data must flow between domains: an order touches Commerce, Supply Chain and Finance. The processes that create data differ a lot between a store, a distribution centre and the finance department. So integration is high and standardization is low. Common rules cover only what must be the same everywhere: classes, retention, access and quality reporting. In the handbook's terms the model is federated [@gov-handbook-3-3]; in the operating model types of enterprise architecture it is coordination [@gov-assumptions].
 
 # Operating Model Canvas {#sec-canvas}
 
@@ -83,14 +83,14 @@ We keep the bodies few and give each one a decision to make [@gov-handbook-3-1].
 
 | Role | Who | Does | Time |
 | :--- | :--- | :--- | :--- |
-| Data owner | A business manager of the creating domain | Decides definitions, quality thresholds, access and investment | About four hours a month |
-| Data steward | An expert in the owner's team | Keeps definitions, rules and issues; answers users | Two days a week |
+| Data owner | A business manager of the creating domain | Decides definitions, quality thresholds and investment; proposes access, which the forum decides for Confidential and Restricted data | About four hours a month |
+| Data steward | An expert in the owner's team, often for several data sets of one domain | Keeps definitions, rules and issues; answers users | One to two days a week |
 | Technical steward | An engineer of the platform or product team | Implements rules in pipelines and controls | As part of the team's work |
 | Data custodian | The team that runs the system | Runs storage, backup and access as the owner decides | As part of operations |
 
 : Roles for each data set [@gov-handbook-3-2] {#tbl-roles}
 
-Owners come from the business, never from IT. IT is the custodian of almost everything and the owner of almost nothing: its own logs and configuration data [@gov-handbook-3-2].
+Owners come from the business, never from IT. IT is the custodian of almost everything and the owner of almost nothing [@gov-handbook-3-2].
 
 ## How owners were named {#sec-naming}
 

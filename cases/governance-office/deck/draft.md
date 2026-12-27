@@ -34,10 +34,10 @@ Kicker: March 2027
 type: stats
 id: fig-deck-start
 title: "The baseline in March 2027"
-alt: "Key figures. 46 pages of data rules in five documents, 214 statements, 12 conflicts, 0 named owners, 3 open audit findings and maturity level 1 to 2."
+alt: "Key figures. 46 pages of data rules in five documents, 208 statements, 12 conflicts, 0 named owners, 3 open audit findings and maturity level 1 to 2."
 items:
   - {value: "46", label: Pages of rules}
-  - {value: "214", label: Statements}
+  - {value: "208", label: Statements}
   - {value: "12", label: Conflicts}
   - {value: "0", label: Named owners}
   - {value: "3", label: Audit findings}
@@ -123,7 +123,7 @@ Kicker: Lesson one
 Source: [@gov-handbook-3-6]
 
 Note:
-The question that decided it: who answers to an external party for this data? Auditors, regulators and counterparties. We should have brought it to you in August, not in October.
+The question that decided it: who answers to an external party for this data? Auditors, regulators and counterparties. The paper reached you in August and waited two meetings; now you decide at the next one.
 
 ---
 
@@ -144,12 +144,12 @@ Kicker: Lesson two
 ## What changed
 - New systems comply at once
 - 18 months for existing ones
-- Owners decide low-risk exceptions
+- Exception levels by class of data
 
 Source: [@gov-handbook-4-6]
 
 Note:
-Until May 2029, some Restricted data sits on keys that the cloud provider manages. That is a risk we accepted with a date. The encryption standard and the recovery objectives are the subject of their own project this year.
+Existing systems have up to 18 months, until May 2029. The encryption standard of January 2028 sets the order in which they move to keys we own; the recovery objectives follow in April.
 
 ---
 
@@ -157,11 +157,11 @@ Until May 2029, some Restricted data sits on keys that the cloud provider manage
 Kicker: Second year
 # Three decisions for you today
 
-- Approve the retention schedule in June and retire the interim rule
-- Fund stewards in Supply Chain: two days a week each
-- Keep the forum only when decisions are pending
+- Note that the forum approves the retention schedule on 30 June and the interim rule then ends
+- Fund two more stewards for Supply Chain, one to two days a week each
+- Ask Commerce and Finance to name deputies for the eight shared data sets
 
 Source: [@gov-assumptions]
 
 Note:
-The interim rule kept existing periods, some indefinite; it was the price of starting quickly. The draft schedule of 64 classes went to the owners on 7 April and comes to the forum for approval on 30 June. Supply Chain has three stewards with less than a day a week.
+The interim rule kept existing periods, some indefinite; it was the price of starting quickly. The first draft, with 71 classes, went to the owners on 7 April; the forum approves the final schedule on 30 June. Supply Chain has three stewards with less than a day a week.

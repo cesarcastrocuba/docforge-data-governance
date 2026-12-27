@@ -105,7 +105,7 @@ items:
 | Element | Today | End of the first year | How we close it |
 | :--- | :--- | :--- | :--- |
 | Owners | None | 60 named business owners | Default rule, then the forum, then the executive committee |
-| Policy | 46 pages, 214 statements | One policy and standards with testable requirements | Inventory of statements, conflicts resolved, rewrite |
+| Policy | 46 pages, 208 statements | One policy and standards with testable requirements | Inventory of statements, conflicts resolved, rewrite |
 | Classification | Three schemes | One scheme, four levels | Classification standard |
 | Definitions | Disputed in reports | 40 terms with an owner | Glossary, one domain at a time |
 | Evidence | Assembled by hand for each audit | Most requirements evidenced from logs | Controls linked to requirements |
@@ -144,7 +144,7 @@ The forum meets monthly for six months and afterwards only when decisions are pe
 
 : Dependencies and risks {#tbl-risks}
 
-The largest dependency is time from the domain owners. We ask for four hours a month from each of them, and two days a week from each steward [@gov-assumptions].
+The largest dependency is time from the domain owners. We ask for four hours a month from each of them, and one to two days a week from each of about 25 stewards, who each cover several data sets of one domain [@gov-assumptions].
 
 # Governance {#sec-governance}
 

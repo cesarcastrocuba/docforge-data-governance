@@ -51,7 +51,7 @@ The golden records had not left the hub. A steward found the clusters the next m
 
 - **Customers:** none. No golden record was published outside the hub's staging area [@cus-assumptions].
 - **Privacy:** the go-live of the enterprise identifier for access and erasure requests moved from 22 to 29 November 2027.
-- **People:** three days of the master data team and one of two stewards.
+- **People:** three days of the master data team and one day of each of two stewards.
 - **What it could have been:** an access request answered with the data of up to 60 strangers, which is a personal data breach to report within 72 hours under Article 33 of the GDPR unless it is unlikely to result in a risk to the people concerned [@cus-gdpr]. The merge in staging was itself recorded in the breach register as an integrity incident without notification, as Article 33(5) requires documentation of every breach [@cus-gdpr].
 
 # Contributing Factors {#sec-contributing_factors}

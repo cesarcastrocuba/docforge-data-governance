@@ -47,8 +47,8 @@ We had three retention documents. One came from the original company, one from t
 | Element | January 2028 |
 | :--- | :--- |
 | Record series | About 180 in three documents, with different names for the same records [@ret-handbook-16-6] |
-| Countries | Rules for some countries, none for others; the acquired chain's document covered only its own two countries |
-| Personal data | No maximum periods; order histories of customers who left nine years earlier [@ret-handbook-16-6] |
+| Countries | Rules for some countries, none for others; the acquired chain's document covered only its own two countries [@ret-assumptions] |
+| Personal data | No maximum periods enforced; order histories of customers who left nine years earlier [@ret-handbook-16-6]. The interim answer on order data sent to the authority in 2027 set a period that no system applied yet [@ret-assumptions] |
 | Legal holds | A spreadsheet kept by legal; a dispute with a former franchisee active [@ret-handbook-16-6] |
 | Systems | No disposal anywhere; files back to the 1990s [@ret-handbook-15-6] |
 
@@ -90,7 +90,7 @@ The first draft had 71 classes. The forum asked the platform team to map ten dat
 
 # Stakeholder Concerns and Impact {#sec-impact}
 
-Legal asked that nothing covered by the franchisee dispute disappear. The answer is B-09: a test confirms that records under the hold are skipped and reported as held before the first real run [@ret-handbook-16-6]. Finance asked for the accounting classes to keep identity where tax law needs it, and nothing more. Owners asked who signs a first deletion; the forum decided that the data owner signs the first run of each data set [@ret-assumptions].
+Legal asked that nothing covered by the franchisee dispute disappear. The answer is B-09: a test confirms that records under the hold are skipped and reported as held before the first real run [@ret-handbook-16-6]. Finance asked for the accounting classes to keep identity where tax law needs it, and nothing more. Owners asked how they would know what was deleted; the forum decided that the report of each run goes to the data owner, who can ask for a restore within the recycle period [@ret-assumptions].
 
 The privacy team handles about 1,100 erasure requests a year. With an erasure rule per class, a request becomes a lookup instead of a debate [@ret-handbook-16-6].
 

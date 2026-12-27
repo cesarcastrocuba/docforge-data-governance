@@ -63,7 +63,7 @@ Likelihood and impact are scored from 1 to 5. Impact 5 means a sanction by a cou
 
 <!-- risk-summary -->
 
-The highest risk has the lowest likelihood: R-01. A deletion under the franchisee hold would cost more than every other item together, so the hold check is tested before every new kind of run [@ret-handbook-16-6].
+The highest impact has the lowest likelihood: R-01. A deletion under the franchisee hold would cost more than every other item together, so the hold check is tested before every new kind of run [@ret-handbook-16-6].
 
 <!-- risk-matrix -->
 

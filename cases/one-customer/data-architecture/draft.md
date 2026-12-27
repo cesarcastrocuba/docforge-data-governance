@@ -23,7 +23,7 @@ document_control:
     - version: "1.0.0"
       date: "2027-10-11"
       author: "Master data team lead"
-      changes: "Model, matching keys, survivorship, identifiers and the consent rule of the data protection officer before the first run"
+      changes: "Model, matching keys, survivorship, identifiers and the consent rule of the privacy officer before the first run"
     - version: "1.1.0"
       date: "2028-03-06"
       author: "Master data team lead"
@@ -40,7 +40,7 @@ A customer is a natural person or organization with at least one account in any 
 
 # Data Domains and Ownership {#sec-data_domains_and_ownership}
 
-Customer data belongs to the Commerce domain, and the commerce director owns it. Consent belongs to the data protection officer, who decides how it is collected and when it is valid. A household is a marketing view, owned by the marketing director [@cus-assumptions].
+Customer data belongs to the Commerce domain, and the commerce director owns it. Consent data is owned by the commerce director too; the data protection officer advises on its validity and monitors it, and decides nothing about how it is processed. A household is a marketing view, owned by the marketing director [@cus-assumptions].
 
 <!-- data-ownership -->
 
@@ -85,9 +85,9 @@ A household groups golden records for marketing without merging them; it lives i
 
 # Data Flows and Lineage {#sec-data_flows_and_lineage}
 
-The hub reads the seven sources every night and the sign-in service by change events. It matches, builds golden records and publishes two things: the enterprise identifier with its cross-references to the privacy office's request tool and the loyalty service, and the analytics key with a reduced record to the lakehouse [@cus-assumptions].
+The hub reads the seven systems of record every night; the web shop's sign-in, which since 2026 also holds the acquired chain's accounts, sends changes as events. It matches, builds golden records and publishes two things: the enterprise identifier with its cross-references to the privacy office's request tool and the loyalty service, and the analytics key with a reduced record to the lakehouse [@cus-assumptions].
 
-**Matching** uses four keys in order: verified e-mail, loyalty number, phone number, and probabilistic name, address and date of birth. Pairs above the upper threshold merge automatically. Pairs between the thresholds go to stewards. Pairs below the lower threshold stay apart [@cus-handbook-8-2].
+**Matching** uses four keys in order: verified e-mail, loyalty number, phone number, and probabilistic name, address and date of birth. Pairs above the upper threshold merge automatically. Pairs between the thresholds are merged provisionally, flagged and sent to stewards; a flagged golden record is not used for privacy requests, which go to each account, until a steward confirms or splits it [@cus-assumptions]. Pairs below the lower threshold stay apart [@cus-handbook-8-2].
 
 | Score | Action | Share of pairs in the cross-estate run |
 | :--- | :--- | :--- |
@@ -133,7 +133,7 @@ Every merge and split is a match decision with the rule or the steward who decid
 
 The golden record is **Restricted**: it is a profile of about 5.6 million people [@cus-handbook-8-2]. Only the privacy office, the stewards and the loyalty service account can read it. Analysts see the analytics key and a reduced record: no name, no contact data, birth year instead of date [@cus-assumptions].
 
-**Consent.** The acquired chain's consents were collected under different wording. About a third of them covered only the old brand's newsletters. The data protection officer ruled that those did not transfer: matched customers kept their existing consent with the original company, and the others were asked again [@cus-handbook-8-6].
+**Consent.** The acquired chain's consents were collected under different wording. About a third of them covered only the old brand's newsletters. The privacy officer ruled that those did not transfer: matched customers kept their existing consent with the original company, and the others were asked again [@cus-handbook-8-6].
 
 # Retention and Lifecycle {#sec-retention_and_lifecycle}
 
@@ -141,4 +141,4 @@ A golden record lives as long as one of its source accounts. When the last accou
 
 # Integration and Interoperability {#sec-integration_and_interoperability}
 
-The enterprise identifier went live for privacy requests in month two, before any customer-facing change [@cus-handbook-8-6]. Access requests now reach the systems of both chains. The loyalty merge, planned for September 2028, reads the golden records to combine balances [@cus-assumptions].
+The enterprise identifier went live for privacy requests on 29 November, ten weeks after the decision record and before any customer-facing change [@cus-handbook-8-6]. Access requests now reach the systems of both chains. The loyalty merge, planned for September 2028, reads the golden records to combine balances [@cus-assumptions].

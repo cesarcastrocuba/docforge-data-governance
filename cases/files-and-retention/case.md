@@ -44,7 +44,7 @@ dated interim rule that kept existing periods and barred new indefinite stores u
 | Record series | About 180 in the old documents *(handbook 16.6)* |
 | Files | About 12 million in 3,400 collections; owners unknown for many *(handbook 6.6)* |
 | Legal holds | Kept by legal in a spreadsheet; a dispute with a former franchisee active *(handbook 16.6; spreadsheet assumed)* |
-| Deletion | None on purpose, ever *(handbook 15.6)* |
+| Deletion | Rare and ad hoc; never by rule *(handbook 15.6)* |
 
 ## 4. The problem
 

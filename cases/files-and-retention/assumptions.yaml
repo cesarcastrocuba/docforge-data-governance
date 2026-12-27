@@ -10,7 +10,7 @@ assumptions:
     why: "The handbook gives months of the programme and seasons (summer holidays, year-end close), not dates. The budget year ends in September, as in the AI governance cases."
     status: proposed
   - id: schedule-details
-    value: "the split of about 180 series into about 90, 60 and 30 between the three documents; a first draft of 71 classes tested on ten data sets; the five example classes and their periods other than order data (accounting, payroll, sensor aggregates of two years, unsuccessful recruitment files of six months); the owner signing the first run, decided by the forum"
+    value: "the split of about 180 series into about 90, 60 and 30 between the three documents; a first draft of 71 classes tested on ten data sets; the five example classes and their periods other than order data (accounting, payroll, sensor aggregates of two years, unsuccessful recruitment files of six months); the report of each run going to the owner, decided by the forum; the acquired chain's retention document covering only its own two countries; the interim answer on order data of 2027 not applied by any system; the longer period asked 'in case' and refused"
     used_in: [gap-analysis]
     why: "The handbook gives 180 series, 64 classes, the order rule and the accounting rule, not the other examples."
     status: proposed
