@@ -25,6 +25,7 @@ document_control:
     - "Records manager"
   approvers:
     - "Data governance forum"
+    - "Executive committee (escalation rule of version 1.1.0, accepted on 25 October 2027)"
   history:
     - version: "1.0.0"
       date: "2027-06-07"
@@ -33,7 +34,7 @@ document_control:
     - version: "1.1.0"
       date: "2027-11-08"
       author: "Chief data officer"
-      changes: "Second ownership rule for data from external parties; tie-breaking question; the executive committee decides at its next meeting; results of the first eight months"
+      changes: "Second ownership rule for data from external parties; tie-breaking question; the executive committee decides at its next meeting, a rule the committee itself accepted on 25 October 2027; data protection officer listed as an advisory, non-voting member of the forum; a fourth exception level; results of the first eight months"
 ---
 
 # Strategy and Value Proposition {#sec-context}
@@ -73,7 +74,7 @@ We keep the bodies few and give each one a decision to make [@gov-handbook-3-1].
 | Body | Members | Decides | Meets |
 | :--- | :--- | :--- | :--- |
 | Executive committee | Chief executive and direct reports | Policy; ties the forum cannot break | Quarterly on data, or on escalation |
-| Data governance forum | Four domain owners, chief data officer (chair), data protection officer, chief information security officer | Enterprise standards; definitions that cross domains; exceptions above low risk | Monthly until October 2027, then when decisions are pending |
+| Data governance forum | Voting: four domain owners, chief data officer (chair), chief information security officer. Advisory, non-voting: data protection officer, who gives a recorded opinion | Enterprise standards; definitions that cross domains; exceptions above low risk | Monthly until October 2027, then when decisions are pending |
 | Domain data councils | Domain owner, data owners and stewards of the domain | Definitions, thresholds and access inside the domain | Monthly |
 | Working groups | Stewards and specialists | One task, such as a standard; then they end | As needed |
 
@@ -111,6 +112,8 @@ items:
 
 ## Decision rights {#sec-rights}
 
+The matrix has 14 decision types; the table shows ten of them, and the data office keeps the full matrix [@gov-handbook-3-4] [@gov-assumptions]. No level can grant an exception to a requirement that implements a legal obligation: only the way it is met can vary [@gov-assumptions].
+
 | Decision | Owner | Steward | Forum | Executive committee |
 | :--- | :--- | :--- | :--- | :--- |
 | Definition inside one domain | Decides | Proposes | Informed | |
@@ -119,8 +122,9 @@ items:
 | Access to Confidential data | Proposes | Checks the request | Decides; the data office grants routine requests | |
 | Access to Restricted data | Proposes | Checks the request | Decides, advised by the data protection officer and the security chief | |
 | Low-risk exception to a standard | Decides within five working days | Records | Informed | |
-| Medium-risk exception | Decides, advised by security or privacy | Records | Informed | |
-| High-risk exception | Proposes | Records | Decides | |
+| Medium-risk exception | Decides, advised by security or privacy; the security chief agrees for the protection standard | Records | Informed | |
+| High-risk exception | Proposes | Records | Decides, with the data protection officer's recorded opinion | Informed |
+| Exception above risk appetite | Proposes | Records | Recommends | Decides |
 | New enterprise standard | Consulted | Drafts | Decides | Informed |
 
 : Decision rights matrix [@gov-handbook-3-4] {#tbl-rights}
@@ -149,7 +153,7 @@ Of the eight, the executive committee gave six to Finance and two to Commerce on
 
 *Changed in version 1.1.0.*
 
-A dispute stays in the forum for at most 30 days. Then the chief data officer writes a paper of two pages: the data set, the claimants, the options and the forum's view [@gov-handbook-3-4]. The forum could not agree on the eight shared data sets within 30 days, and the paper went up in August [@gov-handbook-3-6] [@gov-assumptions]. Version 1.0.0 did not say when the committee must decide, and it deferred the paper twice for other business [@gov-assumptions]. The committee now decides at its next meeting.
+A dispute stays in the forum for at most 30 days. Then the chief data officer writes a paper of two pages: the data set, the claimants, the options and the forum's view [@gov-handbook-3-4]. The forum could not agree on the eight shared data sets within 30 days, and the paper went up in August [@gov-handbook-3-6] [@gov-assumptions]. Version 1.0.0 did not say when the committee must decide, and it deferred the paper twice for other business [@gov-assumptions]. The committee now decides at its next meeting; it accepted this rule on 25 October 2027, when it decided the eight data sets [@gov-assumptions].
 
 # Changes and Transition {#sec-changes}
 

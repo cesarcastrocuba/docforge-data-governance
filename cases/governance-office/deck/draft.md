@@ -16,7 +16,7 @@ Kicker: Executive committee · 17 April 2028
 Report to the executive committee
 
 Note:
-You approved the roadmap on 12 April 2027. Today: what moved in a year, two things that went wrong, and three decisions for the second year.
+You approved the roadmap on 12 April 2027. Today: what moved in a year, two things that went wrong, two decisions for the second year and one item to note.
 
 ---
 
@@ -47,6 +47,7 @@ items:
 Source: [@gov-handbook-4-6]
 
 Note:
+The assessment scored us at level 1 to 2 (handbook 1.6); no data set had a named owner (case assumptions).
 Three events started it: two loyalty figures at the board, a retention question from the authority we could not answer in time, and a request to open the procedures library to the store assistant. Each one was a decision nobody had the right to take.
 
 ---
@@ -72,7 +73,7 @@ Kicker: Results against the roadmap
 Source: [@gov-handbook-4-6]
 
 Note:
-An active member has a transaction in the last 12 months; the commerce director approved the definition. Evidence for the 41 requirements now takes one day to assemble instead of three weeks. The five data sets without an active steward are all in Supply Chain.
+All 60 data sets have an owner (handbook 3.6). An active member has a transaction in the last 12 months; the commerce director approved the definition (handbook 1.6). Evidence for the 41 requirements now takes one day to assemble instead of three weeks. 55 data sets have an active steward; the five without one are all in Supply Chain (case assumptions).
 
 ---
 
@@ -91,7 +92,7 @@ Kicker: Results for the business
 Source: [@gov-handbook-1-6]
 
 Note:
-The file scan ended in February: about 8 percent of 12 million files held personal data, and 41,000 such files sat in 120 folders open to all employees. Those folders are locked; the retention programme deals with the rest.
+The file scan ended in February: about 8 percent of 12 million files held personal data, and 41,000 such files sat in 120 folders open to all employees (handbook 6.6). Those folders are locked; the retention programme deals with the rest.
 
 ---
 
@@ -117,13 +118,13 @@ Kicker: Lesson one
 
 ## What changed
 - 30 days in the forum, then your next meeting
-- Tie-breaker in the model
-- External parties rule added
+- Tie-breaker: who answers outside?
+- Rule you accepted in October
 
 Source: [@gov-handbook-3-6]
 
 Note:
-The question that decided it: who answers to an external party for this data? Auditors, regulators and counterparties. The paper reached you in August and waited two meetings; now you decide at the next one.
+The question that decided it: who answers to an external party for this data? Auditors, regulators and counterparties. The paper reached you in August and waited two meetings; now you decide at the next one. A separate rule for data from external parties came from supplier product data, which Merchandising now owns, not from the eight shared data sets.
 
 ---
 
@@ -149,17 +150,17 @@ Kicker: Lesson two
 Source: [@gov-handbook-4-6]
 
 Note:
-Existing systems have up to 18 months, until May 2029. The encryption standard of January 2028 sets the order in which they move to keys we own; the recovery objectives follow in April.
+Existing systems have up to 18 months, until May 2029. The encryption standard of January 2028 replaced the encryption rules of the protection standard within that transition; it sets the order in which they move to keys we own; the recovery objectives follow in April.
 
 ---
 
 <!-- layout: content -->
 Kicker: Second year
-# Three decisions for you today
+# Two decisions and one item to note
 
-- Note that the forum approves the retention schedule on 30 June and the interim rule then ends
-- Fund two more stewards for Supply Chain, one to two days a week each
-- Ask Commerce and Finance to name deputies for the eight shared data sets
+- Decide: fund two more stewards for Supply Chain, one to two days a week each
+- Decide: ask Commerce and Finance to name deputies for the eight shared data sets
+- Note: the forum approves the retention schedule on 30 June, and the interim rule then ends
 
 Source: [@gov-assumptions]
 

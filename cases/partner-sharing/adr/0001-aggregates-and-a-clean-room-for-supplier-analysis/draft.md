@@ -6,10 +6,10 @@ status: "accepted"
 date: "2028-03-06"
 decision_makers:
   - "Commerce director (owner of loyalty and customer data)"
+  - "Privacy office (release review, with the data owner)"
 consulted:
-  - "Data protection officer"
+  - "Data protection officer (advisory)"
   - "Commercial team"
-  - "Privacy office"
   - "Data platform team"
   - "Supplier's category team"
 informed:
@@ -65,14 +65,16 @@ Chosen option: **"Aggregated monthly reports"** for standard questions, together
 
 - Good, because no record-level customer data leaves the retailer.
 - Good, because the supplier gets the analyses it asked for in a form we control.
-- Neutral, because producing aggregates and clean-room outputs from pseudonymized baskets is itself processing for a new purpose. The privacy office assessed it as compatible under Article 6(4) of the GDPR, with a legitimate interest assessment; the records of processing list the clean room, and the loyalty notice tells members [@shr-gdpr] [@shr-handbook-11-5].
+- Neutral, because producing aggregates and clean-room outputs from pseudonymized baskets is processing for a new purpose, joint promotion analysis. We rely on a lawful basis of its own, legitimate interest (GDPR Article 6(1)(f)), backed by a legitimate interest assessment, and the privacy notice for members is updated before go-live to describe the analysis [@shr-handbook-11-6]. We do not claim compatibility under Article 6(4) for it [@shr-gdpr].
+- Neutral, because the roles are fixed: the retailer is the controller, and the platform provider that operates the clean room for us is our processor under a processing contract (GDPR Article 28) [@shr-handbook-11-6]. The supplier is not a joint controller under Article 26: it does not determine the purposes and means of processing the baskets, because it can only run templates we have fixed on data we load, and it receives only results for groups of 50 or more, which are not personal data in its hands (Recital 26) [@shr-gdpr] [@shr-assumptions].
+- Neutral, because the baskets of about 4.6 million members [@shr-handbook-13-6] can reveal health or religion. The privacy office therefore carries out a data protection impact assessment under Article 35, on the advice of the data protection officer, and go-live waits for its completion [@shr-gdpr] [@shr-assumptions].
 - Bad, because the programme goes live in about seven weeks instead of four.
 - Bad, because some local questions cannot be answered: results for groups below the minimum are suppressed.
 - Neutral, because the contract bans re-identification attempts and onward sharing and gives us audit rights; the clean room makes the ban checkable, not unnecessary [@shr-handbook-11-6].
 
 ## Confirmation {#sec-confirmation}
 
-The privacy office reviews every output of the first three months, and every new template before it runs [@shr-handbook-11-6]. The decision is revisited if the supplier asks for record-level data, or if synthetic baskets pass a utility and privacy test.
+The privacy office reviews every output of the first three months [@shr-handbook-11-6], and a new template should be reviewed before it runs [@shr-assumptions]. As release review, the commerce director and the privacy office approve the outputs released to the supplier; the data protection officer advises and monitors [@shr-handbook-11-3]. The decision is revisited if the supplier asks for record-level data, or if synthetic baskets pass a utility and privacy test.
 
 # Pros and Cons of the Options {#sec-pros-cons}
 

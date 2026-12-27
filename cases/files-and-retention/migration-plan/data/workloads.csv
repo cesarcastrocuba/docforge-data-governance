@@ -1,8 +1,8 @@
 id,name,strategy,wave,depends_on,complexity,owner,target
 WL-01,Order data of closed accounts older than two years,retire,1,,medium,Commerce data owner,Deleted by the disposal job each month; report of each run to the owner
 WL-02,Raw zone of the lakehouse,retire,1,,low,Data platform team lead,Expiry after 13 months unless the owner approved longer
-WL-03,"Files not modified for seven years or more (about 4.3 million)",retire,2,,high,Collection owners,Deleted after eight weeks' notice unless the owner keeps them; 30-day recycle period
-WL-04,"Active files holding personal data (about 0.6 million)",retain,2,,medium,Collection owners,Labelled by class; access reduced to the people who need it
-WL-05,"Records with legal retention (about 0.4 million)",relocate,3,WL-03,medium,Records manager,Moved to managed repositories with retention labels from the schedule
-WL-06,"Remaining active files (about 6.7 million)",retain,3,,low,Collection owners,Default label per collection; retention applied from now on
-WL-07,Other critical data sets with a class,retire,3,WL-01,high,Data owners,Disposal job per data set; monthly report
+WL-03,Files not modified for seven years or more (about 4.3 million),retire,2,,high,Collection owners,Deleted after eight weeks' notice unless the owner keeps them; 30-day recycle period
+WL-04,Active files holding personal data (about 0.6 million),retain,2,,medium,Collection owners,Labelled by class; access reduced to the people who need it
+WL-05,Records with legal retention (about 0.4 million),relocate,3,WL-03,medium,Records manager,Moved to managed repositories with retention labels from the schedule
+WL-06,Remaining active files (about 6.7 million),retain,3,,low,Collection owners,Default label per collection; retention applied from now on
+WL-07,Other critical data sets with a class,retain,3,WL-01,high,Data owners,Kept under its class; a disposal job per data set deletes expired records; monthly report

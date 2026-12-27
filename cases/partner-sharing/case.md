@@ -68,7 +68,8 @@ technology, the loyalty platform's architecture and the commercial terms of the 
 | Stakeholder | Interest | Decision rights |
 | --- | --- | --- |
 | Commerce director (owner of loyalty and customer data) | Value from the data; trust of members | Decides what is shared |
-| Data protection officer and privacy office | Lawful basis; no re-identification | Advise on basis and technique; monitor |
+| Privacy office (operational privacy function, distinct from the DPO) | No re-identification; sound releases | Approves releases with the data owner in the release review *(handbook 11.3)* |
+| Data protection officer | Lawful basis; rights of members | Advises on basis, technique and the impact assessment; monitors; does not vote |
 | Commercial team | A deal within a month | Negotiates with the supplier |
 | Supplier's category team | Patterns for promotions | Uses the outputs |
 | Loyalty manager | A platform that keeps running | Works with the provider |
@@ -114,7 +115,7 @@ The dates, the scores, the templates and several counts are illustrative; `assum
 
 ## What happened
 
-A motivated intruder test matched 14 of 50 sampled baskets from a pseudonymized extract, so extracts were
+This section is written after the events, looking back on 2028. A motivated intruder test matched 14 of 50 sampled baskets from a pseudonymized extract, so extracts were
 rejected *(handbook 11.6)*. Standard questions got monthly aggregated reports with a minimum group of 50
 customers, and promotion analysis used a clean room with three approved templates. The supplier funded
 promotions worth about 1.2 million euros in the first year, and no record-level data left the retailer

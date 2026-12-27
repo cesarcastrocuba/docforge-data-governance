@@ -3,7 +3,7 @@ title: "Data Policy Principles and Standards: Quillmere Retail Group"
 subtitle: "Six principles, eight standards and the rule for exceptions"
 doc_type: principles
 scope: "Quillmere Retail Group and its acquired chain: all data the group creates, buys or holds, in any system, store or supplier"
-owner: "Executive committee"
+owner: "Executive committee (policy owner); maintained by the chief data officer"
 language: en
 date: "2027-11-15"
 diagram_style: classic
@@ -12,7 +12,7 @@ data:
 document_control:
   version: "1.1.0"
   status: "Approved"
-  owner: "Chief data officer"
+  owner: "Chief data officer (maintains the document for the executive committee, which owns the policy)"
   reviewers:
     - "Data governance forum"
     - "Head of legal"
@@ -35,7 +35,9 @@ document_control:
 
 In March 2027 we had 46 pages of data rules in five documents, with 208 statements. Thirty-seven said the same thing twice and twelve contradicted each other [@gov-handbook-4-6]. Nobody followed them, and nobody could have.
 
-This document replaces all five. It states the six principles of the data policy that the executive committee approved on 14 June 2027 [@gov-assumptions], and the eight standards that turn them into requirements an auditor can test. A principle guides a decision where no rule exists. A requirement says what must be true, who makes it true and who checks it [@gov-handbook-4-2].
+This document replaces all five. It states the six principles of the data policy that the executive committee approved on 14 June 2027 [@gov-assumptions], and the eight standards that turn them into requirements an auditor can test. A principle guides a decision where no rule exists. A requirement says what must be true, who makes it true and who checks it [@gov-handbook-4-2]. The executive committee owns the policy; the chief data officer maintains this document for it.
+
+The policy set took less than four months, from the forum's first meeting on 6 May 2027 to the standards published on 30 August, counted from the start of the policy work rather than from the roadmap's approval on 12 April [@gov-assumptions].
 
 The policy applies to all data the group creates, buys or holds, in every country and in the acquired chain. It does not repeat the law or external standards; it points to them [@gov-handbook-4-3].
 
@@ -90,10 +92,13 @@ Version 1.0.0 of the protection standard required customer-managed keys for all 
 | Level | When | Decided by | Within | Lasts at most |
 | :--- | :--- | :--- | :--- | :--- |
 | Low | Internal data, with a compensating control in place | Data owner | Five working days | Twelve months |
-| Medium | Confidential data, or Internal data without a compensating control | Data owner, advised by security or privacy | Ten working days | Twelve months |
-| High | Restricted data without a compensating control, or a legal requirement | Data governance forum, with the data protection officer's opinion; executive committee informed | Next meeting | Six months |
+| Medium | Confidential data, or Internal data without a compensating control | Data owner, advised by security or privacy; for a requirement of the protection standard, with the agreement of the chief information security officer | Ten working days | Twelve months |
+| High | Restricted data without a compensating control | Data governance forum, with the data protection officer's recorded opinion; executive committee informed | Next meeting | Six months |
+| Very high | Any exception that puts the risk above the group's risk appetite | Executive committee, on the forum's proposal | Next meeting | Six months |
 
 : Exception levels [@gov-handbook-4-5] [@gov-assumptions] {#tbl-exceptions}
+
+A requirement that implements a legal obligation allows no exception at any level; only the way it is met can be varied, and that variation follows the levels above [@gov-assumptions]. Risk is rated with the group's risk method [@gov-handbook-4-5].
 
 Every exception names the requirement, the compensating measure, the owner and an end date. The data office reports exceptions per requirement each quarter. **Many exceptions to one requirement mean that the requirement or the platform must change** [@gov-handbook-4-5].
 

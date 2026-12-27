@@ -5,17 +5,17 @@
 case: files-and-retention
 assumptions:
   - id: calendar
-    value: "authority's question in the first quarter of 2027; file scan in the winter of 2027-2028; retention programme started by the forum on 3 January 2028; draft schedule 0.9.0 on 7 April and schedule approved on 30 June 2028; migration plan 1.0.0 on 30 June and 1.1.0 on 4 September 2028; first notice on 10 July, pause on 24 July, restart with notice from 4 September to 30 October and deletion from 6 November 2028; raw zone expiry from 1 September 2028; first large lakehouse run on Saturday 7 October 2028, found on Monday 9 October; risk register 1.1.0 on 16 October 2028 and 1.2.0 on 22 January 2029; forum report on 23 April 2029"
+    value: "authority's question in the first quarter of 2027; file scan in the winter of 2027-2028; retention programme started by the forum on 3 January 2028; draft schedule 0.9.0 on 7 April and schedule approved on 30 June 2028; migration plan 1.0.0 on 30 June and 1.1.0 on 4 September 2028; first notice on 10 July, pause on 24 July, restart with notice from 4 September to 30 October and deletion from 6 November 2028; raw zone expiry from 1 September 2028; first large lakehouse run on Saturday 7 October 2028, found on Monday 9 October; risk register 1.1.0 on 16 October 2028 and 1.2.0 on 22 January 2029; forum report on 23 April 2029; the authority's inspection letter of 8 January 2029 (submission due 5 February 2029), for which deletion reports may be requested as evidence"
     used_in: [case, gap-analysis, migration-plan, risk-register, deck]
     why: "The handbook gives months of the programme and seasons (summer holidays, year-end close), not dates. The budget year ends in September, as in the AI governance cases."
     status: proposed
   - id: schedule-details
-    value: "the split of about 180 series into about 90, 60 and 30 between the three documents; a first draft of 71 classes tested on ten data sets; the five example classes and their periods other than order data (accounting, payroll, sensor aggregates of two years, unsuccessful recruitment files of six months); the report of each run going to the owner, decided by the forum; the acquired chain's retention document covering only its own two countries; the interim answer on order data of 2027 not applied by any system; the longer period asked 'in case' and refused"
+    value: "the split of about 180 series into about 90, 60 and 30 between the three documents; a first draft of 71 classes tested on ten data sets; the five example classes and their periods other than order data (accounting, payroll, sensor aggregates of two years, unsuccessful recruitment files of six months; payroll records counted from the end of the tax year of payment); the report of each run going to the owner, decided by the forum; the acquired chain's retention document covering only its own two countries; the interim answer on order data of 2027 not applied by any system; the longer period asked 'in case' and refused"
     used_in: [gap-analysis]
     why: "The handbook gives 180 series, 64 classes, the order rule and the accounting rule, not the other examples."
     status: proposed
   - id: holds-and-copies
-    value: "legal holds kept in a spreadsheet before the register; central backups expiring by their 35-day retention and vault monthly copies after a year, not edited, with deletions reapplied after any restore; lakehouse snapshots kept 35 days after a run, as in the data engineering cases; raw history copied from the Hadoop cluster into the raw zone with its original load dates; a 30-day recycle period for files; the second and third quarterly tests (19 and 7 of 50 sample accounts) and where the survivors sat"
+    value: "legal holds kept in a spreadsheet before the register; central backups expiring by their 35-day retention and vault monthly copies after a year, not edited, with deletions reapplied after any restore; lakehouse snapshots kept 35 days after a run, as in the data engineering cases; the history migrated from the Hadoop cluster (about 150 TB) held in curated lakehouse tables under their own classes, not in the raw zone, so the raw zone expiry does not touch it; the finance reconciliation table restored from the lakehouse snapshot of the run, the platform's backup copy for tables; the recycle period as the way back for files and central backups only as a last resort; a 30-day recycle period for files; the second and third quarterly tests (19 and 7 of 50 sample accounts) and where the survivors sat"
     used_in: [gap-analysis, migration-plan, risk-register, deck]
     why: "The handbook gives the first test (43 of 50) and the fourth (2 of 50), the recycle period and the restores, not these values. The 35 days follow the central backups of the Security Architecture Handbook."
     status: proposed
@@ -25,7 +25,7 @@ assumptions:
     why: "The handbook says the notice went out before the summer holidays and was extended to eight weeks, not the waves."
     status: proposed
   - id: risk-scores
-    value: "likelihood and impact of each item, the escalation thresholds (12 and 20), the review dates, the treatments and the three unmapped data sets serving two purposes each"
+    value: "likelihood and impact of each item, the escalation thresholds (12 and 20), the review dates, the quarterly review of legal holds by the head of legal, the treatments and the three unmapped data sets serving two purposes each"
     used_in: [risk-register, deck]
     why: "The handbook describes the risks and incidents, not scores."
     status: proposed

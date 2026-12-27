@@ -28,20 +28,20 @@ Kicker: Since June
 type: stats
 id: fig-deck-ready
 title: "Readiness in November 2028"
-alt: "Key figures. 40 data sets with objectives, 6 in tier 1, 12 in tier 2, 31 of 40 passed the first restore round, 40 of 40 after the second, 22 hours for the minimum viable company from the vault."
+alt: "Key figures. 40 data sets with objectives, 6 in tier 1, 31 of 40 passed the first restore round, 40 of 40 after the second, 6 of 6 tier 1 data sets passed the third-quarter tests, 22 hours for the minimum viable company in the vault exercise of November 2026."
 items:
   - {value: "40", label: Data sets with objectives}
   - {value: "6", label: Tier 1}
-  - {value: "12", label: Tier 2}
   - {value: "31 / 40", label: First round}
   - {value: "40 / 40", label: Second round}
-  - {value: "22 h", label: Minimum viable company}
+  - {value: "6 / 6", label: "Tier 1 tests, Q3 2028"}
+  - {value: "22 h", label: "Vault exercise, Nov 2026"}
 ```
 
 Source: [@rec-handbook-17-6]
 
 Note:
-The 22 hours come from the vault's second exercise in November 2026, within today's 24-hour objective for tier 1; the next full exercise is planned. Nine data sets failed the first round, for keys, dependencies, snapshot expiry or a missing procedure. People who had not built the systems found them.
+The current evidence is the tier 1 quarterly tests of August to October: six of six passed (assumed). The 22 hours are older: they come from the vault's second exercise in November 2026, within the 24-hour objective for tier 1; the next full exercise is due in March 2029 (assumed). Nine data sets failed the first round, for keys, dependencies, snapshot expiry or a missing procedure. People who had not built the systems found them.
 
 ---
 
@@ -78,19 +78,19 @@ Kicker: Monday 18 September 2028
 type: incident-timeline
 id: fig-deck-ransomware
 title: "Ransomware at the acquired chain's file servers"
-alt: "Timeline. Monday 18 September: file servers encrypted. Same day: snapshots found intact. Restore planned for about six hours. Restore took about 31 hours because of millions of small files. November: file servers added to the vault scope and a file restore test added to tier 2."
+alt: "Timeline. Monday 18 September: file servers encrypted. Same day: snapshots found intact. Restore planned for about six hours. Restore took about 31 hours because of millions of small files. November: the forum proposed and the audit committee approved adding the file servers to the vault scope; a file restore test was added to tier 2."
 events:
   - {id: enc, time: "18 Sep", label: "File servers encrypted"}
   - {id: snap, time: "18 Sep", label: "Snapshots intact", kind: action}
   - {id: plan, time: "Plan", label: "About 6 hours"}
   - {id: actual, time: "Actual", label: "About 31 hours", kind: milestone}
-  - {id: scope, time: "Nov", label: "In the vault scope", kind: action}
+  - {id: scope, time: "Nov", label: "Vault scope: audit committee approves", kind: action}
 ```
 
 Source: [@rec-handbook-17-6]
 
 Note:
-The servers were outside the vault scope and outside the 40 data sets. Their snapshots survived, so at most a day of changes was at risk. Nobody had ever tested restoring millions of small files; the throughput plan counted bytes, not files.
+The servers were outside the vault scope and outside the 40 data sets. Their snapshots survived; with their 24-hour recovery point (assumed), at most a day of changes was at risk. Nobody had ever tested restoring millions of small files. The throughput plan of about six hours (assumed) counted bytes, not files. The forum proposed the vault extension and the audit committee approved it.
 
 ---
 
@@ -99,7 +99,7 @@ Kicker: An incident and a near miss
 # What changed after September and October
 
 ## File servers
-- Added to the vault scope
+- In the vault scope: forum proposed, audit committee approved
 - File restore test in tier 2
 - Board report line for data outside the vault
 

@@ -54,7 +54,7 @@ first and loyalty second, and keep the resulting profile from becoming a new ris
 
 | Objective | Measure | Target |
 | --- | --- | --- |
-| One identity for privacy | Access and erasure requests reaching both estates | Ten weeks after the decision *(handbook 8.6: month two; dates assumed)* |
+| One identity for privacy | Access and erasure requests reaching both estates | In the second month after data architecture 1.0.0 of 11 October 2027 *(handbook 8.6: month two; dates assumed)* |
 | One programme | Customers of both chains seeing one balance | Within a year *(handbook 8.6)* |
 | Correct matches | False matches found in the steward review | Measured and split *(handbook 8.6)* |
 | Faster requests | Median days for an access request | Below 19 *(handbook 10.6)* |
@@ -90,7 +90,7 @@ acquired chain's systems, which the enterprise architecture cases hold.
 - About a third of the acquired chain's marketing consents covered only its old newsletters; those do not
   transfer *(handbook 8.6)*.
 - Data collected for one purpose is not linked to data collected for an unrelated one, such as
-  recruitment *(handbook 8.2)*.
+  recruitment, and linking needs a lawful basis, an updated notice to customers and an impact assessment before the first cross-estate run *(handbook 8.2; GDPR Art. 6, 13, 14 and 35)*.
 
 ## 10. Assumptions and open questions
 
@@ -115,7 +115,7 @@ lists them.
 
 - Consolidation does not fix the sources. Errors in the operational systems persist until their owners
   act on the quality reports *(handbook 8.3)*.
-- Matched customers keep their consent with the original company; the others are asked again *(handbook 8.6)*,
+- Matched customers keep their consent with the original company; the others are asked again at their next login, checkout or store visit, never by e-mail *(handbook 8.6)*,
   and many will not answer *(assumed)*.
 - A household is a marketing view and never merges people, so some offers reach two people at one
   address *(handbook 8.6)*.
@@ -125,10 +125,10 @@ lists them.
 About 310,000 of the 1.4 million acquired accounts matched existing customers, which gave about 5.6
 million distinct customers with one enterprise identifier each *(handbook 8.6)*. Stewards reviewed 18,000
 uncertain pairs in three months and found 1.4 percent false matches *(handbook 8.6)*. The identifier went
-live for privacy requests on 29 November 2027, ten weeks after the decision, and within a year the loyalty programmes merged; the median access
+live for privacy requests on 29 November 2027 *(date assumed)*, in the second month after data architecture 1.0.0 *(handbook 8.6: month two)*, and within a year the loyalty programmes merged; the median access
 request fell from 19 to 12 days *(handbook 8.6)*.
 
-The first run merged 2,300 unrelated customers who shared the acquired chain's placeholder birth date of
+The first run merged 2,300 accounts of unrelated customers who shared the acquired chain's placeholder birth date of
 1 January 1900. It was rolled back, the placeholders were cleaned, and a validity rule now rejects that
 date *(handbook 8.6)*.
 

@@ -77,7 +77,7 @@ platform itself, and the AI governance bodies, which keep their own model.
 | Executive committee | Decisions that stick | Approves the policy; breaks ties |
 | Chief data officer | A model people use | Authors the documents; chairs the forum |
 | Domain owners (Commerce, Merchandising, Supply Chain, Finance) | Control over their data and their time | Decide definitions and thresholds; propose access within rules the forum sets |
-| Data protection officer and chief information security officer | Rules they can enforce | Members of the forum |
+| Data protection officer and chief information security officer | Rules they can enforce | Security chief: voting member of the forum; data protection officer: advisory, non-voting member who gives a recorded opinion |
 | Records manager | One retention format | Owns the retention standard |
 | Internal audit | Evidence | Tests the requirements |
 
@@ -123,8 +123,9 @@ The dates, the names of meetings, the steward time and several counts are illust
 - The forum decides one question per meeting. Fewer topics are discussed, and more are closed
   *(handbook 1.6)*.
 - The protection standard gave existing systems up to 18 months to comply, so some Restricted data could
-  stay on provider-managed keys until they moved *(handbook 4.6)*; the encryption standard of January 2028
-  set the order *(recovery case)*.
+  stay on provider-managed keys until they moved *(handbook 4.6)*. The encryption standard of 31 January 2028
+  replaced the protection standard's encryption rules with rules per class and set the order in which
+  systems move to customer-managed keys; it kept the end date of 15 May 2029 *(recovery case)*.
 
 ## What happened
 

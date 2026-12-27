@@ -18,7 +18,7 @@ Quillmere Retail Group's backup estate grew platform by platform. The database t
 night, the cloud teams used snapshots with various retention periods, and the file teams used storage
 snapshots *(handbook 17.6)*. The cyber recovery vault of the security architecture cases existed. Its
 first exercise had stalled for nine hours on a key that was never escrowed, and the second recovered the
-minimum viable company in about 22 hours *(handbook 17.6; SEC 21.6)*.
+minimum viable company in about 22 hours *(handbook 17.6; SEC 21.6)*; this case dates that exercise to November 2026, as the security architecture cases do *(assumed)*.
 
 Encryption had the same history: each platform team had chosen its own settings over fifteen years
 *(handbook 12.6)*. The protection standard of August 2027 required customer-managed keys for Restricted
@@ -93,7 +93,7 @@ itself.
 
 ## 10. Assumptions and open questions
 
-The dates, the tier objectives other than tier 1, the tier 2 data sets and several counts are illustrative;
+The dates, the tier 2 data sets and several counts are illustrative;
 `assumptions.yaml` lists them.
 
 ## 11. What is asked
@@ -128,7 +128,7 @@ encrypted at rest and every internal connection used TLS *(handbook 12.6)*.
 
 Three months after the readiness report, ransomware hit the acquired chain's file servers, which were
 outside the vault scope. Their snapshots survived, but the restore took about 31 hours, because nobody had
-tested the restore of millions of small files *(handbook 17.6)*. And a clean-up job scheduled the deletion
+tested the restore of millions of small files. The forum proposed adding the servers to the vault scope, the audit committee approved it, and a file restore test was added to tier 2 *(handbook 17.6)*. And a clean-up job scheduled the deletion
 of eleven keys, two of which protected backups still under retention; a monitoring rule caught it on the
 second day of the key service's seven-day wait *(handbook 12.6)*.
 

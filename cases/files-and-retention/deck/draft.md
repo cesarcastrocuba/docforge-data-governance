@@ -60,7 +60,7 @@ Kicker: The schedule
 Source: [@ret-handbook-16-6]
 
 Note:
-Order details of closed accounts are kept two years, and last month's deletion report proves it. The three unmapped data sets serve two purposes each; they are being split.
+Order details of closed accounts are kept two years, and last month's deletion report proves it. Holds worked first: a test showed records under the franchisee hold skipped and reported as held. The three unmapped data sets serve two purposes each; they are being split.
 
 ---
 
@@ -78,7 +78,7 @@ Kicker: The files we never looked at
 Source: [@ret-handbook-15-6]
 
 Note:
-The raw zone of the lakehouse also lost the Hadoop raw history older than 13 months once the expiry applied. Deletion and duplicate removal, mostly test copies, add about 50,000 euros a year to the storage saving; tiering gives most.
+Raw lakehouse loads older than 13 months now expire; the history migrated from the Hadoop cluster sits in curated tables under its classes, and the cluster's unread data was deleted by its own retirement project (assumed, see assumptions). Deletion and duplicate removal, mostly test copies, add about 50,000 euros a year to the storage saving; tiering gives most (handbook 18.7).
 
 ---
 
@@ -110,7 +110,7 @@ Kicker: What went wrong
 Source: [@ret-handbook-16-6]
 
 Note:
-In the first sweep, 31 owners asked for files back from the recycle period. All were restored, and the restore window is now part of the process. Deletion is trusted when it is consistent, reported and reversible for a short time.
+The July notice comes from handbook 15.6; the rule of no notices in July or August is assumed (see assumptions). The table came back from the run's lakehouse snapshot; files come back from the recycle bin; backups are the last resort. In the first sweep, 31 owners asked for files back from the recycle period. All were restored. Deletion is trusted when it is consistent, reported and reversible for a short time.
 
 ---
 

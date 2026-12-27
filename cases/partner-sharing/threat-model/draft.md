@@ -96,7 +96,7 @@ In month two the supplier asked for a new template comparing two small regions. 
 
 - **A floor for every output.** A minimum group of 50 customers in every cell of every output, reports included [@shr-handbook-11-6].
 - **No free queries.** Only templates, fixed by the privacy office, so that two outputs cannot be cut to differ by one small group (T-02) [@shr-handbook-11-5].
-- **One key.** Baskets arrive under the analytics key, which the room replaces at once by a clean-room key derived from it and rotated each programme year, which stops long-term linkage across outputs without touching the lakehouse [@shr-assumptions].
+- **One key.** Baskets arrive under the analytics key, which the room replaces at once by a clean-room key derived from it and rotated each programme year, so that data loaded into the room in one programme year cannot be linked to data loaded in another, without touching the lakehouse [@shr-assumptions].
 - **Sensitive products out.** Products on the sensitive categories list never enter a template, so that a pattern cannot reveal health or religion (T-08) [@shr-assumptions].
 - **Contract.** It bans re-identification attempts and onward sharing and gives audit rights [@shr-handbook-11-6].
 
@@ -119,7 +119,8 @@ In month two the supplier asked for a new template comparing two small regions. 
 | Test | Result |
 | :--- | :--- |
 | Motivated intruder test of a pseudonymized extract, February 2028 | 14 of 50 baskets matched; extract rejected [@shr-handbook-11-6] |
-| Review of every output, first ten weeks | One template stopped in May; regions merged [@shr-handbook-11-6] |
+| Review of every output, first ten weeks of the three-month review (ongoing) | One template stopped in May; regions merged [@shr-handbook-11-6] |
 | Differencing test by the privacy office on the three templates, March 2028 | No group below 50 reachable by subtracting outputs [@shr-assumptions] |
+| Data protection impact assessment by the privacy office, on the data protection officer's advice | Completed on 20 March 2028, before go-live [@shr-assumptions] |
 
 : Tests and their results {#tbl-tests}

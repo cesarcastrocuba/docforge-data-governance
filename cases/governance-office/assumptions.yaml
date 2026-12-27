@@ -15,7 +15,7 @@ assumptions:
     why: "The handbook gives durations (six weeks, four months, ten weeks, six and eight months), not dates."
     status: proposed
   - id: plateaus-and-packages
-    value: "three plateaus (first 100 days, six months, first year) and their end dates; work packages D-01 to C-02 with quarters and owners; the order of the five decisions in the plan; the cost bands of the eleven pain points kept in the assessment file"
+    value: "three plateaus (first 100 days, six months, first year) and their end dates; work packages D-01 to C-02 with quarters and owners; the order of the five decisions in the plan; the cost bands of the eleven pain points kept in the assessment file; the three options discussed with the chief operating officer (a large programme with a consultancy, a policy-only approach, the smallest set that takes real decisions within 100 days)"
     used_in: [roadmap]
     why: "The handbook lists the decisions and the minimum viable governance, not a work plan."
     status: proposed
@@ -25,17 +25,17 @@ assumptions:
     why: "The handbook names the roles and the bodies, not their size or time."
     status: proposed
   - id: bodies-and-rights
-    value: "the members and cadence of each body; the decision rights matrix; the committee deferring the paper on the eight shared data sets twice, and the rule added in version 1.1.0 that it decides at its next meeting; the paper on the eight sent to the committee in August 2027; the four months the eight waited; system administrators answering that they only ran the systems; the forum discussing them since July; auditors using the register for two decisions; 55 active stewards counted in November 2027; the open points and their owners"
-    used_in: [operating-model, deck]
+    value: "the members and cadence of each body; the decision rights matrix; the committee deferring the paper on the eight shared data sets twice, and the rule added in version 1.1.0 that it decides at its next meeting; the paper on the eight sent to the committee in August 2027; the four months the eight waited; system administrators answering that they only ran the systems; the forum discussing them since July; auditors using the register for two decisions; 55 active stewards counted in November 2027; the open points and their owners; the executive committee accepting the rule that it decides at its next meeting on 25 October 2027, when it decided the eight data sets; the data protection officer as an advisory, non-voting member of the forum giving a recorded opinion; ten of the 14 decision types of the matrix shown in the table; no named owner for any data set in March 2027"
+    used_in: [operating-model, roadmap, case, deck]
     why: "The handbook gives the default rule, the second rule, the tie-breaking question and the escalation, not the matrix or the dates."
     status: proposed
   - id: exceptions
-    value: "the three exception levels, who decides each and their maximum duration; the example requirement DS-CLS-07; the two forum meetings lost to protection exceptions; warning mode of one month"
-    used_in: [principles, deck]
+    value: "the four exception levels (low, medium, high and above risk appetite), who decides each and their maximum duration; the security chief's agreement for medium-risk exceptions to the protection standard; no exception to a requirement that implements a legal obligation, only to the way it is met; the example requirement DS-CLS-07; the two forum meetings lost to protection exceptions; warning mode of one month; the policy set counted from the forum's first meeting on 6 May 2027, less than four months before the standards of 30 August"
+    used_in: [principles, operating-model, deck]
     why: "The handbook describes risk-based exception levels and the flood of exceptions, not this table."
     status: proposed
   - id: second-year-decisions
-    value: "the three decisions asked of the executive committee in April 2028; the draft schedule sent to the owners on 7 April and due for approval on 30 June, as in the retention case"
+    value: "the two decisions asked of the executive committee in April 2028 and the one item it is asked to note; the first draft of the retention schedule, with 71 classes, sent to the owners on 7 April and due for approval on 30 June, as in the retention case; the file scan figures quoted in the deck (about 8 percent of 12 million files with personal data; 41,000 such files in 120 folders open to all employees), taken from the handbook's worked example on classifying files (section 6.6), for which this case has no source id"
     used_in: [deck]
     why: "The handbook gives the lessons, not the follow-up decisions."
     status: proposed

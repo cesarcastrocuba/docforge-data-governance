@@ -31,7 +31,7 @@ document_control:
     - version: "1.1.0"
       date: "2028-10-16"
       author: "Head of the governance office"
-      changes: "R-03 raised after the ransomware at the acquired chain's file servers; vault extension proposed to the audit committee"
+      changes: "R-03 raised after the ransomware at the acquired chain's file servers; vault extension proposed to the audit committee; issue I-03, the superseded procedure cited by the store assistant in September, logged and closed"
     - version: "1.2.0"
       date: "2029-01-22"
       author: "Head of the governance office"
@@ -40,7 +40,7 @@ document_control:
 
 # Context and Scope {#sec-context_and_scope}
 
-The first data risk register had 38 risks, collected in workshops with owners, security, privacy and internal audit. Ten were rated above appetite, and two were accepted for a year with a recorded decision [@lib-handbook-21-1]. This document holds the twelve now above appetite or accepted, the issues and the dependency that the audit committee follows. The other 26 risks stay with their owners and are reviewed every quarter.
+The first data risk register had 38 risks, collected in workshops with owners, security, privacy and internal audit. Ten were rated above appetite, and two were accepted for a year with a recorded decision [@lib-handbook-21-1]. The counts do not overlap: the ten above appetite and under treatment are R-01 to R-10; the two accepted, R-11 and R-12, scored above appetite too, but an accepted risk leaves that count until its acceptance expires [@lib-assumptions]. This document therefore holds twelve risks, the issues, the dependency and the assumption that the audit committee follows. The other 26 risks stay with their owners and are reviewed every quarter.
 
 The programme registers keep their own risks: the retention programme, for instance, has a register for deleting and keeping. A programme risk enters this register when it is above appetite for the group [@lib-assumptions].
 
@@ -81,7 +81,9 @@ R-02 scores highest. The quarterly test across copies found 43 of 50 sample acco
 
 **I-01, the HR drafts.** Six weeks into the pilot of the store assistant, it cited a draft HR procedure on shift allowances. A group named "all staff, temporary" had been added months earlier to share one approved document and gave every employee read access to a drive with about 230 drafts. The drafts were removed within a day. The forum added a monthly permission review of the 14 drives and an alert on any new group that grants access to all staff [@lib-handbook-19-6]. R-01 stays above appetite because file shares outside the 14 drives have no such alert yet [@lib-assumptions].
 
-**I-02, the inspection.** The authority announced on 8 January 2029 an inspection after a rise in complaints about access requests, mostly from customers of the acquired chain. It asked for documents within four weeks and announced an on-site visit four weeks later. It named records of processing, rights handling, retention and processor contracts [@lib-handbook-21-6]. The self-check of the four areas found the two gaps now scored in R-05 and R-06. Both are disclosed in the submission with their correction dates.
+**I-02, the inspection.** The authority announced on 8 January 2029 an inspection after a rise in complaints about access requests, mostly from customers of the acquired chain. It asked for documents within four weeks and announced an on-site visit four weeks later. It named records of processing, rights handling, retention and processor contracts [@lib-handbook-21-6]. The self-check of the four areas found the two gaps now scored in R-05 and R-06. Both are disclosed in the submission with their correction dates; the three records entries are due before the visit. The chief data officer leads the preparation; the data protection officer is the authority's contact point and advises.
+
+**I-03, the superseded procedure.** In early September 2028 the store assistant cited a superseded version of a cash handling procedure. The index rule excluded drafts, but superseded versions kept their approved status and stayed in the index. They are now excluded and leave the index when a new version is approved. The issue was closed in September 2028 [@lib-assumptions].
 
 # Treatment Plan {#sec-treatment_plan}
 
@@ -90,9 +92,9 @@ R-02 scores highest. The quarterly test across copies found 43 of 50 sample acco
 | R-01 | The alert for groups that include everyone extended to file shares; posture scan of shares monthly | Head of store operations | 29 March 2029 |
 | R-02 | Extracts and test copies registered in the catalog with a class; untracked copies removed | Records manager | 29 June 2029 |
 | R-03 | File servers of the acquired chain in the vault since November 2028; file restore test in tier 2 | Head of infrastructure | 29 March 2029 |
-| R-04 | Complaints read one by one for their cause; sample of 30 answers a month checked | Data protection officer | 29 March 2029 |
-| R-05, D-01 | Three systems entered in the records; a records entry required before go-live | Data protection officer | 23 February 2029 |
-| R-06 | Amendment of the contract; all 214 processor contracts checked for the clause | Head of legal | 19 February 2029 |
+| R-04 | Complaints read one by one for their cause; sample of 30 answers a month checked | Head of customer service | 29 March 2029 |
+| R-05, D-01 | Three systems entered in the records; a records entry required before go-live; the data protection officer reviews the entries | Head of the governance office | 23 February 2029 |
+| R-06 | Amendment of the contract; all 176 processor contracts checked for the clause | Head of legal | 19 February 2029 |
 | R-10 | Every key tagged with its data set; owner approves any key deletion | Central data platform team lead | 29 March 2029 |
 
 : Treatment plan [@lib-assumptions] {#tbl-treatment}

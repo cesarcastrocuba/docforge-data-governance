@@ -50,7 +50,7 @@ Our loyalty programme has about 4.6 million members. It runs on a provider's pla
 
 # Scope and Method {#sec-scope_and_method}
 
-A lightweight review in the form of a transfer impact assessment. The privacy team and the provider mapped every route by which member data would leave the EEA, then assessed each route against the destination's law and the measures that could protect it [@shr-handbook-13-2]. The method follows the European Data Protection Board's recommendations on supplementary measures [@shr-edpb]. The assessment took seven weeks, from 4 September to 23 October 2028 [@shr-assumptions].
+A lightweight review in the form of a transfer impact assessment. The privacy team and the provider mapped every route by which member data would leave the EEA, then assessed each route against the destination's law and the measures that could protect it [@shr-handbook-13-2]. The method follows the six steps of the European Data Protection Board's Recommendations 01/2020: know your transfers, identify the transfer tool, assess whether the tool is effective given the law and practice of the destination, adopt supplementary measures, take the procedural steps, and re-evaluate at appropriate intervals [@shr-edpb]. The assessment took seven weeks, from 4 September to 23 October 2028 [@shr-assumptions].
 
 The commerce director, who owns the loyalty data, asked for a recommendation within eight weeks [@shr-handbook-13-6].
 
@@ -87,8 +87,8 @@ Encryption with keys held by us would block the analytics route: analytics needs
 3. Require the provider to replace the ticketing sub-processor that refuses our breach-notice terms, for European customers [@shr-handbook-13-6].
 4. Update the transfer register with two entries, each with this assessment, and the records of processing; revise the members' notice [@shr-handbook-13-6].
 5. Test the export of the member base, so that the exit plan is a fact and not a clause.
-6. Record a dated exception to level 3 for support from abroad through the pseudonymized view, reviewed each year by the forum [@shr-handbook-13-6].
-7. Keep processor-to-processor standard contractual clauses between the provider and its support centre for the pseudonymized route, because pseudonymized data is still personal data [@shr-handbook-13-6].
+6. Put a dated exception to level 3 for support from abroad through the pseudonymized view to the data governance forum, which approves it on the data protection officer's advice; the forum's decision is recorded with the exception's end date and reviewed each year [@shr-handbook-13-6].
+7. Keep processor-to-processor standard contractual clauses (Module 3 of the clauses adopted by Commission Implementing Decision (EU) 2021/914) between the provider and its support centre for the pseudonymized route, because pseudonymized data is still personal data [@shr-handbook-13-6].
 
 Until the pseudonymized view is live, second-level support stays with EU staff, whatever date the new operating model starts [@shr-assumptions].
 
@@ -96,12 +96,12 @@ Until the pseudonymized view is live, second-level support stays with EU staff, 
 
 | Action | Owner | Due |
 | :--- | :--- | :--- |
-| Contract amendment for the European region | Procurement | 30 November 2028 |
-| Pseudonymized support view live; logging checked | Loyalty manager | 29 December 2028 |
+| Contract amendment for the European region | Procurement (responsible); commerce director (accountable) | 30 November 2028 |
+| Pseudonymized support view live; logging checked | Loyalty manager | 19 December 2028 |
 | Sub-processor replaced for European customers | Procurement | 29 December 2028 |
 | Notice revised; register and records updated | Privacy office | 30 November 2028 |
 | Full export tested and timed | Loyalty manager | 29 December 2028 |
-| Exception for support from abroad recorded; first annual review set | Data governance office | 30 November 2028 |
+| Exception for support from abroad approved by the forum on the data protection officer's advice; decision recorded; first annual review set | Data governance office | 30 November 2028 |
 
 : Actions [@shr-assumptions] {#tbl-actions}
 

@@ -17,11 +17,11 @@ document_control:
   status: "Approved"
   owner: "Records manager"
   reviewers:
-    - "Head of legal"
     - "Data protection officer"
     - "Chief financial officer"
     - "Data platform team lead"
   approvers:
+    - "Head of legal (legal minimum periods, 30 June 2028)"
     - "Data governance forum (30 June 2028)"
   history:
     - version: "0.9.0"
@@ -36,7 +36,7 @@ document_control:
 
 # Purpose and Scope {#sec-purpose_scope}
 
-On 3 January 2028 the data governance forum asked the records manager, legal and the data protection officer for one retention schedule. It must cover nine countries and be usable by systems within a year [@ret-handbook-16-6] [@ret-assumptions]. This analysis compares what we had on that day with what the schedule approved today requires, block by block, and gives each gap to a work package.
+On 3 January 2028 the data governance forum asked the records manager, legal and the data protection officer for one retention schedule. It must cover nine countries and be usable by systems within a year [@ret-handbook-16-6] [@ret-assumptions]. Legal decides the legal minimum periods, including those for order data; the records manager owns the schedule; the forum approves it, and the data protection officer advises on maximum periods for personal data [@ret-handbook-1-6] [@ret-assumptions]. This analysis compares what we had on that day with what the schedule approved today requires, block by block, and gives each gap to a work package.
 
 We had three retention documents. One came from the original company, one from the acquired chain, and the third was a records list from finance. None covered digital data well, and no system applied any of them [@ret-handbook-16-6]. Until now, every data set without a rule has kept its existing period under the interim rule of the data policy, and some of those periods are indefinite [@ret-handbook-1-6] [@ret-handbook-15-6].
 
@@ -50,7 +50,7 @@ We had three retention documents. One came from the original company, one from t
 | Countries | Rules for some countries, none for others; the acquired chain's document covered only its own two countries [@ret-assumptions] |
 | Personal data | No maximum periods enforced; order histories of customers who left nine years earlier [@ret-handbook-16-6]. The interim answer on order data sent to the authority in 2027 set a period that no system applied yet [@ret-assumptions] |
 | Legal holds | A spreadsheet kept by legal; a dispute with a former franchisee active [@ret-handbook-16-6] |
-| Systems | No disposal anywhere; files back to the 1990s [@ret-handbook-15-6] |
+| Systems | No rule-based disposal; deletion rare and ad hoc; files back to the 1990s [@ret-handbook-15-6] |
 
 : The baseline {#tbl-baseline}
 
@@ -64,7 +64,7 @@ The schedule has 64 classes. Each class has a period, a trigger, the countries a
 | :--- | :--- | :--- | :--- | :--- |
 | Order personal data, closed accounts | Two years | Account closed | Delete | Delete, unless a warranty claim or dispute is open |
 | Accounting records | Longest statutory period of the nine countries | End of financial year | Delete | Keep, with customer identity reduced to what tax law needs |
-| Payroll records | Longest statutory period for payroll | End of employment | Delete | Keep |
+| Payroll records | Longest statutory period for payroll | End of the tax year of payment | Delete | Keep |
 | Store sensor readings | Two years for aggregates | Reading taken | Delete | Not personal data |
 | Recruitment files, unsuccessful | Six months | Decision | Delete | Delete |
 
@@ -76,7 +76,7 @@ Three rules decided most of the design:
 - **Two years for orders of closed accounts.** It covers warranty claims and most disputes. A longer period was asked for "in case", and refused [@ret-handbook-16-6] [@ret-assumptions].
 - **Holds before deletion.** No job deletes anything until legal's active holds are in the register and the job asks it [@ret-handbook-16-3].
 
-The first draft had 71 classes. The forum asked the platform team to map ten data sets with it, and the team disagreed with the stewards on four of them. Seven classes were merged. **Fewer classes delete more data than precise ones that nobody can map** [@ret-handbook-16-6].
+The first draft had 71 classes. The forum asked the platform team to map ten data sets with it, and the team disagreed with the stewards on four of them. Seven classes were merged [@ret-assumptions]. **Fewer classes delete more data than precise ones that nobody can map** [@ret-handbook-16-6].
 
 # Gap Matrices {#sec-gap_matrix}
 
@@ -90,7 +90,7 @@ The first draft had 71 classes. The forum asked the platform team to map ten dat
 
 # Stakeholder Concerns and Impact {#sec-impact}
 
-Legal asked that nothing covered by the franchisee dispute disappear. The answer is B-09: a test confirms that records under the hold are skipped and reported as held before the first real run [@ret-handbook-16-6]. Finance asked for the accounting classes to keep identity where tax law needs it, and nothing more. Owners asked how they would know what was deleted; the forum decided that the report of each run goes to the data owner, who can ask for a restore within the recycle period [@ret-assumptions].
+Legal asked that nothing covered by the franchisee dispute disappear. The answer is B-09: a test confirms that records under the hold are skipped and reported as held before the first real run [@ret-handbook-16-6]. Finance asked for the accounting classes to keep identity where tax law needs it, and nothing more. Owners asked how they would know what was deleted; the forum decided that the report of each run goes to the data owner, who can ask for a restore: a file from the recycle bin of the suite within 30 days, a lakehouse table from the snapshot kept 35 days after the run, and central backups only as a last resort [@ret-assumptions].
 
 The privacy team handles about 1,100 erasure requests a year. With an erasure rule per class, a request becomes a lookup instead of a debate [@ret-handbook-16-6].
 

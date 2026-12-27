@@ -2,7 +2,7 @@
 title: "Data Governance Roadmap: The First Year"
 subtitle: "Five decisions that hurt, sixty owners and one short policy set"
 doc_type: "roadmap"
-baseline: "A data policy from 2019 that nobody can find, no named owners, 46 pages of rules in five documents and maturity at level 1 to 2"
+baseline: "A data policy from 2019 that nobody followed, no named owners, 46 pages of rules in five documents and maturity at level 1 to 2"
 target: "Sixty critical data sets with owners, one policy and eight standards, and five decisions taken that people can see"
 horizon: "2027-Q2 to 2028-Q1"
 language: "en"
@@ -86,7 +86,7 @@ The target at the end of the first year is minimum viable governance, and nothin
 - one classification scheme of four levels;
 - a glossary of the 40 most disputed terms;
 - a dated interim retention rule until a schedule exists: existing periods are kept and no new store may keep data indefinitely;
-- one data governance forum of the four domain owners, the chief data officer, the data protection officer and the chief information security officer.
+- one data governance forum of the four domain owners, the chief data officer and the chief information security officer, with the data protection officer as an advisory, non-voting member who gives a recorded opinion.
 
 ```diagram
 type: pyramid
@@ -112,7 +112,7 @@ items:
 
 : Gaps to close {#tbl-gaps}
 
-Three options were discussed with the chief operating officer. A large programme with a consultancy would have produced a complete framework in a year and owners at the end. A policy-only approach would have been cheap and changed nothing. We chose the smallest set that takes real decisions within 100 days [@gov-handbook-1-5].
+We assessed ourselves in four weeks instead of the six months a consultancy had proposed [@gov-handbook-1-5]. Three options were then discussed with the chief operating officer. A large programme with a consultancy would have produced a complete framework in a year and owners at the end. A policy-only approach would have been cheap and changed nothing. We chose the smallest set that takes real decisions within 100 days [@gov-assumptions].
 
 # Transition Plateaus {#sec-transition_plateaus}
 

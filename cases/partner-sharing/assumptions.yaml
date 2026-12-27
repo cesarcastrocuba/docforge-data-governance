@@ -5,7 +5,7 @@
 case: partner-sharing
 assumptions:
   - id: calendar
-    value: "supplier's request on 7 February 2028; motivated intruder test in February 2028; decision record on 6 March 2028; threat model 1.0.0 on 13 March and 1.1.0 on 5 June 2028; go-live on 27 March 2028; template stopped in May 2028; provider's announcement found on 4 September 2028 for a change three months later; assessment from 4 September to 23 October 2028; provider's agreement on 20 October 2028; actions due 30 November and 29 December 2028"
+    value: "supplier's request on 7 February 2028; motivated intruder test in February 2028; decision record on 6 March 2028; threat model 1.0.0 on 13 March and 1.1.0 on 5 June 2028; go-live on 27 March 2028; template stopped in May 2028; provider's announcement found on 4 September 2028 for a change three months later; assessment from 4 September to 23 October 2028; provider's agreement on 20 October 2028; actions due 30 November, 19 December (pseudonymized support view, within two months of the agreement) and 29 December 2028"
     used_in: [case, adr, threat-model, arch-review]
     why: "The handbook gives durations (a month asked, seven weeks, month two, three months' notice, eight weeks, seven weeks), not dates."
     status: proposed
@@ -20,7 +20,7 @@ assumptions:
     why: "The handbook gives the result of the test (14 of 50), not how it was done."
     status: proposed
   - id: clean-room-design
-    value: "the names of the three templates; new templates gated by the privacy office's approval in the template store; no query console; named accounts; key rotation per programme year; sensitive products excluded; outputs logged for two years; the differencing test of March 2028; the threat list and its levels; the residual risks and who bears them"
+    value: "the names of the three templates; new templates gated by the privacy office's approval in the template store; no query console; named accounts; key rotation per programme year; sensitive products excluded; outputs logged for two years; the differencing test of March 2028; the threat list and its levels; the residual risks and who bears them; the data protection impact assessment completed on 20 March 2028, before go-live; the supplier not a joint controller because it only runs fixed templates and receives results for groups of 50 or more"
     used_in: [adr, threat-model]
     why: "The handbook gives three templates, the minimum group of 50, output controls and the contract, not these details."
     status: proposed

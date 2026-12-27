@@ -7,10 +7,10 @@ date: "2027-09-20"
 decision_makers:
   - "Data governance forum"
   - "Commerce director (owner of customer data)"
+  - "Merchandising director (owner of product data, for the product style)"
+  - "Finance director (owner of supplier data, for the supplier style)"
 consulted:
   - "Data protection officer"
-  - "Merchandising director (owner of product data)"
-  - "Finance director (owner of supplier data)"
   - "Master data team"
   - "Loyalty manager"
 informed:
@@ -50,9 +50,9 @@ In which style should we manage customer master data, and does the same style fi
 
 # Decision Outcome {#sec-outcome}
 
-Chosen option: **"Consolidation: golden records for privacy, loyalty and analytics, sources unchanged"**, because it gives privacy requests one identifier within weeks and the loyalty merge one customer list, without changing seven operational systems in the year of the integration [@cus-handbook-8-3].
+Chosen option: **"Consolidation: golden records for privacy, loyalty and analytics, sources unchanged"**, because it gives privacy requests one identifier within weeks and the loyalty merge one customer list, without changing seven operational systems in the year of the integration [@cus-handbook-8-3]. Consolidation usually serves analytics; here the golden records also feed two operational uses, privacy requests and the loyalty service, so the hub's publication is monitored like an operational service and restored within one working day, and privacy requests fall back to each source account while it is unavailable [@cus-assumptions].
 
-The style is chosen per domain. The same forum meeting confirmed the styles of the two other domains [@cus-handbook-8-3]:
+The style is chosen per domain. At the same forum meeting the owners of product and supplier data, each deciding for their own domain, confirmed the styles of the two other domains [@cus-handbook-8-3]:
 
 | Domain | Style | Why |
 | :--- | :--- | :--- |
@@ -66,7 +66,7 @@ The style is chosen per domain. The same forum meeting confirmed the styles of t
 
 - Good, because one enterprise identifier exists for every customer, and privacy requests use it before anyone else does.
 - Good, because the loyalty merge reads one list of distinct customers.
-- Good, because analytics gets a separate pseudonymous key and stops using operational identifiers [@cus-assumptions].
+- Good, because analytics gets a separate pseudonymous key, which analysts cannot resolve to the enterprise identifier, and stops using operational identifiers [@cus-handbook-8-5].
 - Bad, because sources are not corrected. Quality reports go to each source owner, and errors persist in operations until they act [@cus-handbook-8-3].
 - Bad, because the hub becomes Restricted data: a full profile of 5 million people or more, with access limited to the privacy office, the stewards and the loyalty service account [@cus-handbook-8-2].
 - Neutral, because a household is defined for marketing separately and never merges people [@cus-handbook-8-6].
@@ -103,4 +103,6 @@ The decision is confirmed when access requests reach both estates through the id
 
 # More Information {#sec-more}
 
-Matching uses verified e-mail, loyalty number, phone number and probabilistic name, address and date of birth. Uncertain pairs go to stewards. Survivorship is decided per attribute and approved by the commerce director; the data architecture of customer master data describes both [@cus-handbook-8-2]. About a third of the acquired consents cover only the old brand's newsletters. On the data protection officer's advice, the commerce director decided that those do not transfer: matched customers keep their consent with the original company, and the others are asked again [@cus-handbook-8-6].
+Matching uses verified e-mail, loyalty number, phone number and probabilistic name, address and date of birth. Uncertain pairs go to stewards. Survivorship is decided per attribute and approved by the commerce director; the data architecture of customer master data describes both [@cus-handbook-8-2]. About a third of the acquired consents cover only the old brand's newsletters. On the data protection officer's advice, the commerce director decided that those do not transfer: matched customers keep their consent with the original company, and the others are asked again at their next login, checkout or store visit, not by e-mail [@cus-handbook-8-6].
+
+Linking the two estates needs a lawful basis and transparency [@cus-handbook-8-2]. Privacy requests use the identifier to meet the duties of Articles 12, 15 and 17 of the GDPR; the golden record for loyalty rests on legitimate interest under Article 6(1)(f), with a balancing assessment, and the reuse of the acquired chain's data is tested for compatibility under Article 6(4) [@cus-gdpr]. Before the first cross-estate run, both brands' privacy notices are updated under Articles 13 and 14, and a data protection impact assessment under Article 35 is approved by the commerce director with the data protection officer's advice [@cus-gdpr] [@cus-assumptions].

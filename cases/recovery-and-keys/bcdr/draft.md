@@ -3,25 +3,27 @@ title: "Recovery Plan: Forty Critical Data Sets"
 doc_type: bcdr
 subtitle: "Which data we recover, how fast, to which point, and how we know"
 organisation: "Quillmere Retail Group"
-version: "1.1.0"
+version: "2.0.0"
 status: Approved
 owner: "Chief data officer"
-review_date: "2028-10-30"
+review_date: "2029-04-30"
 language: en
-date: "2028-07-24"
+date: "2028-11-24"
 data:
   services: "data/services.csv"
 document_control:
-  version: "1.1.0"
+  version: "2.0.0"
   status: "Approved"
   owner: "Chief data officer"
   reviewers:
     - "Chief information security officer"
     - "Head of infrastructure"
+    - "Business continuity"
     - "Owners of the 40 data sets"
     - "Head of internal audit"
   approvers:
     - "Data governance forum"
+    - "Audit committee (vault scope)"
   history:
     - version: "1.0.0"
       date: "2028-04-28"
@@ -31,6 +33,10 @@ document_control:
       date: "2028-07-24"
       author: "Chief data officer"
       changes: "Results of the first round (31 of 40) and of the second (all nine retested pass); snapshot expiry aligned with the backup promise"
+    - version: "2.0.0"
+      date: "2028-11-24"
+      author: "Chief data officer"
+      changes: "After the ransomware of 18 September: the acquired chain's file servers in the vault scope, proposed by the forum and approved by the audit committee; a file restore test in tier 2; a readiness report line for data outside the vault; tier 1 tests of the third quarter; owners of the tier 1 data sets; strategy per tier 1 data set; dual control for opening the vault"
 ---
 
 # Scope and Context {#sec-scope_and_context}
@@ -60,7 +66,20 @@ Tier 1 has three recovery times because three kinds of event need them. A failed
 
 <!-- bcdr-bia -->
 
-The payroll export is tier 1 for its consequence, not for its speed: staff must be paid on the day. Its software package runs under a dated key exception until May 2029 [@rec-handbook-17-6] [@rec-assumptions].
+Each tier 1 data set has an owner who chose its tier and confirms its restored data [@rec-handbook-17-6].
+
+| Data set | Owner | How it is recovered |
+| :--- | :--- | :--- |
+| Order database | Commerce director | Replica failover within the hour; point-in-time restore in four hours; vault within 24 hours |
+| Available stock | Supply chain director | Rebuilt from events and store systems; 60-second freshness after recovery |
+| Payments reconciliation | Finance director | Assigned to Finance by the executive committee |
+| Customer data product | Commerce director | Keys escrowed after the first vault exercise |
+| Product and price | Merchandising director | Needed by every channel |
+| Payroll export | Human resources director | Package under a dated key exception |
+
+: Owners of the tier 1 data sets [@rec-handbook-17-6] {#tbl-owners}
+
+Available stock is not copied to a standby: it is rebuilt from events and store systems, so its strategy is a pilot light [@rec-handbook-17-6] [@rec-assumptions]. The payroll export is in tier 1 because staff must be paid on the day, and the tier holds it to the same one-hour objective as the other five. The package that produces it awaits replacement and runs under a dated key exception until May 2029, so it is kept as a pilot-light copy in the second region rather than a warm standby [@rec-handbook-17-6] [@rec-assumptions].
 
 # Risk Assessment {#sec-risk_assessment}
 
@@ -69,7 +88,7 @@ The payroll export is tier 1 for its consequence, not for its speed: staff must 
 | A copy cannot be decrypted | A key that had never been escrowed stopped the first vault exercise for nine hours [@rec-handbook-17-6] |
 | A dependency nobody wrote down | A data set restores complete but useless when the reference data it needs was never backed up [@rec-handbook-17-4] |
 | Snapshots expire before the promise | Two lakehouse tables could not be restored to the asked date: snapshots expired after 7 days, the backup promise was 35 [@rec-assumptions] |
-| Data outside the vault | Tier 3 keeps isolated copies outside the vault, with a cyber recovery objective of a week; tier 4 and untiered data have no isolated copy |
+| Data outside the vault | The acquired chain's file servers were outside it in September 2028 and took about 31 hours to restore [@rec-handbook-17-6]; tier 3 keeps isolated copies outside the vault, with a cyber recovery objective of a week; tier 4 and untiered data have no isolated copy |
 
 : What can stop a recovery {#tbl-risks}
 
@@ -77,7 +96,7 @@ The payroll export is tier 1 for its consequence, not for its speed: staff must 
 
 **Backup policy.** Tiers 1 to 3 follow the 3-2-1-1-0 rule: three copies, on two kinds of media, one off-site, one immutable or isolated, and zero errors in the last restore check. Tier 4 follows a simpler rule [@rec-handbook-17-6]: two copies, one off-site [@rec-assumptions].
 
-**Vault scope.** Tiers 1 and 2, with their configuration, identity data and escrowed keys [@rec-handbook-17-6]. The scope follows the tiers: a data set that moves to tier 2 enters the vault the next month.
+**Vault scope.** Tiers 1 and 2, with their configuration, identity data and escrowed keys [@rec-handbook-17-6]. The scope follows the tiers: a data set that moves to tier 2 enters the vault the next month. Since version 2.0.0 the scope also holds the acquired chain's file servers: after the ransomware of September, the forum proposed adding them and the audit committee approved it [@rec-handbook-17-6] [@rec-assumptions].
 
 **Software as a service.** Fourteen applications were reviewed; six received a third-party backup [@rec-handbook-17-6], among them the loyalty platform [@rec-assumptions].
 
@@ -94,14 +113,15 @@ Every data set has a written procedure that names its backup, its keys in the es
 | Data owner | Decides what is acceptable data loss; confirms the restored data |
 | Head of infrastructure | Runs the restore |
 | Central data platform team | Provides keys from escrow |
-| Chief information security officer | Declares a cyber recovery and opens the vault |
+| Chief information security officer | Declares a cyber recovery; opens the vault together with the crisis lead, under dual control |
+| Business continuity | Reviews that objectives fit the tolerances of the services |
 | Chief data officer | Reports readiness to the risk committee |
 
-: Roles {#tbl-roles}
+: Roles [@rec-handbook-17-1] [@rec-assumptions] {#tbl-roles}
 
 # Exercising and Testing {#sec-exercising_and_testing}
 
-The first round of restore tests covered all 40 data sets from 2 May to 15 June 2028; the lakehouse tables were tested last, in the quarterly drill of 15 June [@rec-assumptions]. Staff who had not built the systems used the written procedures and escrowed keys [@rec-handbook-17-6]. Thirty-one passed. Nine failed: keys missing from escrow, undocumented dependencies, snapshot expiry shorter than the promise, or no procedure at all. All nine passed in the second round, two months later [@rec-handbook-17-6].
+The first round of restore tests covered all 40 data sets from 2 May to 15 June 2028; the lakehouse tables were tested last, in the quarterly drill of 15 June [@rec-assumptions]. Staff who had not built the systems used the written procedures and escrowed keys [@rec-handbook-17-6]. Thirty-one passed. Nine failed: keys missing from escrow, undocumented dependencies, snapshot expiry shorter than the promise, or no procedure at all. All nine passed in the second round, in July [@rec-handbook-17-6] [@rec-assumptions]. The tier 1 tests of the third quarter, from 16 August to 11 October, passed six of six [@rec-assumptions].
 
 <!-- bcdr-tests -->
 
@@ -116,6 +136,8 @@ The first round of restore tests covered all 40 data sets from 2 May to 15 June 
 
 **Tests by people who did not build the system find what experts take for granted** [@rec-handbook-17-6].
 
+Nobody had tested the restore of millions of small files, and the September restore of the file servers took about 31 hours. A file restore test is now part of tier 2 [@rec-handbook-17-6].
+
 # Maintenance and Review {#sec-maintenance_and_review}
 
-The readiness report to the risk committee on 26 June 2028 showed 40 data sets with objectives, the date and result of each last test and the achieved times. It is now quarterly [@rec-handbook-17-6] [@rec-assumptions]. Tests follow the tier: quarterly for tier 1, half-yearly for tier 2, yearly for tier 3 and a sample every two years for tier 4 [@rec-handbook-17-1]. The plan is reviewed on 30 October 2028.
+The readiness report to the risk committee on 26 June 2028 showed 40 data sets with objectives, the date and result of each last test and the achieved times. It is now quarterly, with a line for data outside the vault and the risk its owners accepted [@rec-handbook-17-6] [@rec-assumptions]. Tests follow the tier: quarterly for tier 1, half-yearly for tier 2, yearly for tier 3 and a sample every two years for tier 4 [@rec-handbook-17-1]. Objectives are reviewed yearly or after a major change [@rec-handbook-17-1]; this plan is next reviewed on 30 April 2029, after the vault exercise of March 2029 [@rec-assumptions].

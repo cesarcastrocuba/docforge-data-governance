@@ -74,6 +74,8 @@ The format is that of a statement of applicability. The control set is our own, 
 
 The first five rows are those of the handbook. The split of the other 36 obligations among six types is ours [@lib-assumptions].
 
+**Owners.** Each control is owned by the process owner who runs it: records of processing by the head of the governance office, requests by the head of customer service, transfers and processor contracts by the head of legal, notices and the breach log by the privacy operations lead of the privacy office. The data protection officer owns no control. Under Articles 38 and 39 of the GDPR the officer advises on the controls, monitors them, reviews this matrix and sits in the forum without a vote [@lib-assumptions].
+
 **Status.** The owner proposes a status and internal audit opens the evidence. A control returns from implemented to partial when its evidence is older than its interval, or when a test finds a case that it does not cover.
 
 | Status | Meaning |
@@ -143,7 +145,7 @@ columns:
       - {label: "Employee data", coverage: full}
 ```
 
-**The twelve that had no control.** The first matrix found twelve obligations with no control at all. Among them were the retention of trader data of the marketplace, the retention of logs of AI systems and a national rule on employee monitoring notices [@lib-handbook-20-6]. Four controls were created for them: RD-05, SH-05, NT-03 and AI-02. All twelve were closed by January 2029, within nine months [@lib-assumptions].
+**The twelve that had no control.** The first matrix found twelve obligations with no control at all. Among them were the retention of trader data of the marketplace, the retention of logs of AI systems and a national rule on employee monitoring notices [@lib-handbook-20-6]. Four controls were created for them: RD-05, SH-05, NT-03 and AI-02. All twelve were closed by January 2029, within nine months. The last to close was SH-05, the review of marketplace terms, whose second revised clause took effect in January 2029 [@lib-assumptions].
 
 **What internal audit found.** In the autumn of 2028, internal audit tested the design of all 52 controls and the operation of twelve. Three access reviews had been completed by delegates who did not know the users. The reviews were redone, and the description of PS-04 now requires the owner or a named deputy who manages the users [@lib-handbook-21-2].
 

@@ -1,8 +1,8 @@
 entity,domain,owner,steward,classification,system_of_record,retention,quality_dimensions
-Source account,Customer,Commerce director,Customer data steward,confidential,Seven systems of record (CRM; web shop; app; loyalty; contact centre tool; marketplace connector; acquired chain's shop),By the retention class of each source,"Validity; Completeness"
-Golden record,Customer,Commerce director,Customer data steward,restricted,Customer master data hub,While one source account exists; deleted with the last one,"Accuracy; Uniqueness"
-Cross-reference,Customer,Commerce director,Master data team,restricted,Customer master data hub,As long as the source account,"Completeness"
-Match decision,Customer,Commerce director,Customer data steward,restricted,Customer master data hub,Two years after the decision,"Accuracy"
-Consent,Customer,Commerce director,Privacy office,confidential,Consent service,Five years after withdrawal,"Timeliness; Accuracy"
-Household,Customer,Marketing director,Marketing data steward,confidential,Marketing platform,As long as one member has an account,"Accuracy"
-Analytics customer key,Customer,Commerce director,Data platform team,confidential,Customer master data hub,As long as the golden record,"Uniqueness"
+Source account,Customer,Commerce director,Customer data steward,confidential,"Seven systems of record (CRM; web shop; app; loyalty; contact centre tool; marketplace connector; acquired chain's shop, still holding its own orders and accounts)",By the retention class of each source,Validity; Completeness
+Golden record,Customer,Commerce director,Customer data steward,restricted,Customer master data hub,While one source account exists; deleted with the last one,Accuracy; Uniqueness
+Cross-reference,Customer,Commerce director,Master data team,restricted,Customer master data hub,As long as the source account,Completeness
+Match decision,Customer,Commerce director,Customer data steward,restricted,Customer master data hub,Two years after the decision; deleted or pseudonymised when a linked account is erased,Accuracy
+Consent,Customer,Commerce director,Commerce consent steward,confidential,Consent service,Five years after withdrawal,Timeliness; Accuracy
+Household,Customer,Marketing director,Marketing data steward,confidential,Marketing platform,As long as one member has an account,Accuracy
+Analytics customer key,Customer,Commerce director,Data platform team,confidential,Customer master data hub,As long as the golden record,Uniqueness

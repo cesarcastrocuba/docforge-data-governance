@@ -78,18 +78,22 @@ hold, and the assistant itself.
 | --- | --- | --- |
 | Head of store operations | Correct answers for stores | Owner of the library and of the assistant use |
 | Stewards of the four topic areas | Current procedures | Exclude, redact, fix and retire documents |
-| Data protection officer | No personal data in answers; rights handled | Advises; leads the inspection with the chief data officer |
+| Data protection officer | No personal data in answers; rights handled | Advises and monitors; contact point of the authority in the inspection, which the chief data officer leads; reviews the control matrix and the risk register; owns no control or risk |
+| Process owners | Controls that work | Own the controls of their process: records of processing (head of the governance office), requests (head of customer service), transfers and processor contracts (head of legal), notices and the breach log (privacy operations lead of the privacy office) |
 | AI governance board | An assessed and monitored AI use | Approves the assistant use |
-| Data governance forum | Rules per data class | Runs the data gate; owns the register of obligations |
+| Data governance forum | Rules per data class | Runs the data gate; owns the register of obligations; the data protection officer sits in it without a vote |
 | Head of the governance office | One register | Register owner |
 | Audit committee | Top data risks and evidence | Receives the quarterly report |
+
+The data protection officer advises and monitors (GDPR Articles 38 and 39); owners, process owners and
+accountable executives decide and own the controls and the risks.
 
 ## 8. Requirements
 
 1. Assess the opening of the library to the assistant: rights, personal data, currency, permissions,
    deletion, oversight and the conditions of approval.
 2. State the controls that meet the group's data obligations, with owners, evidence and status.
-3. Keep a register of the data risks above appetite and of the two that were accepted.
+3. Keep a register of the ten data risks above appetite and under treatment and of the two that the audit committee accepted for a year: twelve risks in all.
 4. Report the inspection and the first year of the assistant to the audit committee.
 
 ## 9. Constraints
@@ -139,9 +143,13 @@ drive with about 230 draft HR procedures. The drafts were removed within a day, 
 monthly permission review of the 14 drives and an alert on any new group that grants access to all staff
 *(handbook 19.6; date assumed)*. The whole library opened on 1 June 2028; stewards fixed about 700
 documents in the first six months, and no personal data was found in the monthly samples *(handbook 19.6)*.
+In early September 2028 the assistant cited a superseded version of a cash handling procedure: the index
+rule excluded drafts, but superseded versions kept their approved status and stayed in the index. Superseded
+versions are now excluded and leave the index when a new version is approved; the first review of the
+impact assessment in September recorded the failure and the fix *(from the data architecture case; details assumed)*.
 
 The register of obligations found that twelve obligations had no control at all; they were closed within
-nine months *(handbook 20.6)*. During 2028, complaints about access requests rose, mostly from customers of
+nine months; the last to close was the review of marketplace terms, whose second revised clause took effect in January 2029 *(handbook 20.6; last item assumed)*. During 2028, complaints about access requests rose, mostly from customers of
 Vantmoor Stores. When the authority announced its inspection in January 2029, the register
 was the first document it asked for. The inspection closed with two minor findings, both already
 corrected, and no fine *(handbook 20.6, 21.6; dates assumed)*.

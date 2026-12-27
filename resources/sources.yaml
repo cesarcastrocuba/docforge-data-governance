@@ -110,8 +110,8 @@ sources:
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-27"
     url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch16-retention-schedules-and-legal-hold.qmd"
-  - id: ret-handbook-18-6
-    title: "Data Governance Handbook, Section 18.6: Worked Example — Cutting the Storage Bill by a Third"
+  - id: ret-handbook-18-7
+    title: "Data Governance Handbook, Section 18.7: Worked Example — Aiming to Cut the Storage Bill by a Third"
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-27"
     url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch18-storage-strategy-and-cost-governance.qmd"
@@ -131,6 +131,11 @@ sources:
     url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch08-master-and-reference-data.qmd"
   - id: cus-handbook-8-3
     title: "Data Governance Handbook, Section 8.3: Implementation Styles and Their Governance"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch08-master-and-reference-data.qmd"
+  - id: cus-handbook-8-5
+    title: "Data Governance Handbook, Section 8.5: Identifiers Across the Enterprise"
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-27"
     url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch08-master-and-reference-data.qmd"
@@ -188,7 +193,7 @@ sources:
     publisher: "DocForge data governance examples"
     date: "2026-12-27"
   - id: shr-gdpr
-    title: "Regulation (EU) 2016/679 (General Data Protection Regulation), Recital 26"
+    title: "Regulation (EU) 2016/679 (General Data Protection Regulation): Articles 5, 6, 26, 28 and 35 and Recital 26"
     publisher: "European Union"
     date: "2016-04-27"
     url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"

@@ -28,11 +28,11 @@ Kicker: January to May 2029
 type: stats
 id: fig-deck-inspection
 title: "The inspection in figures"
-alt: "Key figures. 8 weeks of preparation, 2 days on site, 4 areas inspected, 2 minor findings, both corrected before the visit, median access request time 9 days against 19 before the customer merger, no fine and no order."
+alt: "Key figures. 8 weeks of preparation, 2 days on site, 4 areas named and 5 examined, 2 minor findings, both corrected before the visit, median access request time 9 days against 19 before the customer merger, no fine and no order."
 items:
   - {value: "8 weeks", label: Preparation}
   - {value: "2 days", label: On site}
-  - {value: "4", label: Areas inspected}
+  - {value: "5", label: "Areas examined, 4 named"}
   - {value: "2", label: Minor findings}
   - {value: "9 days", label: Median access request}
   - {value: "0", label: Fines or orders}
@@ -131,7 +131,7 @@ items:
 Source: [@lib-handbook-19-6]
 
 Note:
-Readiness before indexing prevented most exposure, and monitoring caught the rest: the drafts reached all staff through a group called "all staff, temporary". Staff flags turned the assistant into a quality signal for the library.
+Readiness before indexing prevented most exposure, and monitoring caught the rest: the drafts reached all staff through a group called "all staff, temporary". Staff flags turned the assistant into a quality signal for the library. In early September 2028 it cited a superseded cash handling procedure: drafts were excluded, but superseded versions were not. They are now excluded and leave the index when a new version is approved; the September review of the impact assessment recorded it.
 
 ---
 
@@ -171,4 +171,4 @@ Kicker: Decision
 Source: [@lib-assumptions]
 
 Note:
-The March test still found 7 of 50 sample accounts in some copy, down from 19 in December, mostly extracts and test environments. We disclosed the trend and the plan; the inspectors made no finding. The renewal of the store assistant from 1 June is for the AI governance board; it recommends renewal with the same conditions.
+The March test still found 7 of 50 sample accounts in some copy, down from 19 in December, mostly extracts and test environments. We disclosed the trend and the plan; the inspectors made no finding. The renewal of the store assistant from 1 June is for the AI governance board; it recommends renewal with the same conditions. On the accepted risks, as assumed here, the April committee renewed R-12 for a year and R-11 to 15 May, when the payroll package was replaced.

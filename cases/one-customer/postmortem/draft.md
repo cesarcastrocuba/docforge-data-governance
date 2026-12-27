@@ -39,7 +39,7 @@ document_control:
 
 # Summary {#sec-summary}
 
-On 15 November 2027 the first matching run across both estates merged 2,300 unrelated customers of the acquired chain [@cus-handbook-8-6]. All of them had 1 January 1900 as their date of birth. The acquired chain had stored that date for every customer whose birth date it did not know. The probabilistic step of matching treated the placeholder as a real value. With a common surname and the same "birthday", strangers became one person [@cus-handbook-8-6].
+On 15 November 2027 the first matching run across both estates merged 2,300 accounts of unrelated customers of the acquired chain [@cus-handbook-8-6]. All of them had 1 January 1900 as their date of birth. The acquired chain had stored that date for every customer whose birth date it did not know. The probabilistic step of matching treated the placeholder as a real value. With a common surname and the same "birthday", strangers became one person [@cus-handbook-8-6].
 
 The golden records had not left the hub. A steward found the clusters the next morning, publication was frozen and the run rolled back [@cus-assumptions]. Had the privacy go-live of 22 November come first, an access request could have returned another person's orders.
 
@@ -52,7 +52,7 @@ The golden records had not left the hub. A steward found the clusters the next m
 - **Customers:** none. No golden record was published outside the hub's staging area [@cus-assumptions].
 - **Privacy:** the go-live of the enterprise identifier for access and erasure requests moved from 22 to 29 November 2027.
 - **People:** three days of the master data team and one day of each of two stewards [@cus-assumptions].
-- **What it could have been:** an access request answered with the data of up to 60 strangers, which is a personal data breach to report within 72 hours under Article 33 of the GDPR unless it is unlikely to result in a risk to the people concerned [@cus-gdpr]. The merge in staging was itself recorded in the breach register as an integrity incident without notification, as Article 33(5) requires documentation of every breach [@cus-gdpr].
+- **What it could have been:** an access request answered with the data of up to 60 strangers, which is a personal data breach to report within 72 hours under Article 33 of the GDPR unless it is unlikely to result in a risk to the people concerned [@cus-gdpr]. The merge in staging was itself recorded in the breach register as an integrity incident without notification, as Article 33(5) requires documentation of every breach [@cus-gdpr]. The data protection officer advised on 16 November that the incident was unlikely to result in a risk to the people concerned, because nothing had left staging, and the privacy office recorded it the same day without notification [@cus-assumptions].
 
 # Contributing Factors {#sec-contributing_factors}
 
@@ -96,8 +96,8 @@ A steward's routine morning check sorts golden records by the number of linked a
 
 ## Where we got lucky {#sec-got_lucky}
 
-- The run came one week before the privacy go-live, not one week after.
-- The steward's check was a personal habit, now a rule.
+- Publication outside the hub was gated: the run could write only to the staging area, so the false golden records reached no privacy request and no loyalty balance.
+- A steward happened to sort the golden records by size that morning, out of personal habit; that check is now a rule and an automatic limit (MD-03).
 
 **Profile data for defaults and placeholders before matching on them** [@cus-handbook-8-6].
 

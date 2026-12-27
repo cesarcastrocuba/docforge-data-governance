@@ -34,7 +34,7 @@ dated interim rule that kept existing periods and barred new indefinite stores u
 - **An assistant waiting.** The store assistant was to search the procedures library, which sat in the
   same drives *(handbook 6.6)*.
 - **Cost.** The storage bill was about 1.9 million euros a year, with a goal of a third less over two
-  years *(handbook 18.6)*.
+  years *(handbook 18.7)*.
 
 ## 3. Current state
 
@@ -72,8 +72,8 @@ retention, and the store assistant's index, which has its own case on this site.
 
 | Stakeholder | Interest | Decision rights |
 | --- | --- | --- |
-| Records manager | One schedule that systems apply | Owns the retention standard and the schedule |
-| Head of legal | Nothing deleted under a hold | Owns the hold register; advises the forum, which approves the schedule |
+| Records manager | One schedule that systems apply | Owns the retention standard and the schedule; the forum approves the schedule |
+| Head of legal | Nothing deleted under a hold | Decides the legal minimum periods, including order data; owns the hold register |
 | Data protection officer | Maximum periods for personal data | Advises on maximum periods; monitors the schedule |
 | Data owners and collection owners | Their files and data sets | Choose the class; sign off the first run |
 | Data platform team | Jobs that can be trusted | Builds and runs disposal |

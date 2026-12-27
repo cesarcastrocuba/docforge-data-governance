@@ -32,7 +32,7 @@ document_control:
     - version: "1.1.0"
       date: "2028-09-04"
       author: "Chief data officer"
-      changes: "Wave 2 paused in July and restarted: eight weeks' notice, reminders through managers, 30-day recycle period of the suite confirmed for deleted files"
+      changes: "The files wave (wave 1 in 1.0.0) paused in July and restarted as wave 2: eight weeks' notice, reminders through managers, 30-day recycle period of the suite confirmed for deleted files"
 ---
 
 # Context and Scope {#sec-context_and_scope}
@@ -41,7 +41,7 @@ Until now we deleted data rarely, and only ad hoc [@ret-handbook-15-6]. This pla
 
 Legal set one condition, and we keep it: no deletion without an approved schedule and a working legal hold process [@ret-handbook-15-6]. Both exist since June.
 
-The goal comes from the forum: within two years of the start of the programme, all critical data sets and all file collections have an owner, a retention class and a working disposal rule [@ret-handbook-15-6]. The programme also serves the storage goal of a third less cost over two years [@ret-handbook-18-6].
+The goal comes from the forum: within two years of the start of the programme, all critical data sets and all file collections have an owner, a retention class and a working disposal rule [@ret-handbook-15-6]. The programme also serves the storage goal of a third less cost over two years [@ret-handbook-18-7].
 
 <!-- standards -->
 
@@ -51,7 +51,7 @@ The goal comes from the forum: within two years of the start of the programme, a
 | :--- | :--- | :--- |
 | Files | About 12 million in 3,400 collections, 0.3 PB | Every collection has an owner and a class since the scan of the winter [@ret-handbook-6-6] |
 | Files untouched for seven years | About 4.3 million | Nobody has looked at them [@ret-handbook-15-6] |
-| Lakehouse raw zone | Every load kept, including raw history copied from the Hadoop cluster since 2016 | No expiry [@ret-handbook-15-6] [@ret-assumptions] |
+| Lakehouse raw zone | Every load kept; the history migrated from the Hadoop cluster sits in curated tables under its own classes, not here | No expiry [@ret-handbook-15-6] [@ret-assumptions] |
 | Order data | Since 2005, including customers who left nine years ago | No rule applied [@ret-handbook-15-6] |
 
 : The baseline in June 2028 {#tbl-baseline}
@@ -121,7 +121,7 @@ flows:
 
 # Rollback {#sec-rollback}
 
-Deletion is trusted when it is consistent, reported and reversible for a short time [@ret-handbook-15-6]. Files deleted in the collaboration suite stay in its recycle period for 30 days, and owners can ask for them back. Lakehouse tables keep their snapshots for 35 days after a run. After those periods there is no rollback, apart from backups: central backups expire after 35 days, and the vault's monthly copies after a year, never restored into production without the deletions being applied again [@ret-assumptions].
+Deletion is trusted when it is consistent, reported and reversible for a short time [@ret-handbook-15-6]. Files deleted in the collaboration suite stay in its recycle period for 30 days, and owners can ask for them back. Lakehouse tables keep their snapshots for 35 days after a run, and a table is restored from its snapshot. After those periods there is no rollback, apart from backups: central backups expire after 35 days, and the vault's monthly copies after a year, never restored into production without the deletions being applied again [@ret-assumptions].
 
 # Validation and Acceptance {#sec-validation_and_acceptance}
 

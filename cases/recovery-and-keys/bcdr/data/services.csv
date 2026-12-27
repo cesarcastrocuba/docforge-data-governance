@@ -1,10 +1,10 @@
 service,tier,mtpd,rto,rpo,strategy,depends_on,last_test,test_result
-Order database,1,4h,1h,5min,warm-standby,,2028-06-15,pass
-Available stock,1,4h,1h,5min,warm-standby,Product and price,2028-07-11,pass
-Payments reconciliation,1,24h,1h,5min,warm-standby,Order database,2028-05-17,pass
-Customer data product,1,24h,1h,5min,warm-standby,,2028-05-17,pass
-Product and price,1,4h,1h,5min,warm-standby,,2028-05-18,pass
-Payroll export,1,48h,1h,5min,warm-standby,,2028-07-12,pass
+Order database,1,4h,1h,5min,warm-standby,,2028-09-14,pass
+Available stock,1,4h,1h,5min,pilot-light,Product and price,2028-10-10,pass
+Payments reconciliation,1,24h,1h,5min,warm-standby,Order database,2028-08-16,pass
+Customer data product,1,24h,1h,5min,warm-standby,,2028-08-16,pass
+Product and price,1,4h,1h,5min,warm-standby,,2028-08-17,pass
+Payroll export,1,48h,1h,5min,pilot-light,,2028-10-11,pass
 Store sales events,2,72h,24h,4h,backup-restore,,2028-05-23,pass
 Purchase orders,2,72h,24h,4h,backup-restore,Product and price,2028-05-23,pass
 Warehouse stock,2,72h,24h,4h,backup-restore,,2028-07-13,pass
