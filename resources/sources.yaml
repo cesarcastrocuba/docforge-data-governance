@@ -241,3 +241,72 @@ sources:
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-27"
     url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch12-protection-and-encryption-policy.qmd"
+  - id: lib-handbook-19-1
+    title: "Data Governance Handbook, Section 19.1: Rights to Use Data for Training and Grounding"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch19-governing-data-for-ai.qmd"
+  - id: lib-handbook-19-2
+    title: "Data Governance Handbook, Section 19.2: Documents Exposed to Assistants"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch19-governing-data-for-ai.qmd"
+  - id: lib-handbook-19-3
+    title: "Data Governance Handbook, Section 19.3: Indexes, Embeddings and Their Retention"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch19-governing-data-for-ai.qmd"
+  - id: lib-handbook-19-4
+    title: "Data Governance Handbook, Section 19.4: Provenance and Data Documentation for Models"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch19-governing-data-for-ai.qmd"
+  - id: lib-handbook-19-6
+    title: "Data Governance Handbook, Section 19.6: Worked Example — Opening the Procedures Library to an Assistant"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch19-governing-data-for-ai.qmd"
+  - id: lib-assumptions
+    title: "Ready before the assistant reads, and before the inspector asks: illustrative assumptions (cases/procedures-library/assumptions.yaml)"
+    publisher: "DocForge data governance examples"
+    date: "2026-12-27"
+  - id: lib-handbook-20-2
+    title: "Data Governance Handbook, Section 20.2: The Data Act and the Data Governance Act"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch20-the-regulatory-landscape-for-data.qmd"
+  - id: lib-handbook-20-5
+    title: "Data Governance Handbook, Section 20.5: Tracking Regulatory Change"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch20-the-regulatory-landscape-for-data.qmd"
+  - id: lib-handbook-20-6
+    title: "Data Governance Handbook, Section 20.6: Worked Example — One Map of Data Obligations"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch20-the-regulatory-landscape-for-data.qmd"
+  - id: lib-handbook-21-1
+    title: "Data Governance Handbook, Section 21.1: The Data Risk Register"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch21-data-risk-and-compliance-assurance.qmd"
+  - id: lib-handbook-21-2
+    title: "Data Governance Handbook, Section 21.2: Testing Data Controls"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch21-data-risk-and-compliance-assurance.qmd"
+  - id: lib-handbook-21-3
+    title: "Data Governance Handbook, Section 21.3: Audits and Certifications"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch21-data-risk-and-compliance-assurance.qmd"
+  - id: lib-handbook-21-6
+    title: "Data Governance Handbook, Section 21.6: Worked Example — Preparing for the Regulator's Visit"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch21-data-risk-and-compliance-assurance.qmd"
+  - id: lib-handbook-21-5
+    title: "Data Governance Handbook, Section 21.5: Reporting to the Board"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch21-data-risk-and-compliance-assurance.qmd"

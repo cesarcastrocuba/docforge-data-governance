@@ -1,0 +1,8 @@
+id,group,relation,size,vulnerable,contest
+P-01,Store employees who ask the assistant,user,"About 5,000 in 220 stores; 24 stores in the pilot",no,"Flag an answer as outdated; the flag goes to the steward of the cited document"
+P-02,Stewards of the four topic areas,user,"Four stewards and their deputies",no,"Retire or fix a document; ask the forum to exclude a folder"
+P-03,Employees named in rosters and incident reports,subject,"Several hundred; found in about 1,240 documents by the scan",yes,"Data protection officer; access and erasure requests cover the index and the logs"
+P-04,Customers named in copies of complaint letters,indirect,"Not counted; most letters sat in the returns area",no,"Customer service; access requests cover the index"
+P-05,Customers served on the basis of an answer,indirect,"Every customer of the stores",no,"Complaint to the store; food safety incidents go to the steward of food safety"
+P-06,Authors of draft and confidential documents,indirect,"Human resources and finance teams that keep drafts on the drives",no,"Ask the forum to exclude a drive or a folder"
+P-07,Staff without a work account,excluded,"About 600 seasonal and agency staff each December",no,"Store manager, printed binders and the help desk, which stays open"
