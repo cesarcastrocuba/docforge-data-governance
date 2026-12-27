@@ -50,7 +50,7 @@ The store assistant has answered from about 1,900 curated pages since 2026 [@lib
 
 **The benefit** is a correct procedure at the moment it is needed, and a library that improves because staff flag what is out of date. **The harms that matter** are a colleague's personal data in an answer, an outdated procedure followed as current, and a draft that reaches all staff through a wrong permission. The pilot met each of the last two once [@lib-assumptions].
 
-**Decision of the AI governance board, 22 May 2028: approved for the whole library from 1 June 2028 until 31 May 2029, under five conditions** [@lib-handbook-19-6]:
+**Decision of the AI governance board, 22 May 2028: approved for the whole library from 1 June 2028 until 31 May 2029, under five conditions** [@lib-handbook-19-6] [@lib-assumptions]:
 
 1. No document enters the index without an owner, a review date and the personal data scan.
 2. Deletions reach the index within 24 hours, verified by a monthly test.

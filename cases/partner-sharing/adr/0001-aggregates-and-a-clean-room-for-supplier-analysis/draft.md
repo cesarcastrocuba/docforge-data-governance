@@ -65,6 +65,7 @@ Chosen option: **"Aggregated monthly reports"** for standard questions, together
 
 - Good, because no record-level customer data leaves the retailer.
 - Good, because the supplier gets the analyses it asked for in a form we control.
+- Neutral, because producing aggregates and clean-room outputs from pseudonymized baskets is itself processing for a new purpose. The privacy office assessed it as compatible under Article 6(4) of the GDPR, with a legitimate interest assessment; the records of processing list the clean room, and the loyalty notice tells members [@shr-gdpr] [@shr-handbook-11-5].
 - Bad, because the programme goes live in about seven weeks instead of four.
 - Bad, because some local questions cannot be answered: results for groups below the minimum are suppressed.
 - Neutral, because the contract bans re-identification attempts and onward sharing and gives us audit rights; the clean room makes the ban checkable, not unnecessary [@shr-handbook-11-6].

@@ -119,11 +119,11 @@ Kicker: The store assistant, one year on
 type: stats
 id: fig-deck-assistant
 title: "The procedures library and the assistant"
-alt: "Key figures. 38,000 documents in the library, about 1,240 with personal data found before indexing, 230 HR drafts exposed for less than a day in March 2028, about 700 documents fixed by stewards in six months, no personal data found in the monthly samples."
+alt: "Key figures. 38,000 documents in the library, about 1,240 with personal data found before indexing, 230 HR drafts reachable by all staff, removed within a day of discovery in March 2028, about 700 documents fixed by stewards in six months, no personal data found in the monthly samples."
 items:
   - {value: "38,000", label: Documents}
   - {value: "1,240", label: With personal data before indexing}
-  - {value: "230", label: HR drafts exposed for a day}
+  - {value: "230", label: HR drafts reachable by all}
   - {value: "700", label: Documents fixed in six months}
   - {value: "0", label: Personal data in samples}
 ```
@@ -158,7 +158,7 @@ Kicker: Lessons
 Source: [@lib-handbook-19-6]
 
 Note:
-Each lesson has an owner and a control in the register: PS-06 for the drives, RD-06 for deletions in the index, AR-04, now with the new reply template, for the requests.
+Each lesson has an owner and a control in the register: PS-06 for the drives, RD-06 for deletions in the index, AR-01, now with the new reply template, for the requests.
 
 ---
 
@@ -171,4 +171,4 @@ Kicker: Decision
 Source: [@lib-assumptions]
 
 Note:
-The March test still found 7 of 50 sample accounts in some copy, down from 19 in December, mostly extracts and test environments. We disclosed the trend and the plan; the inspectors made no finding, and they will look again. The renewal of the store assistant from 1 June is for the AI governance board; it recommends renewal with the same conditions.
+The March test still found 7 of 50 sample accounts in some copy, down from 19 in December, mostly extracts and test environments. We disclosed the trend and the plan; the inspectors made no finding. The renewal of the store assistant from 1 June is for the AI governance board; it recommends renewal with the same conditions.

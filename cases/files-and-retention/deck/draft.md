@@ -127,7 +127,7 @@ Kicker: What still outlives its period
 Source: [@ret-assumptions]
 
 Note:
-The survivors sit in marketing extracts, test environments and report caches. The test is our only evidence that a promise to delete is true. Backups are not edited; they expire within 35 days.
+The survivors sit in marketing extracts, test environments and report caches. The test is our only evidence that a promise to delete is true. Backups are not edited: central ones expire within 35 days, vault copies within a year.
 
 ---
 

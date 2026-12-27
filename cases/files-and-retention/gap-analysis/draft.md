@@ -106,4 +106,4 @@ The privacy team handles about 1,100 erasure requests a year. With an erasure ru
 
 : Work packages; month 1 is January 2028 [@ret-handbook-16-6] {#tbl-next}
 
-Backups are not edited. They expire by their own retention of 35 days, and the deletion report says so [@ret-assumptions]. The schedule is reviewed every year and when a law changes; the records manager owns it.
+Backups are not edited. Central backups expire after 35 days; the monthly copies in the recovery vault expire after a year and are never restored into production without the deletions being applied again. The deletion report says both [@ret-assumptions]. The schedule is reviewed every year and when a law changes; the records manager owns it.

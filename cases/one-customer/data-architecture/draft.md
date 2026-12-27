@@ -133,7 +133,7 @@ Every merge and split is a match decision with the rule or the steward who decid
 
 The golden record is **Restricted**: it is a profile of about 5.6 million people [@cus-handbook-8-2]. Only the privacy office, the stewards and the loyalty service account can read it. Analysts see the analytics key and a reduced record: no name, no contact data, birth year instead of date [@cus-assumptions].
 
-**Consent.** The acquired chain's consents were collected under different wording. About a third of them covered only the old brand's newsletters. The privacy officer ruled that those did not transfer: matched customers kept their existing consent with the original company, and the others were asked again [@cus-handbook-8-6].
+**Consent.** The acquired chain's consents were collected under different wording. About a third of them covered only the old brand's newsletters. On the data protection officer's advice, the commerce director decided that those did not transfer: matched customers kept their existing consent with the original company, and the others were asked again [@cus-handbook-8-6].
 
 # Retention and Lifecycle {#sec-retention_and_lifecycle}
 

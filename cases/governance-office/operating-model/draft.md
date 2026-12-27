@@ -119,7 +119,8 @@ items:
 | Access to Confidential data | Proposes | Checks the request | Decides; the data office grants routine requests | |
 | Access to Restricted data | Proposes | Checks the request | Decides, with the data protection officer and the security chief | |
 | Low-risk exception to a standard | Decides within five working days | Records | Informed | |
-| Other exceptions | Proposes | Records | Decides | |
+| Medium-risk exception | Decides with security or privacy | Records | Informed | |
+| High-risk exception | Proposes | Records | Decides | |
 | New enterprise standard | Consulted | Drafts | Decides | Informed |
 
 : Decision rights matrix [@gov-handbook-3-4] {#tbl-rights}

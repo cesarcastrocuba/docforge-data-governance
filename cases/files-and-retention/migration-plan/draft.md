@@ -121,7 +121,7 @@ flows:
 
 # Rollback {#sec-rollback}
 
-Deletion is trusted when it is consistent, reported and reversible for a short time [@ret-handbook-15-6]. Files deleted in the collaboration suite stay in its recycle period for 30 days, and owners can ask for them back. Lakehouse tables keep their snapshots for 35 days after a run. After those periods there is no rollback, apart from backups, which expire by their own retention of 35 days [@ret-assumptions].
+Deletion is trusted when it is consistent, reported and reversible for a short time [@ret-handbook-15-6]. Files deleted in the collaboration suite stay in its recycle period for 30 days, and owners can ask for them back. Lakehouse tables keep their snapshots for 35 days after a run. After those periods there is no rollback, apart from backups: central backups expire after 35 days, and the vault's monthly copies after a year, never restored into production without the deletions being applied again [@ret-assumptions].
 
 # Validation and Acceptance {#sec-validation_and_acceptance}
 

@@ -71,7 +71,7 @@ acquired chain's systems, which the enterprise architecture cases hold.
 | Stakeholder | Interest | Decision rights |
 | --- | --- | --- |
 | Commerce director (owner of customer data) | One customer view for loyalty | Approves definitions and survivorship |
-| Data protection officer | Complete requests; no new profile risk | Rules on consent and linking |
+| Data protection officer | Complete requests; no new profile risk | Advises on consent and linking; monitors |
 | Master data team | Matching that stewards can explain | Builds and runs the hub |
 | Customer data stewards | A queue they can finish | Review uncertain pairs |
 | Loyalty manager | One balance on time | Plans the merge of the programmes |

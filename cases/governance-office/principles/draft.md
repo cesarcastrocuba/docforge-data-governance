@@ -90,8 +90,8 @@ Version 1.0.0 of the protection standard required customer-managed keys for all 
 | Level | When | Decided by | Within | Lasts at most |
 | :--- | :--- | :--- | :--- | :--- |
 | Low | Internal data, with a compensating control in place | Data owner | Five working days | Twelve months |
-| Medium | Confidential data, or Internal data without a compensating control | Data governance forum | Next meeting | Twelve months |
-| High | Restricted data without a compensating control, or a legal requirement | Forum, with the data protection officer's opinion; executive committee informed | Next meeting | Six months |
+| Medium | Confidential data, or Internal data without a compensating control | Data owner with security or privacy | Ten working days | Twelve months |
+| High | Restricted data without a compensating control, or a legal requirement | Data governance forum, with the data protection officer's opinion; executive committee informed | Next meeting | Six months |
 
 : Exception levels [@gov-handbook-4-5] [@gov-assumptions] {#tbl-exceptions}
 

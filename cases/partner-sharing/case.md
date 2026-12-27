@@ -68,7 +68,7 @@ technology, the loyalty platform's architecture and the commercial terms of the 
 | Stakeholder | Interest | Decision rights |
 | --- | --- | --- |
 | Commerce director (owner of loyalty and customer data) | Value from the data; trust of members | Decides what is shared |
-| Data protection officer and privacy office | Lawful basis; no re-identification | Rules on basis and technique |
+| Data protection officer and privacy office | Lawful basis; no re-identification | Advise on basis and technique; monitor |
 | Commercial team | A deal within a month | Negotiates with the supplier |
 | Supplier's category team | Patterns for promotions | Uses the outputs |
 | Loyalty manager | A platform that keeps running | Works with the provider |

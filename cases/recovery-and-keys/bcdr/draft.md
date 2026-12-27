@@ -56,7 +56,7 @@ Owners placed their data sets in tiers after seeing a cost estimate per tier [@r
 
 Each owner saw the yearly cost per terabyte of each tier before choosing; tier 1 costs several times tier 3 [@rec-assumptions].
 
-Tier 1 has three recovery times because three kinds of event need them. A failed node or zone is a failover to a replica within the hour. A corruption needs a point-in-time restore from backup within four hours. A destructive attack needs the vault, within 24 hours [@rec-handbook-17-1] [@rec-handbook-17-6]. The table below lists the 18 data sets of tiers 1 and 2; tiers 3 and 4 are in the catalog [@rec-assumptions].
+Tier 1 has three recovery times because three kinds of event need them. A failed node or zone is a failover to a replica within the hour. For the order database, a corruption needs a point-in-time restore from backup within four hours. A destructive attack needs the vault, within 24 hours [@rec-handbook-17-1] [@rec-handbook-17-6]. The table below lists the 18 data sets of tiers 1 and 2; tiers 3 and 4 are in the catalog [@rec-assumptions].
 
 <!-- bcdr-bia -->
 
