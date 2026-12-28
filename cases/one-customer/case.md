@@ -144,3 +144,4 @@ These cases of other handbooks take up a related subject.
 
 - *Enterprise architecture cases*: [Integrating an acquired retailer](https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/acquisition-integration/index.html)
 - *Security architecture cases*: [Day-1 security for the acquired chain](https://cesarcastrocuba.github.io/docforge-security-architecture/site/acquired-chain-day-one/index.html)
+- *Data engineering cases*: [Bananas with the targets of a garden hose](https://cesarcastrocuba.github.io/docforge-data-engineering/site/keys-and-definitions/index.html)
