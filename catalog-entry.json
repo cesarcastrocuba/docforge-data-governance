@@ -5,6 +5,6 @@
   "summary": "Worked data governance cases from the Data Governance Handbook, with the documents a data governance office writes for each, built with DocForge.",
   "site_url": "https://cesarcastrocuba.github.io/docforge-data-governance/",
   "licence": "CC-BY-SA-4.0",
-  "docforge": "0.15.0",
+  "docforge": "0.15.2",
   "cases": []
 }
