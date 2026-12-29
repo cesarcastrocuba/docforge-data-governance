@@ -132,3 +132,9 @@ a pseudonymized view; one sub-processor that refused the retailer's breach-notic
 
 The figures come from Sections 11.3, 11.6 and 13.6 of the *Data Governance Handbook*. The analytics key
 comes from the customer master data case on this site.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Data architecture cases*: [Twelve data products and a feed that went quiet](https://cesarcastrocuba.github.io/docforge-data-architecture/site/data-products/index.html)
