@@ -53,7 +53,7 @@ Owners placed their data sets in tiers after seeing a cost estimate per tier [@r
 
 | Tier | Data sets | Recovery point | Recovery time | Cyber recovery | Restore test |
 | :--- | ---: | :--- | :--- | :--- | :--- |
-| 1 | 6 | 5 minutes | 1 hour | Within 24 hours, from the vault | Quarterly, full data set |
+| 1 | 6 | 5 minutes | 1 hour; 4 hours after the loss of the order database's region | Within 24 hours, from the vault | Quarterly, full data set |
 | 2 | 12 | 4 hours | 24 hours | Within 72 hours, from the vault | Half-yearly |
 | 3 | 14 | 24 hours | 72 hours | Within one week, from isolated copies | Yearly |
 | 4 | 8 | 7 days | 2 weeks | Best effort | Sample every two years |
@@ -62,7 +62,9 @@ Owners placed their data sets in tiers after seeing a cost estimate per tier [@r
 
 Each owner saw the yearly cost per terabyte of each tier before choosing; tier 1 costs several times tier 3 [@rec-assumptions].
 
-Tier 1 has three recovery times because three kinds of event need them. A failed node or zone is a failover to a replica within the hour. For the order database, a corruption needs a point-in-time restore from backup within four hours. A destructive attack needs the vault, within 24 hours [@rec-handbook-17-1] [@rec-handbook-17-6]. The table below lists the 18 data sets of tiers 1 and 2; tiers 3 and 4 are in the catalog [@rec-assumptions].
+Tier 1 has three recovery times because three kinds of event need them. A failed node or zone is a failover to a replica within the hour. A corruption of the order database is a point-in-time restore, also within the hour. The loss of its whole region allows four hours, the impact tolerance of online ordering, to fail over to the warm standby in the second region. The catalog records that regional objective, as the cloud network architecture cases do. Payments reconciliation reads the order database, so it records the same four hours. A destructive attack needs the vault, within 24 hours [@rec-handbook-17-1] [@rec-handbook-17-6] [@rec-assumptions].
+
+Click-and-collect orders are in tier 2, but the board's impact tolerance of click and collect is 8 hours (enterprise architecture cases). They therefore recover within four hours, with the order database they depend on, which is tighter than the tier's 24 hours. In a destructive attack they come back from the vault within 24 hours. The chief digital officer accepted that maximum for this scenario (detection and response cases) [@rec-assumptions]. The table below lists the 18 data sets of tiers 1 and 2; tiers 3 and 4 are in the catalog [@rec-assumptions].
 
 <!-- bcdr-bia -->
 
@@ -70,7 +72,7 @@ Each tier 1 data set has an owner who chose its tier and confirms its restored d
 
 | Data set | Owner | Notes |
 | :--- | :--- | :--- |
-| Order database | Commerce director | Replica failover within the hour; point-in-time restore in four hours; vault within 24 hours |
+| Order database | Commerce director | Replica failover and point-in-time restore within the hour; regional failover within four hours; vault within 24 hours |
 | Available stock | Supply chain director | Rebuilt from events and store systems; 60-second freshness after recovery |
 | Payments reconciliation | Finance director | Assigned to Finance by the executive committee |
 | Customer data product | Commerce director | Keys escrowed after the first vault exercise |
@@ -81,7 +83,7 @@ Each tier 1 data set has an owner who chose its tier and confirms its restored d
 
 Available stock has no standby copy of its own: it is rebuilt from source, from the events and store systems [@rec-handbook-17-6]. The events are replicated to the second region, where the stock service runs at minimum size and is scaled up to replay them. The plan's four strategies have no separate entry for a rebuild from source, so the table records it as a pilot light, the nearest of them: only the replicated core runs before a recovery [@rec-assumptions].
 
-The payroll export is in tier 1 because staff must be paid on the day, and the tier holds it to the same one-hour objective as the other five. The package that produces it awaits replacement and runs under a dated key exception until 15 May 2029, so it is kept as a pilot-light copy in the second region rather than a warm standby. A pilot light leaves less margin for a one-hour objective than a warm standby, so the human resources director holds this as a dated objective exception that ends with the key exception on 15 May 2029; each quarterly test checks the hour, and the forum reviews the exception if a test misses it [@rec-handbook-17-6] [@rec-assumptions].
+The payroll export is in tier 1 because staff must be paid on the day, and it keeps the tier's one-hour objective. The package that produces it awaits replacement and runs under a dated key exception until 15 May 2029, so it is kept as a pilot-light copy in the second region rather than a warm standby. A pilot light leaves less margin for a one-hour objective than a warm standby, so the human resources director holds this as a dated objective exception that ends with the key exception on 15 May 2029; each quarterly test checks the hour, and the forum reviews the exception if a test misses it [@rec-handbook-17-6] [@rec-assumptions].
 
 # Risk Assessment {#sec-risk_assessment}
 

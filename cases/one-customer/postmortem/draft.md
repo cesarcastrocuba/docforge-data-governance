@@ -87,6 +87,7 @@ A steward's personal habit was to sort the golden records by the number of linke
 
 - Consolidation left the sources unchanged, so a rollback of the hub undid everything.
 - The privacy go-live waited for the hub, not the other way round.
+- Publication outside the hub was gated by design: the run could write only to the staging area, so the false golden records reached no privacy request and no loyalty balance.
 
 ## What went wrong {#sec-went_wrong}
 
@@ -95,8 +96,7 @@ A steward's personal habit was to sort the golden records by the number of linke
 
 ## Where we got lucky {#sec-got_lucky}
 
-- Publication outside the hub was gated: the run could write only to the staging area, so the false golden records reached no privacy request and no loyalty balance.
-- A steward happened to sort the golden records by size that morning, out of personal habit; that check is now part of the stewardship procedure (MD-06) and backed by an automatic limit (MD-03).
+- A steward happened to sort the golden records by size that morning, out of personal habit; that check will be part of the stewardship procedure by 17 December (MD-06) and is already backed by an automatic limit (MD-03).
 
 **Profile data for defaults and placeholders before matching on them** [@cus-handbook-8-6].
 
@@ -106,4 +106,4 @@ A steward's personal habit was to sort the golden records by the number of linke
 
 # Supporting Information {#sec-supporting_information}
 
-Steward ticket MDM-118, the hub's run logs, the profiling report of 22 November and tickets MDM-121 and MDM-122, which hold the validity rules until the next version of the data architecture records them. The data protection impact assessment of 8 November is reviewed under Article 35(11) of the GDPR, because the risk of the processing changed with the placeholder finding (MD-07) [@cus-gdpr].
+Steward ticket MDM-118, the hub's run logs, the profiling report of 22 November and tickets MDM-121 and MDM-122. Data architecture 1.0.1 of 24 November records their validity rules. The data protection impact assessment of 8 November is reviewed under Article 35(11) of the GDPR, because the risk of the processing changed with the placeholder finding (MD-07) [@cus-gdpr].

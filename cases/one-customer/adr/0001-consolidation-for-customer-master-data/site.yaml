@@ -1,5 +1,5 @@
 summary: "Why customer master data starts with consolidation, products with central authoring and suppliers with dual approval in the ERP, and what each style asks of governance."
 section: "8.3, 8.6, 8.1"
 shows:
-  - "Four implementation styles weighed per domain in MADR 4.0.0 form"
+  - "Four implementation styles weighed for customers in MADR 4.0.0 form; product and supplier styles confirmed by their owners"
   - "Governance consequences written next to the technical ones"

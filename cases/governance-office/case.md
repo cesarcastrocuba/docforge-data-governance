@@ -14,8 +14,9 @@ brackets; figures marked *(assumed)* are illustrative and listed in `assumptions
 
 ## 1. Enterprise and background
 
-Quillmere Retail Group runs about 180 stores, a web shop, an app and a marketplace, with 7,200
-employees and about 7.2 million customer accounts *(handbook 1.6)*. Its enterprise architecture had
+Quillmere Retail Group runs about 220 stores (180 own and 40 from its acquired chain), a web shop, an app
+and a marketplace. It has about 7,200 employees and about 7.2 million customer accounts *(handbook 1.6)*.
+Its enterprise architecture had
 already defined four data domains, Commerce, Merchandising, Supply Chain and Finance, and chosen a
 lakehouse as the platform direction *(handbook 3.6)*. Governance existed only on paper: a data
 policy from 2019 and four other rule documents that nobody followed *(handbook 1.6)*.

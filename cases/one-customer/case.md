@@ -1,6 +1,6 @@
 ---
 title: One customer behind two accounts
-summary: A year after the acquired chain's customers moved onto the group's sign-in, the retailer still cannot say how many customers it has. It matches 7.2 million accounts to about 5.6 million people, uses the new identifier for privacy requests first, and finds out what a placeholder birth date can do to a matching run.
+summary: Almost two years after the acquired chain's customers moved onto the group's sign-in, the retailer still cannot say how many customers it has. It matches 7.2 million accounts to about 5.6 million people, uses the new identifier for privacy requests first, and finds out what a placeholder birth date can do to a matching run.
 source:
   title: Data Governance Handbook
   url: https://github.com/cesarcastrocuba/handbook-data-governance/blob/main/manuscript/chapters/ch08-master-and-reference-data.qmd
@@ -16,9 +16,12 @@ named in brackets; figures marked *(assumed)* are illustrative and listed in `as
 
 Quillmere Retail Group acquired Vantmoor Stores, a chain of 40 stores with its own web shop and about
 1.4 million customer accounts *(handbook 8.6)*. The integration, told in the enterprise architecture
-cases, moved Vantmoor's customers onto the group's sign-in and checkout by the end of 2026, account by
-account and without deciding which accounts belonged to the same person *(assumed)*. Both chains still
-ran their own loyalty programmes.
+cases, moved Vantmoor's customers onto the group's sign-in and checkout on 3 November 2025. Its web
+shop was switched off on 30 January 2026. The move went account by account. Only accounts whose owner proved
+control of a shared e-mail address were linked at sign-in; nobody decided which of the remaining accounts
+belonged to the same person *(assumed)*. The shop survives as a read-only archive of the acquired chain's
+orders and account records. Both chains still ran their own loyalty programmes, as two schemes on the
+group's loyalty system *(assumed)*.
 
 In August 2027 the business asked for one loyalty programme within a year, and the privacy officer
 asked for access and erasure requests to reach both estates from the first day of any change
@@ -75,6 +78,8 @@ acquired chain's systems, which the enterprise architecture cases hold.
 | Master data team | Matching that stewards can explain | Builds and runs the hub |
 | Customer data stewards | A queue they can finish | Review uncertain pairs |
 | Loyalty manager | One balance on time | Plans the merge of the programmes |
+| Marketing director (owner of households) | Offers per household | Owns the household view |
+| Merchandising and finance directors (owners of product and supplier data) | A style that fits their domain | Confirm the style of their own domain |
 | Data platform team | One analytics key | Adopts the pseudonymous key |
 
 ## 8. Requirements
