@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 518.0 222.0" width="518.0pt" height="222.0pt" role="img">
+<title>Diagram</title>
+<desc>Key figures. 12 million files, about 960,000 with personal data, 2,100 with card numbers, 120 folders open to all employees holding 41,000 files with personal data, fewer than 200 such files after six months.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="20.0" y="20.0" width="150.0" height="84.0" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+<text x="95.0" y="64.0" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">12 M</text>
+<text x="95.0" y="79.5" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Files scanned</text>
+<rect x="184.0" y="20.0" width="150.0" height="84.0" fill="#FDF2E9" stroke="#B54708" stroke-width="1.5"/>
+<text x="259.0" y="64.0" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">960 k</text>
+<text x="259.0" y="79.5" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">With personal data</text>
+<rect x="348.0" y="20.0" width="150.0" height="84.0" fill="#F4F3FF" stroke="#5925DC" stroke-width="1.5"/>
+<text x="423.0" y="64.0" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">2,100</text>
+<text x="423.0" y="79.5" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">With card numbers</text>
+<rect x="20.0" y="118.0" width="150.0" height="84.0" fill="#ECFDF3" stroke="#067647" stroke-width="1.5"/>
+<text x="95.0" y="162.0" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">120</text>
+<text x="95.0" y="177.5" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Open folders at risk</text>
+<rect x="184.0" y="118.0" width="150.0" height="84.0" fill="#FDF2FA" stroke="#C11574" stroke-width="1.5"/>
+<text x="259.0" y="162.0" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">41 k</text>
+<text x="259.0" y="177.5" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Exposed files</text>
+<rect x="348.0" y="118.0" width="150.0" height="84.0" fill="#EFF8FF" stroke="#175CD3" stroke-width="1.5"/>
+<text x="423.0" y="162.0" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">&lt; 200</text>
+<text x="423.0" y="177.5" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Exposed after six months</text>
+</g>
+</svg>

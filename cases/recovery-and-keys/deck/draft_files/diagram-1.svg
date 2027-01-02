@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 518.0 222.0" width="518.0pt" height="222.0pt" role="img">
+<title>Diagram</title>
+<desc>Key figures. 40 data sets with objectives, 6 in tier 1, 31 of 40 passed the first restore round, 40 of 40 after the second, 6 of 6 tier 1 data sets passed the quarterly round of August to October, 22 hours for the minimum viable company in the vault exercise of November 2026.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="20.0" y="20.0" width="150.0" height="84.0" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+<text x="95.0" y="64.0" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">40</text>
+<text x="95.0" y="79.5" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Data sets with objectives</text>
+<rect x="184.0" y="20.0" width="150.0" height="84.0" fill="#FDF2E9" stroke="#B54708" stroke-width="1.5"/>
+<text x="259.0" y="64.0" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">6</text>
+<text x="259.0" y="79.5" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Tier 1</text>
+<rect x="348.0" y="20.0" width="150.0" height="84.0" fill="#F4F3FF" stroke="#5925DC" stroke-width="1.5"/>
+<text x="423.0" y="64.0" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">31 / 40</text>
+<text x="423.0" y="79.5" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">First round</text>
+<rect x="20.0" y="118.0" width="150.0" height="84.0" fill="#ECFDF3" stroke="#067647" stroke-width="1.5"/>
+<text x="95.0" y="162.0" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">40 / 40</text>
+<text x="95.0" y="177.5" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Second round</text>
+<rect x="184.0" y="118.0" width="150.0" height="84.0" fill="#FDF2FA" stroke="#C11574" stroke-width="1.5"/>
+<text x="259.0" y="155.8" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">6 / 6</text>
+<text x="259.0" y="171.2" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Tier 1 tests, Aug–Oct</text>
+<text x="259.0" y="183.8" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">2028</text>
+<rect x="348.0" y="118.0" width="150.0" height="84.0" fill="#EFF8FF" stroke="#175CD3" stroke-width="1.5"/>
+<text x="423.0" y="162.0" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">22 h</text>
+<text x="423.0" y="177.5" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Vault exercise, Nov 2026</text>
+</g>
+</svg>

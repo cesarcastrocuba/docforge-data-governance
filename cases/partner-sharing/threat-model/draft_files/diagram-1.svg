@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890.0 458.0" width="890.0pt" height="458.0pt" role="img">
+<title>Diagram</title>
+<desc>The lakehouse sends baskets under the analytics key to the clean room and to the report job. The supplier loads its promotion calendar into the clean room and runs approved templates from the template store. The clean room checks every output against the minimum group and sends results to the supplier. The report job sends monthly tables to the supplier. The privacy office approves templates and reviews outputs. Outputs are stored in the output log.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="232.0" y="152.0" width="426.0" height="286.0" fill="none" stroke="#C0392B" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="133.3" y1="198.2" x2="282.7" y2="100.8" stroke="#707070" stroke-width="1"/>
+<polygon points="282.7,100.8 278.2,108.5 273.9,101.8" fill="#707070"/>
+<line x1="180.0" y1="220.0" x2="270.0" y2="220.0" stroke="#707070" stroke-width="1"/>
+<polygon points="270.0,220.0 262.0,224.0 262.0,216.0" fill="#707070"/>
+<line x1="515.6" y1="87.0" x2="369.5" y2="182.3" stroke="#707070" stroke-width="1"/>
+<polygon points="369.5,182.3 374.0,174.6 378.3,181.3" fill="#707070"/>
+<line x1="533.9" y1="353.0" x2="377.3" y2="250.8" stroke="#707070" stroke-width="1"/>
+<polygon points="377.3,250.8 386.1,251.8 381.8,258.5" fill="#707070"/>
+<line x1="383.4" y1="197.1" x2="552.2" y2="87.0" stroke="#707070" stroke-width="1"/>
+<polygon points="552.2,87.0 547.7,94.7 543.4,88.0" fill="#707070"/>
+<line x1="390.0" y1="70.0" x2="480.0" y2="70.0" stroke="#707070" stroke-width="1"/>
+<polygon points="480.0,70.0 472.0,74.0 472.0,66.0" fill="#707070"/>
+<line x1="330.0" y1="270.0" x2="330.0" y2="353.0" stroke="#707070" stroke-width="1"/>
+<polygon points="330.0,353.0 326.0,345.0 334.0,345.0" fill="#707070"/>
+<line x1="710.0" y1="370.0" x2="640.0" y2="370.0" stroke="#707070" stroke-width="1"/>
+<polygon points="640.0,370.0 648.0,366.0 648.0,374.0" fill="#707070"/>
+<path d="M 180.0,198.2 L 20.0,198.2 L 20.0,241.8 L 180.0,241.8" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="100.0" y="217.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D1 Baskets (analytics</text>
+<text x="100.0" y="231.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">key)</text>
+<ellipse cx="330.0" cy="70.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="330.0" y="67.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1. Monthly</text>
+<text x="330.0" y="81.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">report job</text>
+<ellipse cx="330.0" cy="220.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="330.0" y="224.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2. Clean room</text>
+<path d="M 640.0,353.0 L 480.0,353.0 L 480.0,387.0 L 640.0,387.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="560.0" y="374.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D2 Template store</text>
+<path d="M 410.0,353.0 L 250.0,353.0 L 250.0,387.0 L 410.0,387.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="330.0" y="374.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D3 Output log</text>
+<rect x="480.0" y="53.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="560.0" y="74.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Supplier</text>
+<rect x="710.0" y="353.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="790.0" y="374.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Privacy office</text>
+<text x="198.5" y="137.8" font-size="8.0" text-anchor="middle" fill="#444444">baskets</text>
+<text x="203.4" y="214.0" font-size="8.0" text-anchor="middle" fill="#444444">baskets</text>
+<text x="446.6" y="105.5" font-size="8.0" text-anchor="middle" fill="#444444">calendar, run</text>
+<text x="468.1" y="280.7" font-size="8.0" text-anchor="middle" fill="#444444">approved</text>
+<text x="468.1" y="290.7" font-size="8.0" text-anchor="middle" fill="#444444">template</text>
+<text x="520.2" y="131.8" font-size="8.0" text-anchor="middle" fill="#444444">checked</text>
+<text x="520.2" y="141.8" font-size="8.0" text-anchor="middle" fill="#444444">results</text>
+<text x="435.0" y="54.0" font-size="8.0" text-anchor="middle" fill="#444444">monthly</text>
+<text x="435.0" y="64.0" font-size="8.0" text-anchor="middle" fill="#444444">tables</text>
+<text x="361.4" y="314.5" font-size="8.0" text-anchor="middle" fill="#444444">every output</text>
+<rect x="664.4" y="364.0" width="39.2" height="12.0" fill="#FFFFFF"/>
+<text x="684.0" y="373.0" font-size="8.0" text-anchor="middle" fill="#444444">approval</text>
+<rect x="236.0" y="419.8" width="107.9" height="13.2" fill="none"/>
+<text x="238.0" y="432.0" font-size="9.0" text-anchor="start" fill="#C0392B">Retailer's clean room</text>
+</g>
+</svg>
