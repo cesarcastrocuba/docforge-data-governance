@@ -9,6 +9,6 @@
 # (cesarcastrocuba/docforge-data-architecture, cesarcastrocuba/docforge-data-engineering).
 pending:
   document_types: [arch-vision, api-guidelines, capability-map, value-stream, app-portfolio, reference-arch, sad, domain-model, quality-scenarios, rfc, interface-spec, lld, tech-eval, tco, business-case, tech-debt-register, readiness, arch-contract]
-  diagram_types: [c4-context, c4-container, c4-component, deployment, sequence, capability-map, class-diagram, context-map, layered-view, mindmap, module-dependencies, state-machine, units, value-stream, infra-model]
+  diagram_types: [c4-context, c4-container, c4-component, deployment, sequence, capability-map, class-diagram, context-map, layered-view, mindmap, module-dependencies, state-machine, units, value-stream, infra-model, account-hierarchy, bars, decision-tree, durations, event-flow, fishbone, lineage, network-map, pipeline, responsibility, star-schema, use-case]
   styles: [outline, cloud]
   icon_packs: [aws, azure, concepts, gcp, k8s]
